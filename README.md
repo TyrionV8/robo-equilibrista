@@ -113,7 +113,8 @@ exemplo), o motor é desligado.
 
 - Módulo **deitado** (na horizontal), preso firme (sem folga, sem espuma).
 - O mais perto possível do **eixo das rodas** e centralizado.
-- A seta **X** impressa na placa aponta para a **frente** do robô.
+- A seta **Y** impressa na placa aponta para a **frente** do robô
+  (o **X**, portanto, aponta para o lado).
 
 Convenção usada no código:
 

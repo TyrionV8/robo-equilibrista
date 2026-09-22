@@ -34,7 +34,8 @@
  *   MONTAGEM DO SENSOR
  *   ------------------
  *     Módulo deitado (na horizontal), o mais perto possível do eixo das
- *     rodas, com a seta "X" impressa na placa apontando para a FRENTE.
+ *     rodas, com a seta "Y" impressa na placa apontando para a FRENTE
+ *     (ou seja, o "X" apontando para o lado).
  *
  *   CONVENÇÃO DE SINAIS USADA EM TODO O CÓDIGO
  *   ------------------------------------------
@@ -545,9 +546,7 @@ void travarComErro(const __FlashStringHelper *mensagem) {
 void atualizarAngulo(const LeituraDoSensor &leitura, float segundosDesdeOUltimoCiclo) {
   float anguloPeloAcelerometro = calcularAnguloPeloAcelerometro(leitura);
 
-  // Com o sensor deitado e o X para a frente, tombar para a frente é girar em
-  // torno do eixo Y do sensor.
-  velocidadeAngular = leitura.giroY / UNIDADES_POR_GRAU_POR_SEGUNDO - desvioDoGiroscopio;
+  velocidadeAngular = velocidadeDeGiroCrua(leitura) - desvioDoGiroscopio;
   if (INVERTER_SENTIDO_DO_ANGULO) {
     velocidadeAngular = -velocidadeAngular;
   }
@@ -558,11 +557,24 @@ void atualizarAngulo(const LeituraDoSensor &leitura, float segundosDesdeOUltimoC
               + (1.0 - pesoDoGiroscopio) * anguloPeloAcelerometro;
 }
 
+// Velocidade de giro no eixo que interessa, em graus/s, ainda sem descontar o
+// desvio. O filtro e a calibração leem o giroscópio só por aqui: se os dois
+// usassem eixos (ou sinais) diferentes, o desvio medido num seria descontado do
+// outro e o ângulo escorregaria sem ninguém entender por quê.
+//
+// Com o sensor deitado e o Y para a frente, tombar para a frente é girar em
+// torno do eixo X do sensor. Se o giroscópio brigar com o acelerômetro (ângulo
+// dá um pico para o lado errado num tranco e volta devagar), ponha um sinal de
+// menos AQUI — só aqui.
+float velocidadeDeGiroCrua(const LeituraDoSensor &leitura) {
+  return leitura.giroX / UNIDADES_POR_GRAU_POR_SEGUNDO;
+}
+
 float calcularAnguloPeloAcelerometro(const LeituraDoSensor &leitura) {
   // Parado e reto, o acelerômetro sente toda a gravidade no eixo Z. Quando o
-  // robô tomba para a frente, parte dela "passa" para o eixo X. O arco-tangente
+  // robô tomba para a frente, parte dela "passa" para o eixo Y. O arco-tangente
   // da relação entre as duas partes é o ângulo de inclinação.
-  float angulo = atan2(-(float)leitura.acelX, (float)leitura.acelZ) * RAD_TO_DEG;
+  float angulo = atan2(-(float)leitura.acelY, (float)leitura.acelZ) * RAD_TO_DEG;
 
   if (INVERTER_SENTIDO_DO_ANGULO) {
     angulo = -angulo;
@@ -585,7 +597,7 @@ void calibrarGiroscopio() {
     LeituraDoSensor leitura;
     // Espera cada medição nova, para não somar a mesma leitura duas vezes.
     if (esperarAmostraNova() && lerMPU6050(leitura)) {
-      soma += leitura.giroY / UNIDADES_POR_GRAU_POR_SEGUNDO;
+      soma += velocidadeDeGiroCrua(leitura);
       leiturasValidas++;
     }
     if (i % 20 == 0) {
