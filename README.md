@@ -5,7 +5,9 @@ Robô de duas rodas que se equilibra sozinho. As duas rodas são movidas por um
 Para se equilibrar, isso basta.
 
 O código está em [`robo_equilibrista/robo_equilibrista.ino`](robo_equilibrista/robo_equilibrista.ino).
-Não precisa instalar nenhuma biblioteca.
+Não precisa instalar nenhuma biblioteca externa: a comunicação com o MPU6050 é
+feita diretamente pelo barramento I2C (`<Wire.h>`) a 400 kHz, acessando os
+registradores do sensor sem intermediários.
 
 ## Peças
 
@@ -19,9 +21,33 @@ Não precisa instalar nenhuma biblioteca.
 | Chave liga/desliga | — |
 | Capacitor eletrolítico 100 µF (recomendado) | segura picos do motor |
 
+## Estrutura mecânica e arquivos 3D (CAD)
+
+O chassi do robô é modular, construído em andares verticais interligados por
+4 tarugos cilíndricos rígidos de 1/4" (~6 mm de diâmetro). Os arquivos STL para
+impressão 3D e as fotos da montagem estão organizados na pasta [`estrutura_CAD/`](estrutura_CAD/):
+
+| Arquivo STL | Descrição e função |
+|---|---|
+| [`Base_v40.stl`](estrutura_CAD/files/Base_v40.stl) | Base inferior com suporte justo para o motor DC com redução (1:48, 200 RPM) e furos para as 4 hastes verticais |
+| [`Clip_v40.stl`](estrutura_CAD/files/Clip_v40.stl) | Presilha de encaixe sob pressão (*snap-fit*) para fixar o módulo MPU6050 centralizado logo abaixo do eixo das rodas |
+| [`MidLevel_v40.stl`](estrutura_CAD/files/MidLevel_v40.stl) | Nível intermediário para acomodar o driver MX1508, chave liga/desliga e organização da fiação |
+| [`UpperNano_v40.stl`](estrutura_CAD/files/UpperNano_v40.stl) | Plataforma superior com berço para o Arduino Nano e suporte para 2 baterias 18650 no topo |
+| [`UpperESP32C3_v40.stl`](estrutura_CAD/files/UpperESP32C3_v40.stl) | Variante superior alternativa projetada para acomodar o microcontrolador ESP32-C3 Super Mini |
+
+A fixação das baterias 18650 no andar mais alto eleva intencionalmente o centro de massa,
+aumentando a inércia rotacional do conjunto (princípio do pêndulo invertido). Isso torna
+o tombamento mais lento e suave, permitindo que a malha de controle PID compense os desvios
+com precisão.
+
+O projeto original da estrutura é de autoria de Mczapla no Thingiverse
+([thing:7091364](https://www.thingiverse.com/thing:7091364)), sob licença Creative Commons
+Attribution-ShareAlike (CC BY-SA). Fotos e detalhes adicionais estão em
+[`estrutura_CAD/images/`](estrutura_CAD/images/) e [`estrutura_CAD/README.txt`](estrutura_CAD/README.txt).
+
 ## Pinagem
 
-Desenhos completos, com as cores dos fios e a tabela de ligações, na pasta [`docs/`](docs):
+Desenhos completos, com as cores dos fios e a tabela de ligações, na pasta [`docs/`](docs/):
 
 | Desenho | Imagem escura | Imagem clara | Página |
 |---|---|---|---|

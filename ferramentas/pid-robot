@@ -267,7 +267,7 @@ def descrever_escala_do_acelerometro(escala: float, valores: dict[str, float]) -
         f"Até quanto o acelerômetro mede (registrador ACCEL_CONFIG): agora ±{escala:.0f} g, com "
         f"{unidades_por_g:.0f} unidades por g (cada unidade vale {1000 / unidades_por_g:.2f} mg). Parado, o robô "
         "mede 1 g; trancos, batidas e a vibração do motor passam disso por instantes.",
-        "O ângulo pelo acelerômetro usa só a proporção entre os eixos X e Z, então nenhuma conta muda com a escala: "
+        "O ângulo pelo acelerômetro usa só a proporção entre os eixos Y e Z, então nenhuma conta muda com a escala: "
         "ela decide a resolução e o ponto em que o sensor satura (corta a leitura e o ângulo daquele instante sai "
         "errado).",
         "Escala menor (±2 g): mais resolução, mas uma batida acima de 2 g é cortada. Escala maior (±16 g): nunca "
