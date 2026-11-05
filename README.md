@@ -1,14 +1,5 @@
 # Robô equilibrista — Arduino Nano
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/ilustracao-robo-escuro.png">
-  <img alt="Ilustração simplificada da estrutura e componentes do robô equilibrista" src="docs/ilustracao-robo.png" width="720">
-</picture>
-
-</div>
-
 Robô de duas rodas com pêndulo invertido que se equilibra sozinho. As duas rodas são movidas por um **único micromotor de corrente contínua (DC, *Direct Current*) com eixo passante**, permitindo apenas movimento longitudinal (frente e ré).
 
 O firmware está em [`robo_equilibrista/robo_equilibrista.ino`](robo_equilibrista/robo_equilibrista.ino). Não utiliza bibliotecas externas: a comunicação com a unidade de medição inercial (IMU, *Inertial Measurement Unit*) MPU6050 é feita diretamente nos registradores via barramento I2C (*Inter-Integrated Circuit*, através de `<Wire.h>`) a 400 kHz, sincronizada a 200 Hz por interrupção de hardware.
@@ -55,31 +46,6 @@ O chassi é modular, desenhado em software de desenho assistido por computador (
 </picture>
 
 </div>
-
-```text
-  BATERIA 2S (7,4 V)
-    (+) ──[ CHAVE ]──┬─────────────────────────────► MX1508  (+)
-                     └─────────────────────────────► Nano    VIN
-    (−) ─────────────┬─────────────────────────────► MX1508  (−)
-                     └─────────────────────────────► Nano    GND  [TERRA COMUM]
-
-  ARDUINO NANO                  MX1508                     MOTOR TT
-  ┌───────────┐                ┌───────────────┐          ┌─────────┐
-  │        D9 ├───────────────►│ IN1   MOTOR-A ├──────────┤    M    │
-  │       D10 ├───────────────►│ IN2   MOTOR-A ├──────────┤ 2 rodas │
-  │           │                │ IN3  (livre)  │          └─────────┘
-  │           │                │ IN4  (livre)  │
-  │           │                └───────────────┘
-  │           │
-  │           │                 MPU6050 (GY-521)
-  │           │                ┌───────────────┐
-  │        5V ├────────────────┤ VCC           │
-  │       GND ├────────────────┤ GND           │
-  │        A5 ├────────────────┤ SCL           │
-  │        A4 ├────────────────┤ SDA           │
-  │        D2 │◄───────────────┤ INT           │ (interrupção a 200 Hz)
-  └───────────┘                └───────────────┘
-```
 
 | Pino Nano | Conexão | Função |
 |---|---|---|
@@ -140,6 +106,12 @@ Para calibrar visualmente sem digitar comandos à mão, utilize a interface em m
 ```bash
 python3 ferramentas/pid-robot
 ```
+
+<div align="center">
+
+<img src="docs/pid-robot-terminal.png" alt="Interface de terminal do pid-robot com ajuste ao vivo e telemetria" width="760">
+
+</div>
 
 | Teclas | Função |
 |:---:|---|
