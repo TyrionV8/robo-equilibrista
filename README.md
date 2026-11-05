@@ -1,7 +1,6 @@
 # Robô equilibrista — Arduino Nano
 
-Robô de duas rodas com pêndulo invertido que se equilibra sozinho. As duas rodas são movidas por um **único micromotor de corrente contínua (DC, *Direct Current*) com eixo passante**, permitindo apenas movimento longitudinal (frente e ré).
-
+Robô de duas rodas com pêndulo invertido que se equilibra sozinho.
 O firmware está em [`robo_equilibrista/robo_equilibrista.ino`](robo_equilibrista/robo_equilibrista.ino). Não utiliza bibliotecas externas: a comunicação com a unidade de medição inercial (IMU, *Inertial Measurement Unit*) MPU6050 é feita diretamente nos registradores via barramento I2C (*Inter-Integrated Circuit*, através de `<Wire.h>`) a 400 kHz, sincronizada a 200 Hz por interrupção de hardware.
 
 ---
@@ -13,7 +12,7 @@ O firmware está em [`robo_equilibrista/robo_equilibrista.ino`](robo_equilibrist
 | **Arduino Nano** | ATmega328P (16 MHz, 5 V) | Controlador da malha e telemetria |
 | **MPU6050 (GY-521)** | Acelerômetro + giroscópio de 6 eixos | Medição inercial e pulso de interrupção em D2 |
 | **MX1508** | Ponte H dupla (2 a 10 V, 1,5 A por canal) | Driver do motor por modulação por largura de pulso (PWM, *Pulse-Width Modulation*) |
-| **Motor DC TT com redução** | 3 a 6 V, redução 1:48, 200 RPM (*Rotations Per Minute*), eixo duplo | Movimenta ambas as rodas em conjunto |
+| **Motor DC TT com redução** | 3 a 6 V, redução 1:48, 200 RPM (*Rotations Per Minute*), eixo duplo | Movimenta as rodas |
 | **2 baterias Li-ion 18650** | Em série (7,4 V nominais / 8,4 V pico) + suporte | Alimentação de potência e lógica |
 | **Chave liga/desliga** | Mini chave alavanca | Seccionamento da alimentação |
 | **Capacitores** | 100 µF eletrolítico + 100 nF cerâmico | Filtram surtos da ponte H e ruídos de escova do motor |
