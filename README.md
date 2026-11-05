@@ -2,7 +2,10 @@
 
 <div align="center">
 
-<img src="estrutura_CAD/images/BOT.png" alt="Renderização 3D da estrutura do robô equilibrista" width="280">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/ilustracao-robo-escuro.png">
+  <img alt="Ilustração simplificada da estrutura e componentes do robô equilibrista" src="docs/ilustracao-robo.png" width="720">
+</picture>
 
 </div>
 
