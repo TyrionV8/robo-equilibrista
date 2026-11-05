@@ -1,6 +1,8 @@
 # Robô equilibrista — Arduino Nano
 
 Robô de duas rodas com pêndulo invertido que se equilibra sozinho.
+
+A autoria deste projeto compreende o **código** (firmware em C++ e ferramenta de calibração em Python) e o **circuito elétrico**. A **modelagem para impressão 3D** foi utilizada pronta, disponibilizada pelo professor Roberto.
 O firmware está em [`robo_equilibrista/robo_equilibrista.ino`](robo_equilibrista/robo_equilibrista.ino). Não utiliza bibliotecas externas: a comunicação com a unidade de medição inercial (IMU, *Inertial Measurement Unit*) MPU6050 é feita diretamente nos registradores via barramento I2C (*Inter-Integrated Circuit*, através de `<Wire.h>`) a 400 kHz, sincronizada a 200 Hz por interrupção de hardware.
 
 ---
@@ -21,7 +23,9 @@ O firmware está em [`robo_equilibrista/robo_equilibrista.ino`](robo_equilibrist
 
 ## Estrutura Mecânica e Arquivos 3D (CAD)
 
-O chassi é modular, desenhado em software de desenho assistido por computador (CAD, *Computer-Aided Design*) e interligado por 4 hastes cilíndricas de $1/4''$ (~6 mm). Os arquivos STL (*Stereolithography*) para impressão 3D estão em [`estrutura_CAD/files/`](estrutura_CAD/files/):
+O chassi é modular, desenhado em software de desenho assistido por computador (CAD, *Computer-Aided Design*) e interligado por 4 hastes cilíndricas de $1/4''$ (~6 mm). A modelagem foi disponibilizada pronta pelo professor Roberto (projeto original de Mczapla no Thingiverse, [thing:7091364](https://www.thingiverse.com/thing:7091364), CC BY-SA 4.0).
+
+Os arquivos STL (*Stereolithography*) para impressão 3D estão em [`estrutura_CAD/files/`](estrutura_CAD/files/):
 
 | Arquivo STL | Nível | Função |
 |---|:---:|---|
@@ -31,7 +35,7 @@ O chassi é modular, desenhado em software de desenho assistido por computador (
 | [`UpperNano_v40.stl`](estrutura_CAD/files/UpperNano_v40.stl) | Superior | Berço inferior para o Nano e suporte superior para 2 baterias 18650 |
 | [`UpperESP32C3_v40.stl`](estrutura_CAD/files/UpperESP32C3_v40.stl) | Superior | Variante alternativa para microcontrolador ESP32-C3 Super Mini |
 
-> As baterias no topo elevam intencionalmente o centro de massa, aumentando a inércia rotacional do pêndulo invertido. Isso torna o tombamento mais lento, facilitando a ação corretiva da malha proporcional-integral-derivativa (PID). Projeto original por Mczapla no Thingiverse ([thing:7091364](https://www.thingiverse.com/thing:7091364), CC BY-SA 4.0).
+> As baterias no topo elevam intencionalmente o centro de massa, aumentando a inércia rotacional do pêndulo invertido. Isso torna o tombamento mais lento, facilitando a ação corretiva da malha proporcional-integral-derivativa (PID).
 
 ---
 
