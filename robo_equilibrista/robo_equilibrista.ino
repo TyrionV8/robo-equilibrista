@@ -1,7 +1,7 @@
 /*
  * =============================================================================
  *   ROBÔ EQUILIBRISTA
- *   Arduino Nano + MPU6050 (GY-521) + MX1508 — um único motor move as 2 rodas
+ *   Arduino Uno/Nano + MPU6050 (GY-521) + MX1508 — dois motores (um por roda)
  * =============================================================================
  *
  *   A IDEIA EM UMA FRASE
@@ -25,9 +25,12 @@
  *     MPU6050 SDA ........ Nano A4
  *     MPU6050 SCL ........ Nano A5
  *     MPU6050 INT ........ Nano D2   (interrupção)
- *     MX1508  IN1 ........ Nano D9   (PWM)
- *     MX1508  IN2 ........ Nano D10  (PWM)
- *     MX1508  MOTOR-A .... os dois fios do motor
+ *     MX1508  IN1 ........ D9   (PWM Timer 1 — motor A frente)
+ *     MX1508  IN2 ........ D10  (PWM Timer 1 — motor A ré)
+ *     MX1508  IN3 ........ D3   (PWM Timer 2 — motor B frente)
+ *     MX1508  IN4 ........ D11  (PWM Timer 2 — motor B ré)
+ *     MX1508  MOTOR-A .... os dois fios do motor A (roda direita)
+ *     MX1508  MOTOR-B .... os dois fios do motor B (roda esquerda)
  *     Bateria + (via chave) ... MX1508 "+"  e  Nano VIN
  *     Bateria − ............... MX1508 "−"  e  Nano GND   (terra comum!)
  *
@@ -84,10 +87,12 @@
 //  1. PINOS
 // =============================================================================
 
-const int PINO_MOTOR_IN1 = 9;    // MX1508 IN1 — precisa ser um pino com PWM (~)
-const int PINO_MOTOR_IN2 = 10;   // MX1508 IN2 — precisa ser um pino com PWM (~)
+const int PINO_MOTOR_IN1 = 9;    // MX1508 IN1 (Motor A frente) — PWM Timer 1 (490 Hz)
+const int PINO_MOTOR_IN2 = 10;   // MX1508 IN2 (Motor A ré)     — PWM Timer 1 (490 Hz)
+const int PINO_MOTOR_IN3 = 3;    // MX1508 IN3 (Motor B frente) — PWM Timer 2 (490 Hz)
+const int PINO_MOTOR_IN4 = 11;   // MX1508 IN4 (Motor B ré)     — PWM Timer 2 (490 Hz)
 const int PINO_LED       = 13;   // LED da própria placa: aceso = equilibrando
-const int PINO_INT_MPU   = 2;    // MPU6050 INT — no Nano, só D2 e D3 têm interrupção externa
+const int PINO_INT_MPU   = 2;    // MPU6050 INT — interrupção externa INT0
 
 // SDA e SCL do MPU6050 ficam em A4 e A5. No Nano esses pinos são fixos para o
 // I2C, por isso não aparecem aqui.
@@ -131,8 +136,9 @@ float anguloDeEquilibrio = 0.0;
 // =============================================================================
 
 // Descubra com o robô no ar (veja o README). Troque se estiver ao contrário.
-const bool INVERTER_SENTIDO_DO_ANGULO = false;
-const bool INVERTER_SENTIDO_DO_MOTOR  = false;
+const bool INVERTER_SENTIDO_DO_ANGULO  = false;
+const bool INVERTER_SENTIDO_DO_MOTOR   = true;    // Motor A (IN1/IN2)
+const bool INVERTER_SENTIDO_DO_MOTOR_B = false;   // Motor B (IN3/IN4, montado espelhado)
 
 // Motores pequenos não giram com PWM baixo — só zumbem. Qualquer comando
 // diferente de zero começa a partir deste valor ("zona morta").
@@ -358,6 +364,8 @@ void setup() {
 
   pinMode(PINO_MOTOR_IN1, OUTPUT);
   pinMode(PINO_MOTOR_IN2, OUTPUT);
+  pinMode(PINO_MOTOR_IN3, OUTPUT);
+  pinMode(PINO_MOTOR_IN4, OUTPUT);
   pinMode(PINO_LED, OUTPUT);
   pararMotor();
 
@@ -567,7 +575,7 @@ void atualizarAngulo(const LeituraDoSensor &leitura, float segundosDesdeOUltimoC
 // dá um pico para o lado errado num tranco e volta devagar), ponha um sinal de
 // menos AQUI — só aqui.
 float velocidadeDeGiroCrua(const LeituraDoSensor &leitura) {
-  return leitura.giroX / UNIDADES_POR_GRAU_POR_SEGUNDO;
+  return -leitura.giroX / UNIDADES_POR_GRAU_POR_SEGUNDO;
 }
 
 float calcularAnguloPeloAcelerometro(const LeituraDoSensor &leitura) {
@@ -725,16 +733,15 @@ void zerarPID() {
 //      0      PWM    gira para trás
 //      0      0      solto (roda livre)
 
-void acionarMotor(float comando) {
-  ultimoComando = comando;
-
-  if (INVERTER_SENTIDO_DO_MOTOR) {
+void acionarUmMotor(int pinoFrente, int pinoRe, float comando, bool inverter) {
+  if (inverter) {
     comando = -comando;
   }
 
   int forca = (int)fabs(comando);   // de 0 a 255, sem o sinal
   if (forca == 0) {
-    pararMotor();
+    analogWrite(pinoFrente, 0);
+    analogWrite(pinoRe, 0);
     return;
   }
 
@@ -743,17 +750,31 @@ void acionarMotor(float comando) {
   int pwm = map(forca, 1, PWM_MAXIMO, pwmMinimo, PWM_MAXIMO);
 
   if (comando > 0) {
-    analogWrite(PINO_MOTOR_IN1, pwm);   // para a frente
-    analogWrite(PINO_MOTOR_IN2, 0);
+    analogWrite(pinoFrente, pwm);   // para a frente
+    analogWrite(pinoRe, 0);
   } else {
-    analogWrite(PINO_MOTOR_IN1, 0);     // para trás
-    analogWrite(PINO_MOTOR_IN2, pwm);
+    analogWrite(pinoFrente, 0);     // para trás
+    analogWrite(pinoRe, pwm);
   }
+}
+
+void acionarMotor(float comando) {
+  ultimoComando = comando;
+
+  if ((int)fabs(comando) == 0) {
+    pararMotor();
+    return;
+  }
+
+  acionarUmMotor(PINO_MOTOR_IN1, PINO_MOTOR_IN2, comando, INVERTER_SENTIDO_DO_MOTOR);
+  acionarUmMotor(PINO_MOTOR_IN3, PINO_MOTOR_IN4, comando, INVERTER_SENTIDO_DO_MOTOR_B);
 }
 
 void pararMotor() {
   analogWrite(PINO_MOTOR_IN1, 0);
   analogWrite(PINO_MOTOR_IN2, 0);
+  analogWrite(PINO_MOTOR_IN3, 0);
+  analogWrite(PINO_MOTOR_IN4, 0);
   ultimoComando = 0.0;
 }
 
