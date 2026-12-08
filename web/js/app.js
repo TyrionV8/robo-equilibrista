@@ -10,6 +10,7 @@
     dirtyParams: new Set(),
     autoSendTimers: new Map(),
     eventSource: null,
+    localEngine: null,
   };
 
   const dom = {
@@ -21,6 +22,12 @@
     btnModoSimulador: document.getElementById("btn-modo-simulador"),
     btnPlacaUno: document.getElementById("btn-placa-uno"),
     btnPlacaNano: document.getElementById("btn-placa-nano"),
+    btnMotores2: document.getElementById("btn-motores-2"),
+    btnMotores1: document.getElementById("btn-motores-1"),
+    legendIn1: document.getElementById("legend-in1"),
+    legendIn2: document.getElementById("legend-in2"),
+    legendMotorB: document.getElementById("legend-motor-b"),
+    pwmPanelTitle: document.getElementById("pwm-panel-title"),
     portCluster: document.getElementById("port-cluster"),
     selectPorta: document.getElementById("select-porta"),
     btnAtualizarPortas: document.getElementById("btn-atualizar-portas"),
@@ -108,6 +115,21 @@
   const scopeView = new window.TelemetryScope(dom.scopeCanvas);
 
   async function apiPost(url, body) {
+    if (state.localEngine) {
+      const eng = state.localEngine;
+      if (url === "/api/modo") return eng.definirModo(body.modo);
+      if (url === "/api/comando") return eng.enviarComando(body.comando);
+      if (url === "/api/parametro") return eng.enviarParametro(body.nome, body.valor);
+      if (url === "/api/simulador") return eng.acaoSimulador(body.acao, body.valor);
+      if (url === "/api/porta") {
+        if (body.pausar === true) {
+          await eng.desconectarUsb(true);
+          return { ok: true };
+        }
+        return eng.conectarUsb();
+      }
+      return { ok: false, mensagem: "Ação indisponível no modo web." };
+    }
     try {
       const resp = await fetch(url, {
         method: "POST",
@@ -159,6 +181,10 @@
       dom.statusSubtitle.textContent = `Simulador físico ativo · malha PID a ${e.taxa_int_hz || 200} Hz`;
     } else if (snap.porta_conectada) {
       dom.statusSubtitle.textContent = `Conectado em ${snap.porta_conectada} · 115200 baud · ${snap.total_pacotes_rx || 0} pacotes recebidos`;
+    } else if (snap.web_serial_mode) {
+      dom.statusSubtitle.textContent = snap.web_serial_suportada
+        ? "Modo Web Serial (Chrome/Edge): clique em 'Conectar USB' para selecionar o Arduino"
+        : "Navegador sem Web Serial API: use Chrome/Edge para USB ou teste no Simulador";
     } else if (snap.conexao_pausada) {
       dom.statusSubtitle.textContent = "Porta liberada para gravação pela Arduino IDE";
     } else if (snap.ultimo_erro_conexao) {
@@ -168,7 +194,17 @@
     }
 
     dom.metricRx.textContent = `${(snap.taxa_rx_hz || 0).toFixed(1)} Hz`;
-    dom.btnAlternarPorta.textContent = snap.conexao_pausada ? "Reconectar porta" : "Liberar porta";
+    if (snap.web_serial_mode) {
+      dom.selectPorta.classList.add("hidden");
+      dom.btnAtualizarPortas.classList.add("hidden");
+      dom.btnAlternarPorta.textContent = snap.porta_conectada ? "Liberar porta" : "Conectar USB";
+      dom.btnAlternarPorta.classList.toggle("accent", !snap.porta_conectada);
+    } else {
+      dom.selectPorta.classList.remove("hidden");
+      dom.btnAtualizarPortas.classList.remove("hidden");
+      dom.btnAlternarPorta.textContent = snap.conexao_pausada ? "Reconectar porta" : "Liberar porta";
+      dom.btnAlternarPorta.classList.remove("accent");
+    }
     dom.btnToggleTelemetria.textContent = `Telemetria: ${snap.telemetria_ligada === false ? "desligada" : "ligada"}`;
 
     // Portas disponíveis
@@ -563,6 +599,22 @@
     circuitView.setBoardType("nano");
   });
 
+  function setMotorCountUi(count) {
+    const isTwo = count === 2;
+    dom.btnMotores2.classList.toggle("active", isTwo);
+    dom.btnMotores1.classList.toggle("active", !isTwo);
+    dom.legendIn1.textContent = isTwo ? "IN1/IN3 (D9/D3)" : "IN1 (D9)";
+    dom.legendIn2.textContent = isTwo ? "IN2/IN4 (D10/D11)" : "IN2 (D10)";
+    dom.legendMotorB.classList.toggle("hidden", !isTwo);
+    dom.pwmPanelTitle.textContent = isTwo
+      ? "Sinais PWM (D9/D10 · D3/D11) e Termos PID"
+      : "Sinais PWM (D9 / D10) e Termos PID";
+    circuitView.setMotorCount(count);
+    pwmWaveView.setMotorCount(count);
+  }
+  dom.btnMotores2.addEventListener("click", () => setMotorCountUi(2));
+  dom.btnMotores1.addEventListener("click", () => setMotorCountUi(1));
+
   dom.selectPorta.addEventListener("change", () => {
     apiPost("/api/porta", { porta: dom.selectPorta.value });
   });
@@ -574,6 +626,14 @@
   });
 
   dom.btnAlternarPorta.addEventListener("click", () => {
+    if (state.localEngine) {
+      if (state.snapshot && state.snapshot.porta_conectada) {
+        apiPost("/api/porta", { pausar: true });
+      } else {
+        apiPost("/api/porta", { pausar: false });
+      }
+      return;
+    }
     const pausada = Boolean(state.snapshot && state.snapshot.conexao_pausada);
     apiPost("/api/porta", { pausar: !pausada });
   });
@@ -654,6 +714,12 @@
 
   // Modal C++
   dom.btnExportarCpp.addEventListener("click", async () => {
+    if (state.localEngine) {
+      dom.cppCodePre.textContent = state.localEngine.exportarCpp();
+      dom.copyFeedback.textContent = "";
+      dom.modalCpp.classList.remove("hidden");
+      return;
+    }
     const resp = await fetch("/api/exportar-cpp");
     const data = await resp.json();
     dom.cppCodePre.textContent = data.codigo_cpp || "";
@@ -682,6 +748,30 @@
     window.requestAnimationFrame(animate);
   }
 
-  connectSse();
+  // Detecta automaticamente se há servidor Python local ou se está em hospedagem estática (GitHub Pages / Web Serial)
+  async function iniciarTransporte() {
+    const isFile = window.location.protocol === "file:";
+    if (!isFile) {
+      try {
+        const ctrl = new AbortController();
+        const tid = window.setTimeout(() => ctrl.abort(), 1200);
+        const resp = await fetch("./api/estado", { signal: ctrl.signal, cache: "no-store" });
+        window.clearTimeout(tid);
+        if (resp.ok) {
+          const snap = await resp.json();
+          if (snap && Array.isArray(snap.definicoes_parametros)) {
+            applyFullState(snap);
+            connectSse();
+            return;
+          }
+        }
+      } catch (_err) {
+        // Sem backend Python: ativa motor local no navegador (Web Serial API + Simulador)
+      }
+    }
+    state.localEngine = new window.BrowserEngine(applyFullState, applyTelemetryPacket);
+  }
+
+  iniciarTransporte();
   window.requestAnimationFrame(animate);
 })();

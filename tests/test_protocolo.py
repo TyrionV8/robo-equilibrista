@@ -82,6 +82,10 @@ class TestProtocolo(unittest.TestCase):
         self.assertEqual(el["led_d13"], "aceso")
         self.assertGreater(el["pwm_in1"], 40)
         self.assertEqual(el["pwm_in2"], 0)
+        self.assertEqual(el["pwm_in3"], el["pwm_in1"])
+        self.assertEqual(el["pwm_in4"], 0)
+        self.assertTrue(el["ponte_h_b"]["q5"])
+        self.assertTrue(el["ponte_h_b"]["q8"])
 
         # Caído: corta motor
         el_caido = calcular_estado_eletrico(tel, params, "caido", None)

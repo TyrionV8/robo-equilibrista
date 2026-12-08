@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <header class="topbar">
@@ -31,6 +31,11 @@
       <div class="control-group" role="group" aria-label="Modelo da placa no diagrama">
         <button class="seg-btn active" id="btn-placa-uno" data-placa="uno" title="Mostrar pinagem na placa Arduino Uno">Arduino Uno</button>
         <button class="seg-btn" id="btn-placa-nano" data-placa="nano" title="Mostrar pinagem na placa Arduino Nano">Arduino Nano</button>
+      </div>
+
+      <div class="control-group" role="group" aria-label="Configuração de motores">
+        <button class="seg-btn active" id="btn-motores-2" data-motores="2" title="Dois motores independentes (MOTOR-A em D9/D10 e MOTOR-B em D3/D11)">2 motores</button>
+        <button class="seg-btn" id="btn-motores-1" data-motores="1" title="Um único motor de eixo duplo (MOTOR-A em D9/D10)">1 motor</button>
       </div>
 
       <div class="port-cluster" id="port-cluster">
@@ -83,9 +88,10 @@
           <li><span class="swatch" style="background:var(--w-sda)"></span>SDA (A4)</li>
           <li><span class="swatch" style="background:var(--w-scl)"></span>SCL (A5)</li>
           <li><span class="swatch" style="background:var(--w-int)"></span>INT (D2)</li>
-          <li><span class="swatch" style="background:var(--w-in1)"></span>IN1 (D9)</li>
-          <li><span class="swatch" style="background:var(--w-in2)"></span>IN2 (D10)</li>
-          <li><span class="swatch" style="background:var(--w-motor)"></span>Motor</li>
+          <li><span class="swatch" style="background:var(--w-in1)"></span><span id="legend-in1">IN1/IN3 (D9/D3)</span></li>
+          <li><span class="swatch" style="background:var(--w-in2)"></span><span id="legend-in2">IN2/IN4 (D10/D11)</span></li>
+          <li><span class="swatch" style="background:var(--w-motor)"></span>Motores</li>
+          <li id="legend-motor-b"><span class="swatch dashed"></span>tracejado = Motor B</li>
         </ul>
       </div>
 
@@ -141,7 +147,7 @@
 
       <section class="panel pwm-panel" aria-label="Sinais PWM e termos do controlador PID">
         <div class="panel-head compact">
-          <h2>Sinais PWM (D9 / D10) e Termos PID</h2>
+          <h2 id="pwm-panel-title">Sinais PWM (D9/D10 · D3/D11) e Termos PID</h2>
           <span class="mono-dim" id="pwm-pipeline-note">PID 0 → Motor 0</span>
         </div>
         <div class="pwm-canvas-wrap">
@@ -241,8 +247,10 @@
               <tr><td class="mono">A5</td><td class="mono">MPU6050 SCL</td><td>Linha de relógio do barramento I²C (400 kHz).</td></tr>
               <tr><td class="mono">D2</td><td class="mono">MPU6050 INT</td><td>Interrupção externa (<code>INT0</code>): pulso a cada nova leitura (200 Hz padrão).</td></tr>
               <tr><td class="mono">5V / GND</td><td class="mono">MPU6050 VCC / GND</td><td>Alimentação lógica do módulo GY-521 (regulador interno de 3,3 V).</td></tr>
-              <tr><td class="mono">D9 (~PWM)</td><td class="mono">MX1508 IN1</td><td>Saída PWM do Timer 1: aciona o motor para a frente.</td></tr>
-              <tr><td class="mono">D10 (~PWM)</td><td class="mono">MX1508 IN2</td><td>Saída PWM do Timer 1: aciona o motor para trás (ré).</td></tr>
+              <tr><td class="mono">D9 (~PWM)</td><td class="mono">MX1508 IN1</td><td>Saída PWM do Timer 1 (490 Hz): aciona o Motor A (roda direita) para a frente.</td></tr>
+              <tr><td class="mono">D10 (~PWM)</td><td class="mono">MX1508 IN2</td><td>Saída PWM do Timer 1 (490 Hz): aciona o Motor A (roda direita) para trás (ré).</td></tr>
+              <tr><td class="mono">D3 (~PWM)</td><td class="mono">MX1508 IN3</td><td>Saída PWM do Timer 2 (490 Hz): aciona o Motor B (roda esquerda) para a frente.</td></tr>
+              <tr><td class="mono">D11 (~PWM)</td><td class="mono">MX1508 IN4</td><td>Saída PWM do Timer 2 (490 Hz): aciona o Motor B (roda esquerda) para trás (ré).</td></tr>
               <tr><td class="mono">D13 (LED)</td><td class="mono">LED interno L</td><td>Aceso = equilibrando; piscando = calibrando/erro; apagado = caído.</td></tr>
               <tr><td class="mono">VIN / GND</td><td class="mono">Bateria 2S (+ / −)</td><td>7,4 V nominais (máx. 8,4 V) via chave geral. Terra comum obrigatório.</td></tr>
             </tbody>
@@ -285,9 +293,10 @@
     </div>
   </div>
 
-  <script src="/js/circuit.js"></script>
-  <script src="/js/robot_view.js"></script>
-  <script src="/js/scope.js"></script>
-  <script src="/js/app.js"></script>
+  <script src="./js/local_engine.js"></script>
+  <script src="./js/circuit.js"></script>
+  <script src="./js/robot_view.js"></script>
+  <script src="./js/scope.js"></script>
+  <script src="./js/app.js"></script>
 </body>
 </html>

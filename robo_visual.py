@@ -80,7 +80,7 @@ def abrir_interface(url: str, janela_app: bool) -> None:
 
 def main() -> int:
     args = construir_parser().parse_args()
-    raiz = Path(__file__).resolve().parent
+    raiz = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
     pasta_web = raiz / "web"
 
     gerenciador = GerenciadorCircuito(

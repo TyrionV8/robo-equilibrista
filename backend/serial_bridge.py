@@ -39,7 +39,7 @@ from .protocolo import (
 from .simulador import SimuladorRobo
 
 
-PADROES_PORTA_LINUX = ("/dev/ttyUSB*", "/dev/ttyACM*")
+PADROES_PORTA_LINUX = ("/dev/ttyUSB*", "/dev/ttyACM*", "/dev/cu.usbserial*", "/dev/cu.usbmodem*")
 INTERVALO_ENTRE_COMANDOS_S = 0.08
 INTERVALO_RECONEXAO_S = 1.5
 ATRASO_PEDIDO_VALORES_S = 3.8
@@ -577,7 +577,7 @@ class GerenciadorCircuito:
             self.telemetria.update(dados)
             self.telemetria_ligada = True
             # Se chegar telemetria antes do anúncio de fase, infere estado coerente
-            if self.fase_firmware in ("desconectado", "iniciando"):
+            if self.fase_firmware in ("desconectado", "iniciando", "calibrando"):
                 if abs(self.telemetria.get("comando_motor", 0.0)) > 0 or abs(self.telemetria.get("termo_P", 0.0)) > 0:
                     self.fase_firmware = "equilibrando"
                 else:

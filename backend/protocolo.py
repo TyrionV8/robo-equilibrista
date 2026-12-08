@@ -371,6 +371,13 @@ def calcular_estado_eletrico(
         "q2": sentido == "re",
         "q3": sentido == "re",
     }
+    ponte_h_b = {
+        "modo": ponte_h["modo"],
+        "q5": sentido == "frente",
+        "q8": sentido == "frente",
+        "q6": sentido == "re",
+        "q7": sentido == "re",
+    }
 
     return {
         "angulo_deg": round(angulo, 2),
@@ -386,15 +393,22 @@ def calcular_estado_eletrico(
         "comando_motor": round(comando_motor, 1),
         "pwm_in1": pwm_in1,
         "pwm_in2": pwm_in2,
+        "pwm_in3": pwm_in1,
+        "pwm_in4": pwm_in2,
         "pwm_ativo": pwm_ativo,
         "duty_in1_pct": duty_in1,
         "duty_in2_pct": duty_in2,
+        "duty_in3_pct": duty_in1,
+        "duty_in4_pct": duty_in2,
         "tensao_d9_v": tensao_d9_v,
         "tensao_d10_v": tensao_d10_v,
+        "tensao_d3_v": tensao_d9_v,
+        "tensao_d11_v": tensao_d10_v,
         "tensao_bateria_v": TENSAO_BATERIA_NOMINAL_V,
         "tensao_motor_v": tensao_motor_v,
         "sentido_motor": sentido,
         "ponte_h": ponte_h,
+        "ponte_h_b": ponte_h_b,
         "taxa_int_hz": taxa_int_hz,
         "periodo_amostragem_ms": periodo_amostragem_ms,
         "i2c_clock_khz": 400,

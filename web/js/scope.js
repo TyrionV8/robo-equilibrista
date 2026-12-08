@@ -13,8 +13,13 @@
       this.canvas = canvas;
       this.ctx = canvas.getContext("2d");
       this.state = null;
+      this.motorCount = 2;
       this.phase = 0;
       this.lastTs = performance.now();
+    }
+
+    setMotorCount(count) {
+      this.motorCount = count === 1 ? 1 : 2;
     }
 
     updateData(snapshot) {
@@ -48,9 +53,11 @@
       ctx.fillRect(0, 0, cssW, cssH);
 
       const e = (this.state && this.state.eletrico) || {};
+      const lblFrente = this.motorCount === 2 ? "D9/D3 · IN1/IN3" : "D9 · IN1 (frente)";
+      const lblRe = this.motorCount === 2 ? "D10/D11 · IN2/IN4" : "D10 · IN2 (ré)";
       this._drawChannel(ctx, {
         x: 10, y: 10, w: cssW - 20, h: 42,
-        label: "D9 · IN1 (frente)",
+        label: lblFrente,
         duty: (e.pwm_in1 || 0) / 255,
         pwm: e.pwm_in1 || 0,
         volts: e.tensao_d9_v || 0,
@@ -60,7 +67,7 @@
 
       this._drawChannel(ctx, {
         x: 10, y: 62, w: cssW - 20, h: 42,
-        label: "D10 · IN2 (ré)",
+        label: lblRe,
         duty: (e.pwm_in2 || 0) / 255,
         pwm: e.pwm_in2 || 0,
         volts: e.tensao_d10_v || 0,

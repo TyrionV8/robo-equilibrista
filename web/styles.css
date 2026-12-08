@@ -426,6 +426,10 @@ select, input[type="text"], input[type="number"] {
   display: inline-block;
 }
 
+.swatch.dashed {
+  background: repeating-linear-gradient(90deg, var(--ink) 0 4px, transparent 4px 7px);
+}
+
 .circuit-stage {
   flex: 1;
   min-height: 490px;

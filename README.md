@@ -9,11 +9,11 @@ Compatível diretamente com o protocolo serial a **115200 baud** do firmware [`r
 ## O que a interface mostra em tempo real
 
 - **Diagrama elétrico interativo (SVG animado a 60 FPS)**:
-  - Alternância instantânea entre **Arduino Uno** e **Arduino Nano** com roteamento fiel aos pinos reais (`A4`, `A5`, `D2`, `D9`, `D10`, `5V`, `GND`, `VIN`).
+  - Alternância instantânea entre **Arduino Uno** e **Arduino Nano** e entre **2 motores** (padrão: Motor A em `D9`/`D10` e Motor B em `D3`/`D11`) e **1 motor** (eixo duplo em `D9`/`D10`).
   - **LED interno `L` (`D13`)**, LEDs `TX`/`RX` da USB e LED `ON` acompanhando o estado real da placa (calibrando, equilibrando, caído ou falha).
   - **Barramento I²C** (*Inter-Integrated Circuit*, 400 kHz em `A4`/`A5`) e **linha de interrupção `INT → D2`** animados na frequência real configurada (`divisor_amostragem`), destacando automaticamente o fio em vermelho caso o firmware reporte falha no sensor ou na interrupção.
-  - **Driver MX1508 com esquema interno da ponte H**: mostra quais transistores (`Q1+Q4` para frente ou `Q2+Q3` para ré) estão conduzindo a cada instante e inverte a direção da corrente nos fios `MOTOR-A`.
-  - **Motor DC TT e rodas** girando no sentido e na intensidade proporcionais à modulação por largura de pulso (**PWM**, *Pulse-Width Modulation*) já corrigida pela zona morta (`pwm_minimo`).
+  - **Driver MX1508 com esquema interno da ponte H dupla**: mostra os transistores em condução nos canais `A` (`Q1..Q4`) e `B` (`Q5..Q8`) em tempo real e inverte a direção da corrente nos fios `MOTOR-A` e `MOTOR-B`.
+  - **Motores DC TT e rodas** girando no sentido e na intensidade proporcionais à modulação por largura de pulso (**PWM**, *Pulse-Width Modulation*) já corrigida pela zona morta (`pwm_minimo`).
   - **Inspetor técnico**: clicar em qualquer placa, capacitor, bateria ou fio exibe a função elétrica e as grandezas medidas ao vivo.
 - **Vista lateral física do robô**: exibe a inclinação medida ($\theta$, em graus), o alvo efetivo (`angulo_equilibrio + termo_V`, em graus), a zona de rearme ($\pm 3^\circ$), os limites de queda ($\pm\text{angulo\_queda}$), o giro da roda e o vetor de força.
 - **Sinais PWM (`D9` e `D10`) e decomposição PID**: exibe as ondas quadradas de 0 a 5 V com ciclo ativo em `%`, tensão média estimada em volts (`V`) e barras divergentes dos termos `P`, `I`, `D` e `V`.
@@ -23,7 +23,23 @@ Compatível diretamente com o protocolo serial a **115200 baud** do firmware [`r
 
 ---
 
-## Requisitos e execução
+## Uso direto no navegador (Windows, Linux, macOS — sem instalar nada)
+
+A versão web está hospedada no GitHub Pages e usa a **Web Serial API** diretamente pelo navegador:
+
+- **Endereço:** https://tyrionv8.github.io/robo-equilibrista-visual/
+- **Navegadores compatíveis com USB:** Google Chrome, Microsoft Edge, Brave ou Opera.
+- **Passos:** abra o endereço acima, plugue o Arduino na USB e clique em **Conectar USB** (funciona em Windows `COM*`, Linux `/dev/ttyUSB*`/`/dev/ttyACM*` e macOS; o modo **Simulador** funciona em qualquer navegador).
+
+---
+
+## Executáveis portáteis (`.exe` para Windows e binário Linux)
+
+O workflow [`.github/workflows/build-executables.yml`](.github/workflows/build-executables.yml) gera automaticamente o executável único `robo-equilibrista-visual.exe` (Windows, com `pyserial` embutido) e `robo-equilibrista-visual-linux` (Linux) na aba **Actions** do GitHub — basta baixar, copiar e executar sem instalar Python.
+
+---
+
+## Requisitos e execução local via Python
 
 - Python **3.10+** (nenhum pacote via `pip` é necessário no Linux; no Windows, `pyserial` é usado como alternativa caso `termios` não exista).
 - Navegador web moderno (Chrome, Chromium ou Firefox).
@@ -55,7 +71,8 @@ O servidor local sobe em `http://127.0.0.1:8765`, abre a interface no navegador 
 | **A4** / **A5** | MPU6050 `SDA` / `SCL` | Barramento I²C a 400 kHz (endereço `0x68`) |
 | **D2** | MPU6050 `INT` | Interrupção externa `INT0` em $f_s = \frac{1000}{1 + \text{divisor}}$ Hz (padrão 200 Hz) |
 | **5V** / **GND** | MPU6050 `VCC` / `GND` | Alimentação lógica de 5 V (módulo GY-521 regula para 3,3 V) |
-| **D9** (`~`) / **D10** (`~`) | MX1508 `IN1` / `IN2` | Saídas PWM de 0 a 255 (Timer 1): `D9` = frente, `D10` = ré |
+| **D9** (`~`) / **D10** (`~`) | MX1508 `IN1` / `IN2` | Saídas PWM do Timer 1 (490 Hz): Motor A (`D9` = frente, `D10` = ré) |
+| **D3** (`~`) / **D11** (`~`) | MX1508 `IN3` / `IN4` | Saídas PWM do Timer 2 (490 Hz): Motor B (`D3` = frente, `D11` = ré) na variante de 2 motores |
 | **D13** | LED interno `L` | Aceso = equilibrando; piscando = calibrando/falha; apagado = caído |
 | **VIN** / **GND** | Bateria 2S `+` / `−` | 7,4 V nominais (8,4 V máx.) via chave geral; terra comum obrigatório |
 
