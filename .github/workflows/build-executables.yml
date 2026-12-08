@@ -71,6 +71,7 @@ jobs:
         run: |
           chmod +x release-files/robo-equilibrista-visual-linux
           gh release create "${GITHUB_REF_NAME}" \
+            --repo "${GITHUB_REPOSITORY}" \
             release-files/robo-equilibrista-visual.exe \
             release-files/robo-equilibrista-visual-linux \
             --title "Monitor Visual do Robô Equilibrista ${GITHUB_REF_NAME}" \
