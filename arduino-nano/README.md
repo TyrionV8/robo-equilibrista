@@ -1,9 +1,21 @@
-# Robô equilibrista — Arduino Nano
+# Versão 1: Arduino Nano
 
-Robô de duas rodas com pêndulo invertido que se equilibra sozinho.
+Firmware, circuito, estrutura impressa, modelagem e registros de sintonia da primeira versão
+do robô. A autoria desta versão compreende o **código** (firmware em C++ e ferramentas em
+Python) e o **circuito elétrico**. A **estrutura para impressão 3D** foi usada pronta,
+disponibilizada pelo professor Roberto (projeto original de Mczapla, licença CC BY-SA 4.0).
 
-A autoria deste projeto compreende o **código** (firmware em C++ e ferramenta de calibração em Python) e o **circuito elétrico**. A **modelagem para impressão 3D** foi utilizada pronta, disponibilizada pelo professor Roberto.
-O firmware está em [`robo_equilibrista/robo_equilibrista.ino`](robo_equilibrista/robo_equilibrista.ino). Não utiliza bibliotecas externas: a comunicação com a unidade de medição inercial (IMU, *Inertial Measurement Unit*) MPU6050 é feita diretamente nos registradores via barramento I2C (*Inter-Integrated Circuit*, através de `<Wire.h>`) a 400 kHz, sincronizada a 200 Hz por interrupção de hardware.
+| Pasta | Conteúdo |
+|---|---|
+| [`firmware/`](firmware/robo_equilibrista/robo_equilibrista.ino) | Sketch único, sem bibliotecas externas (1159 linhas, comentado em português) |
+| [`hardware/`](hardware/) | Diagramas de ligação para 1 e 2 motores, nos temas claro e escuro |
+| [`estrutura-3d/`](estrutura-3d/) | Arquivos STL das bandejas e da presilha do sensor |
+| [`modelagem/`](modelagem/) | Modelo eletromecânico, diagramas de Bode e conversão de ganhos |
+| [`sintonia/`](sintonia/) | Telemetria dos testes 1 a 11, métricas e o gravador de testes com webcam |
+
+Siglas: **PID** (controlador proporcional-integral-derivativo), **IMU** (unidade de medição
+inercial), **I²C** (barramento serial de dois fios), **PWM** (modulação por largura de pulso,
+de 0 a 255), **STL** (formato de malha para impressão 3D).
 
 ---
 
@@ -11,132 +23,145 @@ O firmware está em [`robo_equilibrista/robo_equilibrista.ino`](robo_equilibrist
 
 | Peça | Especificação | Função |
 |---|---|---|
-| **Arduino Nano** | ATmega328P (16 MHz, 5 V) | Controlador da malha e telemetria |
-| **MPU6050 (GY-521)** | Acelerômetro + giroscópio de 6 eixos | Medição inercial e pulso de interrupção em D2 |
-| **MX1508** | Ponte H dupla (2 a 10 V, 1,5 A por canal) | Driver do motor por modulação por largura de pulso (PWM, *Pulse-Width Modulation*) |
-| **Motor DC TT com redução** | 3 a 6 V, redução 1:48, 200 RPM (*Rotations Per Minute*), eixo duplo | Movimenta as rodas |
-| **2 baterias Li-ion 18650** | Em série (7,4 V nominais / 8,4 V pico) + suporte | Alimentação de potência e lógica |
-| **Chave liga/desliga** | Mini chave alavanca | Seccionamento da alimentação |
-| **Capacitores** | 100 µF eletrolítico + 100 nF cerâmico | Filtram surtos da ponte H e ruídos de escova do motor |
+| Arduino Nano | ATmega328P, 16 MHz, 5 V | Executa a malha de controle e envia a telemetria |
+| MPU6050 (módulo GY-521) | Acelerômetro e giroscópio de 6 eixos | Mede a inclinação; avisa cada medição pelo pino INT |
+| MX1508 | Ponte H dupla, 2 a 10 V, 1,5 A por canal | Aciona os dois motores por PWM |
+| 2 motorredutores TT azuis | Redução 1:90, engrenagens metálicas, 3 a 6 V, 110 rpm a 6 V | Um por roda (rodas de 65 mm) |
+| 2 células Li-ion 18650 | Em série: 7,4 V nominais, 8,4 V carregadas | Alimentação, montadas no topo |
+| Chave liga/desliga | Mini chave alavanca | Corta a alimentação |
+| Capacitores | 100 µF eletrolítico e 100 nF cerâmicos | Filtram picos da ponte H e o ruído das escovas dos motores |
+
+A eletrônica (Nano, MPU6050 e MX1508) fica em uma única placa perfurada, na bandeja de
+baixo. As baterias ficam no topo.
+
+### Medidas do robô montado (08/12/2026)
+
+| Grandeza | Valor |
+|---|---|
+| Massa total | 0,398 kg (0,378 kg com o primeiro par de baterias) |
+| Raio da roda | 3,25 cm |
+| Altura da estrutura impressa | 13,0 cm, da base da bandeja inferior ao topo da superior |
+| Topo das baterias | 21,0 cm do chão |
+| Centro de massa do corpo | 9,8 cm acima do eixo das rodas |
 
 ---
 
-## Estrutura Mecânica e Arquivos 3D (CAD)
-
-O chassi é modular, desenhado em software de desenho assistido por computador (CAD, *Computer-Aided Design*) e interligado por 4 hastes cilíndricas de $1/4''$ (~6 mm). A modelagem foi disponibilizada pronta pelo professor Roberto (projeto original de Mczapla no Thingiverse, [thing:7091364](https://www.thingiverse.com/thing:7091364), CC BY-SA 4.0).
-
-Os arquivos STL (*Stereolithography*) para impressão 3D estão em [`estrutura_CAD/files/`](estrutura_CAD/files/):
-
-| Arquivo STL | Nível | Função |
-|---|:---:|---|
-| [`Base_v40.stl`](estrutura_CAD/files/Base_v40.stl) | Inferior | Berço do motor TT e furação para as 4 colunas verticais |
-| [`Clip_v40.stl`](estrutura_CAD/files/Clip_v40.stl) | Inferior | Presilha de travamento por pressão (*snap-fit*) para a IMU logo abaixo do eixo |
-| [`MidLevel_v40.stl`](estrutura_CAD/files/MidLevel_v40.stl) | Médio | Plataforma para o driver MX1508 e chave geral |
-| [`UpperNano_v40.stl`](estrutura_CAD/files/UpperNano_v40.stl) | Superior | Berço inferior para o Nano e suporte superior para 2 baterias 18650 |
-| [`UpperESP32C3_v40.stl`](estrutura_CAD/files/UpperESP32C3_v40.stl) | Superior | Variante alternativa para microcontrolador ESP32-C3 Super Mini |
-
-> As baterias no topo elevam intencionalmente o centro de massa, aumentando a inércia rotacional do pêndulo invertido. Isso torna o tombamento mais lento, facilitando a ação corretiva da malha proporcional-integral-derivativa (PID).
-
----
-
-## Pinagem e Conexões
-
-<div align="center">
+## Ligações
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/pinagem-escuro.png">
-  <img alt="Diagrama de ligações do robô equilibrista" src="docs/pinagem.png" width="85%">
+  <source media="(prefers-color-scheme: dark)" srcset="hardware/pinagem-dois-motores-escuro.png">
+  <img alt="Diagrama de ligações com dois motores: MPU6050 em A4, A5 e D2; MX1508 em D9, D10, D3 e D11" src="hardware/pinagem-dois-motores.png" width="100%">
 </picture>
 
-</div>
-
-| Pino Nano | Conexão | Função |
+| Pino do Nano | Ligação | Função |
 |---|---|---|
-| **A4** / **A5** | MPU6050 **SDA** / **SCL** | Barramento I2C a 400 kHz |
-| **D2** | MPU6050 **INT** | Interrupção externa (`INT0`): avisa cada nova medição pronta a 200 Hz |
-| **5V** / **GND** | MPU6050 **VCC** / **GND** | Alimentação lógica do sensor (módulo GY-521 tem regulador interno) |
-| **D9** / **D10** | MX1508 **IN1** / **IN2** | Saídas PWM do Timer 1 (D9 = frente, D10 = ré) |
-| **VIN** / **GND** | Bateria **(+)** / **(−)** | 7,4 a 8,4 V da bateria (após a chave geral). **GND comum é obrigatório** |
+| A4 / A5 | MPU6050 SDA / SCL | I²C a 400 kHz |
+| D2 | MPU6050 INT | Interrupção externa: uma medição pronta a cada 5 ms (200 Hz) |
+| 5V / GND | MPU6050 VCC / GND | Alimentação do sensor (o GY-521 tem regulador próprio) |
+| D9 / D10 | MX1508 IN1 / IN2 | Motor A (frente / ré), PWM do Timer 1 |
+| D3 / D11 | MX1508 IN3 / IN4 | Motor B (frente / ré), PWM do Timer 2 |
+| D13 | LED da placa | Aceso: equilibrando. Piscando: calibrando ou falha |
+| VIN / GND | Bateria + / − | 7,4 a 8,4 V depois da chave. O GND precisa ser comum a tudo |
 
-### Cuidados Elétricos
-- **Tensão máxima no MX1508**: 10 V (use apenas 2 células de lítio 2S; baterias 3S queimam o driver).
-- **Capacitores contra ruído**: solde o capacitor de 100 µF direto nos pinos `+` e `−` do MX1508 para evitar quedas bruscas de tensão. Solde 100 nF direto nos terminais do motor para atenuar interferência eletromagnética (EMI) que trava o I2C.
-- **Montagem da IMU**: sensor deitado na presilha inferior, com a seta **Y** apontando para a **frente** do robô.
+Com um único motor de eixo duplo, use só D9 e D10 ([diagrama](hardware/pinagem.png)).
 
----
+Cuidados elétricos:
 
-## Primeiro Uso e Calibração
-
-1. **Grave o sketch** [`robo_equilibrista.ino`](robo_equilibrista/robo_equilibrista.ino) e abra o Monitor Serial a **115200 baud** ("Nova Linha").
-2. **Deixe o robô parado por 2 s** ao ligar: o LED pisca enquanto calibra o desvio estático do giroscópio.
-3. **Verifique os sentidos**:
-   - Incline para a frente no ar: `angulo` na telemetria deve ser positivo. Se for negativo, altere `INVERTER_SENTIDO_DO_ANGULO = true`.
-   - Incline para a frente: as rodas devem girar para a frente (na direção da queda). Se girarem para trás, mude `INVERTER_SENTIDO_DO_MOTOR = true`.
-4. **Ponto de equilíbrio**: segure o robô equilibrado com as mãos e envie `marcar_equilibrio`.
-5. **Zona morta do motor**: mande `kp 5`, `kd 0` e vá subindo `pwm_minimo` até o menor valor em que o motor realmente gira sem engasgar (típico: 35 a 45).
-6. **Sintonia do PID**:
-   - Suba **$K_p$** (`kp 20`) até o robô reagir e oscilar de forma contínua.
-   - Suba **$K_d$** (`kd 0.8`) até amortecer a oscilação sem vibrar as engrenagens.
-   - Se o robô andar para um lado, ajuste `angulo_equilibrio` e use um **$K_i$** pequeno (`ki 10`).
+- O MX1508 suporta no máximo 10 V: use duas células (2S). Três células queimam o driver.
+- Solde o capacitor de 100 µF direto nos terminais de alimentação do MX1508, e um de 100 nF
+  em cada motor. Sem eles, o Nano reinicia nas partidas e o I²C trava com o ruído das escovas.
+- Monte o sensor deitado, com a seta **Y** apontando para a frente do robô.
 
 ---
 
-## Ajuste do PID e Comandos Seriais
+## Gravar o firmware
 
-Os parâmetros podem ser alterados ao vivo pelo Monitor Serial (115200 baud) ou pela interface de terminal:
-
-| Comando | Descrição |
-|---|---|
-| `kp <v>` / `ki <v>` / `kd <v>` | Ganhos proporcional, integral e derivativo |
-| `angulo_equilibrio <v>` | Ponto de equilíbrio em graus (`marcar_equilibrio` usa o ângulo atual) |
-| `pwm_minimo <v>` | Patamar mínimo de PWM para vencer o atrito da redução (zona morta) |
-| `angulo_queda <v>` | Inclinação limite (5 a 80°) para desligar os motores por segurança |
-| `peso_giroscopio <v>` | Ponderação do filtro complementar (padrão 0.98: $\tau \approx 0{,}25\text{ s}$) |
-| `divisor_amostragem <v>` | Taxa de conversão: $1000 / (1 + \text{divisor})$ Hz (padrão 4 = 200 Hz) |
-| `filtro_passa_baixas <v>` | Filtro digital de hardware da IMU (1 = 188 Hz a 6 = 5 Hz; padrão 3 = 42 Hz) |
-| `usar_filtro_d 1` / `filtro_termo_d 25` | Filtro passa-baixas exclusivo no termo D em Hz |
-| `usar_laco_velocidade 1` / `kv 0.02` | Inclina o alvo para trás ao andar para frear o robô sem encoder |
-| `usar_curva 1` / `curva_motor 0.5` | Curva cúbica para suavidade no zero e força máxima nos extremos |
-| `usar_rampa 1` / `rampa_motor 1500` | Limita a variação máxima de PWM por segundo (*slew-rate*) |
-| `telemetria` / `valores` / `ajuda` | Liga telemetria (compatível com Plotter Serial) / lista ajustes / exibe ajuda |
-
----
-
-## Interface de Terminal (`pid-robot`)
-
-Para calibrar visualmente sem digitar comandos à mão, utilize a interface em modo texto (TUI, *Terminal User Interface*) inclusa em [`ferramentas/pid-robot`](ferramentas/pid-robot) (Python 3 puro, sem necessidade de `pip`):
+Com o [Arduino CLI](https://arduino.github.io/arduino-cli/), a partir da raiz do repositório:
 
 ```bash
-python3 ferramentas/pid-robot
+arduino-cli core install arduino:avr
 ```
 
-<div align="center">
+```bash
+arduino-cli compile --fqbn arduino:avr:nano:cpu=atmega328 arduino-nano/firmware/robo_equilibrista
+```
 
-<img src="docs/pid-robot-terminal.png" alt="Interface de terminal do pid-robot com ajuste ao vivo e telemetria" width="760">
+```bash
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:nano:cpu=atmega328 arduino-nano/firmware/robo_equilibrista
+```
 
-</div>
-
-| Teclas | Função |
-|:---:|---|
-| `↑` `↓` | Escolhe o parâmetro |
-| `←` `→` / `+` `-` | Ajusta o valor (passo normal / ajuste fino em $1/10$) |
-| `Espaço` | Liga/desliga a técnica selecionada (filtro no D, laço de velocidade, curva ou rampa) |
-| `0` a `9` e `Enter` | Digita o valor diretamente |
-| `m` / `t` | Marca ângulo atual como equilíbrio / liga e desliga telemetria |
-| `c` | Libera a porta serial para gravação pela Arduino IDE |
-| `q` | Encerra e imprime o bloco C++ com os valores prontos para colar no sketch |
-
-Os valores confirmados são salvos em `~/.config/pid-robot/ultimo-envio.json` e reaplicados automaticamente ao reconectar.
+`--fqbn` escolhe a placa. Clones com o bootloader antigo usam `cpu=atmega328old`. O sketch
+ocupa 55% da memória de programa e 43% da RAM.
 
 ---
 
-## Problemas Comuns
+## Primeiro uso
 
-| Sintoma | Causa | Solução |
+1. Abra a serial a 115200 baud (fim de linha "Nova linha") ou use o [`terminal-pid`](../terminal-pid/).
+2. Deixe o robô parado por 2 s ao ligar: o LED pisca enquanto o desvio do giroscópio é medido.
+3. Confira os sentidos:
+   - inclinado para a frente, `angulo` deve ficar positivo; se não, `INVERTER_SENTIDO_DO_ANGULO = true`;
+   - inclinado para a frente, as rodas devem girar para a frente; se não, inverta
+     `INVERTER_SENTIDO_DO_MOTOR` (motor A) ou `INVERTER_SENTIDO_DO_MOTOR_B`.
+4. Segure o robô em equilíbrio e envie `marcar_equilibrio`.
+5. Encontre a zona morta: `kp 5`, `kd 0` e suba `pwm_minimo` até o motor girar sem engasgar.
+6. Sintonize: suba `kp` até oscilar, suba `kd` até amortecer, e use `ki` para tirar o desvio.
+   A [sintonia de 08/12](sintonia/) mostra esse processo com dados.
+
+### Configuração que funcionou
+
+Validada nos testes 9 e 11 (robô de 0,398 kg, baterias entre 7,4 e 8,0 V). O firmware ainda
+liga com os valores de fábrica; para usá-la sem o cabo USB, troque estes valores no sketch:
+
+```cpp
+float Kp = 32.0;                          // PWM por grau
+float Ki = 70.0;                          // PWM por grau·segundo
+float Kd = 1.80;                          // PWM por grau/segundo
+float anguloDeEquilibrio = -0.18;         // graus
+int   pwmMinimo = 34;                     // PWM
+bool  usarFiltroNoTermoD = true;
+float frequenciaDoFiltroDoTermoD = 70.0;  // Hz
+bool  usarLacoDeVelocidade = true;
+float Kv = 0.012;                         // graus de alvo por unidade de comando
+```
+
+O ângulo de equilíbrio depende de onde as baterias estão: 1 mm de deslocamento para a frente
+muda o equilíbrio em cerca de 0,23°.
+
+---
+
+## Comandos pela serial
+
+| Comando | O que faz |
+|---|---|
+| `kp <v>` · `ki <v>` · `kd <v>` | Ganhos proporcional, integral e derivativo |
+| `angulo_equilibrio <v>` · `marcar_equilibrio` | Ângulo de equilíbrio em graus; `marcar_equilibrio` usa o ângulo atual |
+| `pwm_minimo <v>` | Menor PWM aplicado, para vencer o atrito das engrenagens |
+| `angulo_queda <v>` | Inclinação (5 a 80°) a partir da qual os motores desligam |
+| `peso_giroscopio <v>` | Peso γ do giroscópio no filtro complementar (padrão 0,98, cerca de 0,25 s) |
+| `divisor_amostragem <v>` | Frequência de medição: 1000 / (1 + divisor) Hz (padrão 4, 200 Hz) |
+| `filtro_passa_baixas <v>` | Filtro interno do MPU6050: 1 (188 Hz) a 6 (5 Hz), padrão 3 (42 Hz) |
+| `usar_filtro_d 1` · `filtro_termo_d <Hz>` | Passa-baixas só no termo D |
+| `usar_laco_velocidade 1` · `kv <v>` | Inclina o alvo para trás quando o robô anda, para frear sem encoder |
+| `usar_curva 1` · `curva_motor <v>` | Curva cúbica no comando: suave perto de zero, força total nos extremos |
+| `usar_rampa 1` · `rampa_motor <v>` | Limita a variação do PWM por segundo |
+| `telemetria` · `valores` · `ajuda` | Liga a telemetria (compatível com o Plotter Serial), lista os ajustes, mostra a ajuda |
+
+A telemetria sai a 10 Hz, uma linha por amostra:
+
+```text
+angulo:-1.23,angulo_equilibrio:0.00,termo_P:-24.6,termo_I:0.0,termo_D:3.1,termo_V:0.00,comando_pid:-21,comando_motor:-21
+```
+
+---
+
+## Problemas comuns
+
+| Sintoma | Causa provável | Solução |
 |---|---|---|
-| LED piscando rápido ao ligar | MPU6050 não responde no I2C | Verifique conexões VCC (5 V), GND, SDA (A4) e SCL (A5) |
-| "O MPU6050 parou de avisar pelo INT" | Falha no pulso de interrupção | Verifique a continuidade do fio entre INT da IMU e D2 do Nano |
-| Rodas giram contra a queda e o robô tomba | Sentido do motor ou ângulo invertido | Inverta `INVERTER_SENTIDO_DO_MOTOR` ou os fios do borne do motor |
-| Ângulo escorrega com o robô parado | Movimento durante o boot | Mantenha o robô totalmente imóvel nos primeiros 2 s após ligar |
-| Arduino reinicia quando o motor parte | Queda de tensão / falta de desacoplamento | Recarregue a bateria 2S e solde o capacitor de 100 µF no MX1508 |
-| Barramento I2C trava ao acelerar | Ruído eletromagnético das escovas | Solde capacitor de 100 nF nos terminais do motor e afaste os fios lógicos |
+| LED pisca rápido ao ligar | MPU6050 não responde no I²C | Confira VCC, GND, SDA (A4) e SCL (A5) |
+| "O MPU6050 parou de avisar pelo INT" | Pulso de interrupção perdido | Confira o fio entre INT e D2 |
+| As rodas giram contra a queda | Sentido do motor ou do ângulo invertido | Ajuste as constantes `INVERTER_*` ou troque os fios do motor |
+| O ângulo escorrega parado | Robô se mexeu na calibração | Mantenha-o imóvel nos 2 s após ligar |
+| O Nano reinicia quando o motor parte | Queda de tensão | Carregue as baterias e solde o capacitor de 100 µF |
+| O robô anda sempre para o mesmo lado | Equilíbrio fora do zero | Reajuste `angulo_equilibrio` com o robô parado em pé |

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 548" width="1280" height="548" role="img" aria-label="Malha de controle do robô equilibrista">
+<title>Malha de controle do robô equilibrista</title>
+<rect x="0.5" y="0.5" width="1279" height="547" rx="16" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="30" y="40" width="1220" height="290" rx="12" fill="#257de0" fill-opacity="0.06" stroke="#257de0" stroke-opacity="0.35"/>
+<text x="50.0" y="68.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start" >Arduino Nano  ·  um ciclo a cada 5 ms (200 Hz), disparado pelo pino INT do sensor</text>
+<text x="50.0" y="350.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" text-anchor="start" >Mundo físico</text>
+<rect x="50" y="86" width="250" height="90" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="175.0" y="122.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >Sensor MPU6050</text>
+<text x="175.0" y="150.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" text-anchor="middle" >ω e aceleração, I²C</text>
+<rect x="360" y="86" width="250" height="90" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="485.0" y="122.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >Filtro complementar</text>
+<text x="485.0" y="150.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" text-anchor="middle" >θ = γ(θ + ω·Δt) + (1−γ)·θ<tspan dy="4" font-size="76%">a</tspan></text>
+<rect x="670" y="86" width="250" height="90" rx="10" fill="#ffffff" stroke="#257de0" stroke-width="1.8"/>
+<text x="795.0" y="122.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >Controlador PID</text>
+<text x="795.0" y="150.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" text-anchor="middle" >u = K<tspan dy="4" font-size="76%">p</tspan><tspan dy="-4">·e + K</tspan><tspan dy="4" font-size="76%">i</tspan><tspan dy="-4">∫e dt + K</tspan><tspan dy="4" font-size="76%">d</tspan><tspan dy="-4">·ω</tspan><tspan dy="4" font-size="76%">f</tspan></text>
+<rect x="980" y="86" width="250" height="90" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="1105.0" y="122.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >Zona morta e PWM</text>
+<text x="1105.0" y="150.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" text-anchor="middle" >|u| → pwm_mínimo…255</text>
+<rect x="670" y="230" width="250" height="76" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="795.0" y="266.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >Laço de velocidade</text>
+<text x="795.0" y="294.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" text-anchor="middle" >θ<tspan dy="4" font-size="76%">alvo</tspan><tspan dy="-4"> = θ</tspan><tspan dy="4" font-size="76%">eq</tspan><tspan dy="-4"> − K</tspan><tspan dy="4" font-size="76%">v</tspan><tspan dy="-4">·v̂</tspan></text>
+<rect x="980" y="364" width="250" height="90" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="1105.0" y="400.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >Ponte H MX1508</text>
+<text x="1105.0" y="428.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" text-anchor="middle" >D9/D10 e D3/D11</text>
+<rect x="670" y="364" width="250" height="90" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="795.0" y="400.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >Motores TT e rodas</text>
+<text x="795.0" y="428.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" text-anchor="middle" >torque no eixo</text>
+<rect x="360" y="364" width="250" height="90" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="485.0" y="400.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" >Corpo do robô</text>
+<text x="485.0" y="428.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="400" text-anchor="middle" >pêndulo invertido</text>
+<line x1="300.0" y1="131.0" x2="351.0" y2="131.0" stroke="#59636e" stroke-width="1.6"/>
+<path d="M360.0,131.0 L351.0,126.5 L351.0,135.5 Z" fill="#59636e"/>
+<text x="330.0" y="121.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" text-anchor="middle" >ω, a</text>
+<line x1="610.0" y1="131.0" x2="661.0" y2="131.0" stroke="#59636e" stroke-width="1.6"/>
+<path d="M670.0,131.0 L661.0,126.5 L661.0,135.5 Z" fill="#59636e"/>
+<text x="640.0" y="121.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" text-anchor="middle" >θ, ω<tspan dy="4" font-size="76%">f</tspan></text>
+<line x1="920.0" y1="131.0" x2="971.0" y2="131.0" stroke="#257de0" stroke-width="2"/>
+<path d="M980.0,131.0 L971.0,126.5 L971.0,135.5 Z" fill="#257de0"/>
+<text x="950.0" y="121.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" text-anchor="middle" >u</text>
+<line x1="1105.0" y1="176.0" x2="1105.0" y2="355.0" stroke="#59636e" stroke-width="1.6"/>
+<path d="M1105.0,364.0 L1109.5,355.0 L1100.5,355.0 Z" fill="#59636e"/>
+<text x="1115.0" y="324.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" text-anchor="start" >PWM</text>
+<line x1="1105.0" y1="268" x2="929" y2="268" stroke="#59636e" stroke-width="1.6"/>
+<line x1="929.0" y1="268.0" x2="929.0" y2="268.0" stroke="#59636e" stroke-width="1.6"/>
+<path d="M920.0,268.0 L929.0,272.5 L929.0,263.5 Z" fill="#59636e"/>
+<text x="1012.5" y="258.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" text-anchor="middle" >v̂</text>
+<line x1="795.0" y1="230.0" x2="795.0" y2="185.0" stroke="#59636e" stroke-width="1.6"/>
+<path d="M795.0,176.0 L790.5,185.0 L799.5,185.0 Z" fill="#59636e"/>
+<text x="805.0" y="214.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" text-anchor="start" >θ<tspan dy="4" font-size="76%">alvo</tspan></text>
+<line x1="980.0" y1="409.0" x2="929.0" y2="409.0" stroke="#59636e" stroke-width="1.6"/>
+<path d="M920.0,409.0 L929.0,413.5 L929.0,404.5 Z" fill="#59636e"/>
+<line x1="670.0" y1="409.0" x2="619.0" y2="409.0" stroke="#59636e" stroke-width="1.6"/>
+<path d="M610.0,409.0 L619.0,413.5 L619.0,404.5 Z" fill="#59636e"/>
+<line x1="360" y1="409.0" x2="175.0" y2="409.0" stroke="#257de0" stroke-width="2"/>
+<line x1="175.0" y1="409.0" x2="175.0" y2="185.0" stroke="#257de0" stroke-width="2"/>
+<path d="M175.0,176.0 L170.5,185.0 L179.5,185.0 Z" fill="#257de0"/>
+<text x="185.0" y="399.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" >inclinação real</text>
+<text x="50.0" y="482.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="400" text-anchor="start" >θ: inclinação estimada (°) · ω: velocidade angular do giroscópio (°/s) · θ<tspan dy="4" font-size="76%">a</tspan><tspan dy="-4">: ângulo pelo acelerômetro (°) · γ = 0,98 · Δt = 5 ms</tspan></text>
+<text x="50.0" y="504.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="400" text-anchor="start" >e = θ − θ<tspan dy="4" font-size="76%">alvo</tspan><tspan dy="-4"> (°) · u: comando de −255 a 255 · ω</tspan><tspan dy="4" font-size="76%">f</tspan><tspan dy="-4">: ω após filtro passa-baixas · θ</tspan><tspan dy="4" font-size="76%">eq</tspan><tspan dy="-4">: ângulo de equilíbrio (°)</tspan></text>
+<text x="50.0" y="526.0" fill="#59636e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="400" text-anchor="start" >K<tspan dy="4" font-size="76%">p</tspan><tspan dy="-4">, K</tspan><tspan dy="4" font-size="76%">i</tspan><tspan dy="-4">, K</tspan><tspan dy="4" font-size="76%">d</tspan><tspan dy="-4">: ganhos do PID · K</tspan><tspan dy="4" font-size="76%">v</tspan><tspan dy="-4">: ganho do laço de velocidade · v̂: velocidade estimada a partir de u · PWM: modulação por largura de pulso</tspan></text>
+</svg>

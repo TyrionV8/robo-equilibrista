@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="Desvio padrão da inclinação nos testes 1 a 11">
+<title>Desvio padrão da inclinação nos testes 1 a 11</title>
+<rect x="0" y="0" width="1000" height="430" fill="#ffffff"/>
+<rect x="72" y="26" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="92.0" y="37.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Configuração final: Kp 32, Ki 70, Kd 1,80</text>
+<rect x="402" y="26" width="12" height="12" rx="3" fill="#a3a3a3"/>
+<text x="422.0" y="37.0" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Tentativas anteriores</text>
+<text x="72.0" y="64.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" >Desvio padrão da inclinação enquanto em pé (°), menor é melhor</text>
+<line x1="72" y1="360.0" x2="976" y2="360.0" stroke="#c8d1da" stroke-width="1"/>
+<text x="62.0" y="364.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" style="font-variant-numeric: tabular-nums">0°</text>
+<line x1="72" y1="305.2" x2="976" y2="305.2" stroke="#eaeef2" stroke-width="1"/>
+<text x="62.0" y="309.2" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" style="font-variant-numeric: tabular-nums">1°</text>
+<line x1="72" y1="250.4" x2="976" y2="250.4" stroke="#eaeef2" stroke-width="1"/>
+<text x="62.0" y="254.4" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" style="font-variant-numeric: tabular-nums">2°</text>
+<line x1="72" y1="195.6" x2="976" y2="195.6" stroke="#eaeef2" stroke-width="1"/>
+<text x="62.0" y="199.6" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" style="font-variant-numeric: tabular-nums">3°</text>
+<line x1="72" y1="140.8" x2="976" y2="140.8" stroke="#eaeef2" stroke-width="1"/>
+<text x="62.0" y="144.8" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" style="font-variant-numeric: tabular-nums">4°</text>
+<line x1="72" y1="86.0" x2="976" y2="86.0" stroke="#eaeef2" stroke-width="1"/>
+<text x="62.0" y="90.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" style="font-variant-numeric: tabular-nums">5°</text>
+<path d="M101.1,360 L101.1,289.3 Q101.1,285.3 105.1,285.3 L121.1,285.3 Q125.1,285.3 125.1,289.3 L125.1,360 Z" fill="#a3a3a3"/>
+<text x="113.1" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >1</text>
+<path d="M183.3,360 L183.3,161.2 Q183.3,157.2 187.3,157.2 L203.3,157.2 Q207.3,157.2 207.3,161.2 L207.3,360 Z" fill="#a3a3a3"/>
+<text x="195.3" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >2</text>
+<path d="M265.5,360 L265.5,226.6 Q265.5,222.6 269.5,222.6 L285.5,222.6 Q289.5,222.6 289.5,226.6 L289.5,360 Z" fill="#a3a3a3"/>
+<text x="277.5" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >3</text>
+<path d="M347.6,360 L347.6,102.7 Q347.6,98.7 351.6,98.7 L367.6,98.7 Q371.6,98.7 371.6,102.7 L371.6,360 Z" fill="#a3a3a3"/>
+<text x="359.6" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >4</text>
+<path d="M429.8,360 L429.8,152.5 Q429.8,148.5 433.8,148.5 L449.8,148.5 Q453.8,148.5 453.8,152.5 L453.8,360 Z" fill="#a3a3a3"/>
+<text x="441.8" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >5</text>
+<path d="M512.0,360 L512.0,113.7 Q512.0,109.7 516.0,109.7 L532.0,109.7 Q536.0,109.7 536.0,113.7 L536.0,360 Z" fill="#a3a3a3"/>
+<text x="524.0" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >6</text>
+<path d="M594.2,360 L594.2,273.0 Q594.2,269.0 598.2,269.0 L614.2,269.0 Q618.2,269.0 618.2,273.0 L618.2,360 Z" fill="#a3a3a3"/>
+<text x="606.2" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >7</text>
+<path d="M676.4,360 L676.4,215.2 Q676.4,211.2 680.4,211.2 L696.4,211.2 Q700.4,211.2 700.4,215.2 L700.4,360 Z" fill="#a3a3a3"/>
+<text x="688.4" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >8</text>
+<path d="M758.5,360 L758.5,335.8 Q758.5,331.8 762.5,331.8 L778.5,331.8 Q782.5,331.8 782.5,335.8 L782.5,360 Z" fill="#257de0"/>
+<text x="770.5" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >9</text>
+<text x="770.5" y="321.8" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle" >0,51°</text>
+<path d="M840.7,360 L840.7,101.1 Q840.7,97.1 844.7,97.1 L860.7,97.1 Q864.7,97.1 864.7,101.1 L864.7,360 Z" fill="#a3a3a3"/>
+<text x="852.7" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >10</text>
+<path d="M922.9,360 L922.9,334.7 Q922.9,330.7 926.9,330.7 L942.9,330.7 Q946.9,330.7 946.9,334.7 L946.9,360 Z" fill="#257de0"/>
+<text x="934.9" y="382.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >11</text>
+<text x="934.9" y="320.7" fill="#1f2328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle" >0,53°</text>
+<text x="524.0" y="406.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >Teste</text>
+<text x="72.0" y="422.0" fill="#59636e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" >Primeiros 23 s de cada gravação. Os testes 1 e 2 foram gravados por 9 e 12 s.</text>
+</svg>

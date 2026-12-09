@@ -1,8 +1,10 @@
-# Monitor Visual de Circuito — Robô Equilibrista
+# Monitor web do robô equilibrista
+
+<img src="captura-monitor.png" alt="Monitor web no modo simulador: circuito do Arduino Nano com MPU6050 e MX1508, vista lateral do robô, sinais PWM e termos do PID" width="100%">
 
 Interface gráfica local para acompanhar em tempo real o circuito elétrico e a malha de controle proporcional-integral-derivativa (PID) do robô equilibrista baseado em **Arduino Uno** ou **Arduino Nano** (ATmega328P), unidade de medição inercial (**IMU**, *Inertial Measurement Unit*) **MPU6050 (GY-521)** e driver ponte H **MX1508**.
 
-Compatível diretamente com o protocolo serial a **115200 baud** do firmware [`robo_equilibrista.ino`](https://github.com/TyrionV8/robo_equilibrista_arduino_nano). Não requer instalação de bibliotecas externas: utiliza apenas a biblioteca padrão do Python 3 e um navegador moderno.
+Compatível diretamente com o protocolo serial a **115200 baud** do firmware [`robo_equilibrista.ino`](../arduino-nano/firmware/robo_equilibrista/robo_equilibrista.ino). Não requer instalação de bibliotecas externas: utiliza apenas a biblioteca padrão do Python 3 e um navegador moderno.
 
 ---
 
@@ -27,7 +29,7 @@ Compatível diretamente com o protocolo serial a **115200 baud** do firmware [`r
 
 A versão web está hospedada no GitHub Pages e usa a **Web Serial API** diretamente pelo navegador:
 
-- **Endereço:** https://tyrionv8.github.io/robo-equilibrista-visual/
+- **Endereço:** https://tyrionv8.github.io/robo-equilibrista/
 - **Navegadores compatíveis com USB:** Google Chrome, Microsoft Edge, Brave ou Opera.
 - **Passos:** abra o endereço acima, plugue o Arduino na USB e clique em **Conectar USB** (funciona em Windows `COM*`, Linux `/dev/ttyUSB*`/`/dev/ttyACM*` e macOS; o modo **Simulador** funciona em qualquer navegador).
 
@@ -35,7 +37,7 @@ A versão web está hospedada no GitHub Pages e usa a **Web Serial API** diretam
 
 ## Executáveis portáteis (`.exe` para Windows e binário Linux)
 
-O workflow [`.github/workflows/build-executables.yml`](.github/workflows/build-executables.yml) gera automaticamente o executável único `robo-equilibrista-visual.exe` (Windows, com `pyserial` embutido) e `robo-equilibrista-visual-linux` (Linux) na aba **Actions** do GitHub — basta baixar, copiar e executar sem instalar Python.
+O workflow [`build-executables.yml`](../.github/workflows/build-executables.yml) gera o executável único `monitor-robo-equilibrista.exe` (Windows, com `pyserial` embutido) e o binário `monitor-robo-equilibrista-linux`. Eles ficam na página de [versões publicadas](https://github.com/TyrionV8/robo-equilibrista/releases): basta baixar e executar, sem instalar Python. Uma tag `monitor-web-v*` gera uma versão nova.
 
 ---
 
@@ -46,8 +48,10 @@ O workflow [`.github/workflows/build-executables.yml`](.github/workflows/build-e
 
 ### Iniciar conectado ao Arduino USB
 
+A partir da raiz do repositório:
+
 ```bash
-python3 robo_visual.py
+python3 monitor-web/robo_visual.py
 ```
 
 O servidor local sobe em `http://127.0.0.1:8765`, abre a interface no navegador e conecta-se automaticamente à primeira porta serial disponível (`/dev/ttyUSB*` ou `/dev/ttyACM*`) a 115200 baud.
@@ -89,7 +93,7 @@ O servidor local sobe em `http://127.0.0.1:8765`, abre a interface no navegador 
 ## Estrutura do repositório
 
 ```text
-robo-equilibrista-visual/
+monitor-web/
 ├── robo_visual.py          # Entrada CLI e inicialização do servidor/navegador
 ├── backend/
 │   ├── protocolo.py        # Definições do firmware, parser serial e cálculos elétricos
@@ -112,6 +116,8 @@ robo-equilibrista-visual/
 
 ## Testes
 
+A partir da pasta `monitor-web/`:
+
 ```bash
 python3 -m unittest discover -s tests -v
 ```
@@ -120,4 +126,4 @@ python3 -m unittest discover -s tests -v
 
 ## Licença
 
-MIT — consulte [LICENSE](LICENSE).
+MIT — consulte [LICENSE](../LICENSE).
