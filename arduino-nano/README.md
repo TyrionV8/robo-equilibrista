@@ -1,9 +1,10 @@
 # Versão 1: Arduino Nano
 
 Firmware, circuito, estrutura impressa, modelagem e registros de sintonia da primeira versão
-do robô. A autoria desta versão compreende o **código** (firmware em C++ e ferramentas em
-Python) e o **circuito elétrico**. A **estrutura para impressão 3D** foi usada pronta,
-disponibilizada pelo professor Roberto (projeto original de Mczapla, licença CC BY-SA 4.0).
+do robô, feita em dupla por Davi Monteiro Alves e Letícia Lima dos Santos. O **código**
+(firmware em C++ e ferramentas em Python) e o **circuito elétrico** são de Davi. A **estrutura
+para impressão 3D** foi usada pronta, disponibilizada pelo professor Roberto (projeto original
+de Mczapla, licença CC BY-SA 4.0).
 
 | Pasta | Conteúdo |
 |---|---|

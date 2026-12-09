@@ -8,8 +8,9 @@ lá e o que evita erros já cometidos.
 
 Robô de duas rodas autoequilibrado (pêndulo invertido) com controlador PID
 (proporcional-integral-derivativo). Versão 1 funcionando com Arduino Nano; versão 2 com STM32
-planejada, sem código ainda. Nasceu como trabalho de uma disciplina de sistemas de controle
-e continua como projeto pessoal do autor (Davi Monteiro Alves, GitHub `TyrionV8`).
+planejada, sem código ainda. Nasceu como trabalho de uma disciplina de sistemas de controle,
+feito em dupla por Davi Monteiro Alves (GitHub `TyrionV8`) e Letícia Lima dos Santos (GitHub
+`Leticia-lIima`). O código e o circuito são de Davi, que mantém o repositório.
 
 Convenções:
 
