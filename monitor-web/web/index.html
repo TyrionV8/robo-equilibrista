@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor Visual de Circuito · Robô Equilibrista</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312617d'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%234dba7e' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23f2b84b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-mark" aria-hidden="true">
+        <span class="pulse-dot" id="header-dot"></span>
+      </div>
+      <div>
+        <h1>Monitor de Circuito · Robô Equilibrista</h1>
+        <div class="brand-sub" id="status-subtitle">Procurando Arduino na porta USB (115200 baud)...</div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="control-group" role="group" aria-label="Fonte dos dados">
+        <button class="seg-btn active" id="btn-modo-hardware" data-modo="hardware" title="Ler dados reais da porta serial USB">Hardware USB</button>
+        <button class="seg-btn" id="btn-modo-simulador" data-modo="simulador" title="Executar modelo físico interno sem hardware">Simulador</button>
+      </div>
+
+      <div class="control-group" role="group" aria-label="Modelo da placa no diagrama">
+        <button class="seg-btn active" id="btn-placa-uno" data-placa="uno" title="Mostrar pinagem na placa Arduino Uno">Arduino Uno</button>
+        <button class="seg-btn" id="btn-placa-nano" data-placa="nano" title="Mostrar pinagem na placa Arduino Nano">Arduino Nano</button>
+      </div>
+
+      <div class="control-group" role="group" aria-label="Configuração de motores">
+        <button class="seg-btn active" id="btn-motores-2" data-motores="2" title="Dois motores independentes (MOTOR-A em D9/D10 e MOTOR-B em D3/D11)">2 motores</button>
+        <button class="seg-btn" id="btn-motores-1" data-motores="1" title="Um único motor de eixo duplo (MOTOR-A em D9/D10)">1 motor</button>
+      </div>
+
+      <div class="port-cluster" id="port-cluster">
+        <select id="select-porta" aria-label="Porta serial USB">
+          <option value="">Porta automática</option>
+        </select>
+        <button class="icon-btn" id="btn-atualizar-portas" title="Procurar portas USB novamente">↻</button>
+        <button class="action-btn" id="btn-alternar-porta" title="Liberar a porta serial para gravar código na Arduino IDE">Liberar porta</button>
+      </div>
+
+      <div class="metrics-pill" aria-label="Status da comunicação">
+        <span class="badge" id="badge-fase">DESCONECTADO</span>
+        <span class="mono-dim" id="metric-rx">0.0 Hz</span>
+      </div>
+
+      <button class="icon-btn" id="btn-tema" title="Alternar entre tema escuro e claro">☀</button>
+    </div>
+  </header>
+
+  <div class="sim-bar hidden" id="sim-bar" aria-label="Controles do simulador físico">
+    <span class="sim-label">Simulador físico ativo:</span>
+    <button class="mini-btn" id="sim-empurrar-frente">Empurrar frente (+38 °/s)</button>
+    <button class="mini-btn" id="sim-empurrar-tras">Empurrar trás (−38 °/s)</button>
+    <button class="mini-btn" id="sim-levantar">Levantar robô</button>
+    <label class="sim-slider-wrap">
+      <span>Segurar ângulo:</span>
+      <input type="range" id="sim-angulo-manual" min="-50" max="50" step="0.5" value="0">
+      <span class="mono" id="sim-angulo-manual-val">livre</span>
+      <button class="mini-btn" id="sim-soltar-angulo">Soltar</button>
+    </label>
+    <div class="sim-faults">
+      <button class="mini-btn danger" id="sim-falha-int">Simular falha INT (D2)</button>
+      <button class="mini-btn danger" id="sim-falha-i2c">Simular falha I²C (A4/A5)</button>
+      <button class="mini-btn" id="sim-limpar-falha">Restaurar sensor</button>
+    </div>
+  </div>
+
+  <main class="workspace">
+    <!-- COLUNA PRINCIPAL: CIRCUITO ELETRÔNICO EM TEMPO REAL -->
+    <section class="panel circuit-panel" aria-label="Circuito elétrico em tempo real">
+      <div class="panel-head">
+        <div class="panel-title-wrap">
+          <h2>Circuito Elétrico em Tempo Real</h2>
+          <span class="panel-hint">Clique em qualquer placa ou fio para inspecionar sinais e pinos</span>
+        </div>
+        <ul class="wire-legend" aria-label="Legenda das cores dos fios">
+          <li><span class="swatch" style="background:var(--w-vin)"></span>7,4 V</li>
+          <li><span class="swatch" style="background:var(--w-gnd)"></span>GND</li>
+          <li><span class="swatch" style="background:var(--w-5v)"></span>5 V</li>
+          <li><span class="swatch" style="background:var(--w-sda)"></span>SDA (A4)</li>
+          <li><span class="swatch" style="background:var(--w-scl)"></span>SCL (A5)</li>
+          <li><span class="swatch" style="background:var(--w-int)"></span>INT (D2)</li>
+          <li><span class="swatch" style="background:var(--w-in1)"></span><span id="legend-in1">IN1/IN3 (D9/D3)</span></li>
+          <li><span class="swatch" style="background:var(--w-in2)"></span><span id="legend-in2">IN2/IN4 (D10/D11)</span></li>
+          <li><span class="swatch" style="background:var(--w-motor)"></span>Motores</li>
+          <li id="legend-motor-b"><span class="swatch dashed"></span>tracejado = Motor B</li>
+        </ul>
+      </div>
+
+      <div class="circuit-stage" id="circuit-stage">
+        <!-- SVG renderizado e animado em tempo real por web/js/circuit.js -->
+      </div>
+
+      <div class="inspector-bar" id="inspector-bar" aria-live="polite">
+        <div class="inspector-top">
+          <div class="inspector-head">
+            <span class="inspector-tag" id="inspector-tag">CIRCUITO</span>
+            <strong id="inspector-title">Malha completa em tempo real</strong>
+          </div>
+          <div class="inspector-metrics" id="inspector-metrics"></div>
+        </div>
+        <div class="inspector-body" id="inspector-body">
+          Clique no Arduino, no sensor MPU6050, na ponte H MX1508, no motor, na bateria ou em qualquer trilha colorida para ver a função elétrica e as medições ao vivo.
+        </div>
+      </div>
+    </section>
+
+    <!-- COLUNA LATERAL: VISTA FÍSICA + PWM/PID + OSCILOSCÓPIO -->
+    <aside class="side-column">
+      <section class="panel robot-panel" aria-label="Inclinação física do robô">
+        <div class="panel-head compact">
+          <h2>Vista Lateral do Robô</h2>
+          <div class="head-actions">
+            <button class="mini-btn accent" id="btn-marcar-equilibrio" title="Envia o comando marcar_equilibrio para definir o ângulo atual como referência">Marcar equilíbrio</button>
+          </div>
+        </div>
+        <div class="robot-canvas-wrap">
+          <canvas id="robot-canvas" width="420" height="236"></canvas>
+        </div>
+        <div class="readout-grid">
+          <div class="readout-cell">
+            <span class="r-label">Ângulo (θ)</span>
+            <span class="r-value mono" id="val-angulo">+0.00°</span>
+          </div>
+          <div class="readout-cell">
+            <span class="r-label">Alvo efetivo</span>
+            <span class="r-value mono" id="val-alvo">+0.00°</span>
+          </div>
+          <div class="readout-cell">
+            <span class="r-label">Erro (θ − alvo)</span>
+            <span class="r-value mono" id="val-erro">+0.00°</span>
+          </div>
+          <div class="readout-cell">
+            <span class="r-label">Motor (PWM)</span>
+            <span class="r-value mono" id="val-motor-resumo">0 · parado</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel pwm-panel" aria-label="Sinais PWM e termos do controlador PID">
+        <div class="panel-head compact">
+          <h2 id="pwm-panel-title">Sinais PWM (D9/D10 · D3/D11) e Termos PID</h2>
+          <span class="mono-dim" id="pwm-pipeline-note">PID 0 → Motor 0</span>
+        </div>
+        <div class="pwm-canvas-wrap">
+          <canvas id="pwm-canvas" width="420" height="114"></canvas>
+        </div>
+        <div class="pid-bars">
+          <div class="pid-row">
+            <span class="pid-name">P <small>proporcional</small></span>
+            <div class="div-bar"><div class="div-center"></div><div class="div-fill p-fill" id="bar-p"></div></div>
+            <span class="mono pid-val" id="num-p">+0.0</span>
+          </div>
+          <div class="pid-row">
+            <span class="pid-name">I <small>integral ±120</small></span>
+            <div class="div-bar"><div class="div-center"></div><div class="div-fill i-fill" id="bar-i"></div></div>
+            <span class="mono pid-val" id="num-i">+0.0</span>
+          </div>
+          <div class="pid-row">
+            <span class="pid-name">D <small>derivativo</small></span>
+            <div class="div-bar"><div class="div-center"></div><div class="div-fill d-fill" id="bar-d"></div></div>
+            <span class="mono pid-val" id="num-d">+0.0</span>
+          </div>
+          <div class="pid-row">
+            <span class="pid-name">V <small>velocidade °</small></span>
+            <div class="div-bar"><div class="div-center"></div><div class="div-fill v-fill" id="bar-v"></div></div>
+            <span class="mono pid-val" id="num-v">+0.00°</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel scope-panel" aria-label="Osciloscópio de telemetria em tempo real">
+        <div class="panel-head compact">
+          <h2>Osciloscópio de Telemetria</h2>
+          <div class="head-actions">
+            <button class="mini-btn" id="btn-scope-pausa">Pausar</button>
+            <button class="mini-btn" id="btn-scope-limpar">Limpar</button>
+          </div>
+        </div>
+        <div class="scope-toggles">
+          <label class="chip chip-ang"><input type="checkbox" id="chk-ang" checked><span>Ângulo (°)</span></label>
+          <label class="chip chip-alvo"><input type="checkbox" id="chk-alvo" checked><span>Alvo (°)</span></label>
+          <label class="chip chip-mot"><input type="checkbox" id="chk-mot" checked><span>Motor</span></label>
+          <label class="chip chip-pid"><input type="checkbox" id="chk-pid"><span>PID bruto</span></label>
+          <label class="chip chip-d"><input type="checkbox" id="chk-d"><span>Termo D</span></label>
+        </div>
+        <div class="scope-canvas-wrap">
+          <canvas id="scope-canvas" width="420" height="168"></canvas>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <!-- PAINEL INFERIOR COM ABAS: SINTONIA PID, SERIAL E REFERÊNCIA -->
+  <section class="bottom-dock panel" aria-label="Ajustes, console serial e referência técnica">
+    <div class="dock-tabs">
+      <div class="tab-buttons" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-pid">Ajuste do PID e Sensor</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-serial">Console Serial e Eventos <span class="tab-count" id="log-count">0</span></button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="tab-ref">Pinagem, Siglas e Variáveis</button>
+      </div>
+      <div class="dock-actions">
+        <label class="auto-send-toggle" title="Envia cada mudança no controle automaticamente após breve pausa">
+          <input type="checkbox" id="chk-envio-auto" checked>
+          <span>Envio automático</span>
+        </label>
+        <button class="mini-btn" id="btn-ler-valores" title="Envia o comando 'valores' para ler a tabela atual do Arduino">Sincronizar do Arduino</button>
+        <button class="mini-btn" id="btn-toggle-telemetria" title="Envia o comando 'telemetria' para ligar/desligar o envio de amostras">Telemetria: ligada</button>
+        <button class="mini-btn accent" id="btn-exportar-cpp">Exportar C++</button>
+      </div>
+    </div>
+
+    <div class="tab-content active" id="tab-pid">
+      <div class="params-grid" id="params-grid">
+        <!-- Populado dinamicamente a partir das definições do firmware -->
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-serial">
+      <div class="serial-console">
+        <div class="serial-log" id="serial-log" aria-live="polite"></div>
+        <form class="serial-form" id="serial-form">
+          <input type="text" id="serial-input" placeholder="Digite um comando do sketch (ex.: kp 22, valores, ajuda, marcar_equilibrio)..." autocomplete="off">
+          <button type="submit" class="action-btn">Enviar</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-ref">
+      <div class="ref-grid">
+        <div>
+          <h3>Mapa de Ligações (Uno e Nano — ATmega328P)</h3>
+          <table class="ref-table">
+            <thead>
+              <tr><th>Pino Arduino</th><th>Destino</th><th>Sinal e função</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">A4</td><td class="mono">MPU6050 SDA</td><td>Linha de dados do barramento I²C (400 kHz).</td></tr>
+              <tr><td class="mono">A5</td><td class="mono">MPU6050 SCL</td><td>Linha de relógio do barramento I²C (400 kHz).</td></tr>
+              <tr><td class="mono">D2</td><td class="mono">MPU6050 INT</td><td>Interrupção externa (<code>INT0</code>): pulso a cada nova leitura (200 Hz padrão).</td></tr>
+              <tr><td class="mono">5V / GND</td><td class="mono">MPU6050 VCC / GND</td><td>Alimentação lógica do módulo GY-521 (regulador interno de 3,3 V).</td></tr>
+              <tr><td class="mono">D9 (~PWM)</td><td class="mono">MX1508 IN1</td><td>Saída PWM do Timer 1 (490 Hz): aciona o Motor A (roda direita) para a frente.</td></tr>
+              <tr><td class="mono">D10 (~PWM)</td><td class="mono">MX1508 IN2</td><td>Saída PWM do Timer 1 (490 Hz): aciona o Motor A (roda direita) para trás (ré).</td></tr>
+              <tr><td class="mono">D3 (~PWM)</td><td class="mono">MX1508 IN3</td><td>Saída PWM do Timer 2 (490 Hz): aciona o Motor B (roda esquerda) para a frente.</td></tr>
+              <tr><td class="mono">D11 (~PWM)</td><td class="mono">MX1508 IN4</td><td>Saída PWM do Timer 2 (490 Hz): aciona o Motor B (roda esquerda) para trás (ré).</td></tr>
+              <tr><td class="mono">D13 (LED)</td><td class="mono">LED interno L</td><td>Aceso = equilibrando; piscando = calibrando/erro; apagado = caído.</td></tr>
+              <tr><td class="mono">VIN / GND</td><td class="mono">Bateria 2S (+ / −)</td><td>7,4 V nominais (máx. 8,4 V) via chave geral. Terra comum obrigatório.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h3>Glossário de Siglas e Variáveis</h3>
+          <dl class="glossary">
+            <dt>IMU (Inertial Measurement Unit)</dt>
+            <dd>Unidade de medição inercial. Aqui é o MPU6050, com acelerômetro e giroscópio de 6 eixos.</dd>
+            <dt>I²C (Inter-Integrated Circuit)</dt>
+            <dd>Barramento serial de dois fios (<code>SDA</code> dados e <code>SCL</code> relógio) que liga o Arduino ao MPU6050 no endereço <code>0x68</code>.</dd>
+            <dt>PWM (Pulse-Width Modulation)</dt>
+            <dd>Modulação por largura de pulso (0 a 255): varia a fração do tempo em 5 V para dosar a força no motor.</dd>
+            <dt>PID (Proporcional-Integral-Derivativo)</dt>
+            <dd>Controlador que soma três ações: <code>Kp</code> (proporcional ao erro θ), <code>Ki</code> (acúmulo do erro no tempo) e <code>Kd</code> (freio proporcional à velocidade angular ω).</dd>
+            <dt>DLPF (Digital Low-Pass Filter)</dt>
+            <dd>Filtro passa-baixas digital interno do MPU6050 que reduz vibrações de alta frequência do motor antes da leitura.</dd>
+            <dt>Variáveis exibidas</dt>
+            <dd><code>θ</code>: ângulo de inclinação em graus (°); <code>ω</code>: velocidade angular em graus por segundo (°/s); <code>f_s</code>: taxa de amostragem em hertz (Hz); <code>V</code>: tensão elétrica em volts (V).</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE EXPORTAÇÃO C++ -->
+  <div class="modal-backdrop hidden" id="modal-cpp" role="dialog" aria-modal="true" aria-labelledby="modal-cpp-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modal-cpp-title">Código C++ para robo_equilibrista.ino</h3>
+        <button class="icon-btn" id="btn-fechar-modal" aria-label="Fechar">✕</button>
+      </div>
+      <p class="modal-desc">Copie as declarações abaixo para fixar os ajustes atuais diretamente no início do firmware:</p>
+      <pre class="cpp-code" id="cpp-code-pre"></pre>
+      <div class="modal-foot">
+        <button class="action-btn" id="btn-copiar-cpp">Copiar código</button>
+        <span class="mono-dim" id="copy-feedback"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/local_engine.js"></script>
+  <script src="./js/circuit.js"></script>
+  <script src="./js/robot_view.js"></script>
+  <script src="./js/scope.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

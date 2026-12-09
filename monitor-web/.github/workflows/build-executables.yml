@@ -1,0 +1,82 @@
+name: Gerar executáveis portáteis (Windows .exe e Linux)
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar pyserial e PyInstaller
+        run: pip install pyserial pyinstaller
+      - name: Gerar robo-equilibrista-visual.exe
+        run: >
+          pyinstaller --onefile --name robo-equilibrista-visual
+          --add-data "web;web"
+          robo_visual.py
+      - name: Publicar artefato Windows (.exe)
+        uses: actions/upload-artifact@v4
+        with:
+          name: robo-equilibrista-visual-windows-exe
+          path: dist/robo-equilibrista-visual.exe
+
+  build-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar PyInstaller
+        run: pip install pyinstaller
+      - name: Gerar binário portátil Linux
+        run: >
+          pyinstaller --onefile --name robo-equilibrista-visual-linux
+          --add-data "web:web"
+          robo_visual.py
+      - name: Publicar artefato Linux
+        uses: actions/upload-artifact@v4
+        with:
+          name: robo-equilibrista-visual-linux
+          path: dist/robo-equilibrista-visual-linux
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [build-windows, build-linux]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar artefato Windows
+        uses: actions/download-artifact@v4
+        with:
+          name: robo-equilibrista-visual-windows-exe
+          path: release-files
+      - name: Baixar artefato Linux
+        uses: actions/download-artifact@v4
+        with:
+          name: robo-equilibrista-visual-linux
+          path: release-files
+      - name: Criar GitHub Release com .exe e binário Linux
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          chmod +x release-files/robo-equilibrista-visual-linux
+          gh release create "${GITHUB_REF_NAME}" \
+            --repo "${GITHUB_REPOSITORY}" \
+            release-files/robo-equilibrista-visual.exe \
+            release-files/robo-equilibrista-visual-linux \
+            --title "Monitor Visual do Robô Equilibrista ${GITHUB_REF_NAME}" \
+            --notes "Executáveis prontos para copiar, colar e abrir sem instalar Python:
+
+          - **Windows:** baixe \`robo-equilibrista-visual.exe\` e dê duplo clique.
+          - **Linux:** baixe \`robo-equilibrista-visual-linux\`, marque como executável e abra.
+          - **Versão Web (sem baixar nada):** https://tyrionv8.github.io/robo-equilibrista-visual/"
