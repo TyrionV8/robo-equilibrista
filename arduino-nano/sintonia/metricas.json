@@ -1,0 +1,2657 @@
+{
+ "gerado_em": "2026-12-08",
+ "configuracao_vencedora_teste9_teste11": {
+  "kp": 32.0,
+  "ki": 70.0,
+  "kd": 1.8,
+  "kv": 0.012,
+  "pwm_minimo": 34,
+  "filtro_termo_d": 70.0,
+  "angulo_equilibrio": -0.18,
+  "usar_filtro_d": 1,
+  "usar_laco_velocidade": 1,
+  "usar_curva": 0,
+  "usar_rampa": 0
+ },
+ "ensaios": [
+  {
+   "id": "01_teste1",
+   "titulo": "Teste 1: kp=22.5 ki=80 kd=1.25 pm=24 kv=0.008",
+   "inicio_wall": "2026-12-08 10:46:01",
+   "arquivo_mp4": "01_teste1.mp4",
+   "arquivo_json": "01_teste1.json",
+   "duracao_video_s": 9.316,
+   "duracao_total_s": 11.169,
+   "frames_reais": 280,
+   "fps_conv": 30.06,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.25,
+    "kp": 22.5,
+    "ki": 80.0
+   },
+   "parametros_ativos": {
+    "kp": 22.5,
+    "ki": 80.0,
+    "kd": 1.25,
+    "angulo_equilibrio": 0.08,
+    "pwm_minimo": 24.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 25.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.008,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 88,
+   "contagem_fases": {
+    "equilibrando": 88
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.06,
+     "fase": "equilibrando",
+     "angulo": 6.99
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 88,
+    "t_ini_s": 0.06,
+    "t_fim_s": 9.25,
+    "duracao_s": 9.19,
+    "angulo": {
+     "min": -2.97,
+     "max": 6.99,
+     "mean": 0.08,
+     "std": 1.37
+    },
+    "termo_P": {
+     "min": -70.6,
+     "max": 69.1,
+     "mean": -2.9,
+     "std": 25.52
+    },
+    "termo_I": {
+     "min": -58.5,
+     "max": 49.5,
+     "mean": -1.79,
+     "std": 27.17
+    },
+    "termo_D": {
+     "min": -58.5,
+     "max": 48.3,
+     "mean": -1.2,
+     "std": 16.47
+    },
+    "termo_V": {
+     "min": -0.33,
+     "max": 0.39,
+     "mean": 0.02,
+     "std": 0.18
+    },
+    "comando_motor": {
+     "min": -90.0,
+     "max": 71.0,
+     "mean": -5.86,
+     "std": 34.36
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": 0.116,
+   "amostras_comando_baixo": 85,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 88,
+     "t_ini_s": 0.06,
+     "t_fim_s": 9.25,
+     "duracao_s": 9.19,
+     "angulo": {
+      "min": -2.97,
+      "max": 6.99,
+      "mean": 0.08,
+      "std": 1.37
+     },
+     "termo_P": {
+      "min": -70.6,
+      "max": 69.1,
+      "mean": -2.9,
+      "std": 25.52
+     },
+     "termo_I": {
+      "min": -58.5,
+      "max": 49.5,
+      "mean": -1.79,
+      "std": 27.17
+     },
+     "termo_D": {
+      "min": -58.5,
+      "max": 48.3,
+      "mean": -1.2,
+      "std": 16.47
+     },
+     "termo_V": {
+      "min": -0.33,
+      "max": 0.39,
+      "mean": 0.02,
+      "std": 0.18
+     },
+     "comando_motor": {
+      "min": -90.0,
+      "max": 71.0,
+      "mean": -5.86,
+      "std": 34.36
+     }
+    }
+   ],
+   "janelas_especiais": {}
+  },
+  {
+   "id": "02_teste2",
+   "titulo": "Teste 2 - ki=45 kd=1.35",
+   "inicio_wall": "2026-12-08 12:02:23",
+   "arquivo_mp4": "02_teste2.mp4",
+   "arquivo_json": "02_teste2.json",
+   "duracao_video_s": 11.658,
+   "duracao_total_s": 13.511,
+   "frames_reais": 350,
+   "fps_conv": 30.02,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.35,
+    "kp": 22.5,
+    "ki": 45.0
+   },
+   "parametros_ativos": {
+    "kp": 22.5,
+    "ki": 45.0,
+    "kd": 1.35,
+    "angulo_equilibrio": 0.08,
+    "pwm_minimo": 24.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 25.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.008,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 110,
+   "contagem_fases": {
+    "equilibrando": 80,
+    "caido": 30
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.06,
+     "fase": "equilibrando",
+     "angulo": -1.04
+    },
+    {
+     "t_rel": 4.18,
+     "fase": "caido",
+     "angulo": 23.43
+    },
+    {
+     "t_rel": 5.78,
+     "fase": "equilibrando",
+     "angulo": 3.42
+    },
+    {
+     "t_rel": 9.4,
+     "fase": "caido",
+     "angulo": -44.29
+    },
+    {
+     "t_rel": 10.99,
+     "fase": "equilibrando",
+     "angulo": -2.95
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 80,
+    "t_ini_s": 0.06,
+    "t_fim_s": 11.63,
+    "duracao_s": 11.57,
+    "angulo": {
+     "min": -21.87,
+     "max": 10.98,
+     "mean": -0.12,
+     "std": 3.72
+    },
+    "termo_P": {
+     "min": -791.3,
+     "max": 807.3,
+     "mean": -3.63,
+     "std": 155.53
+    },
+    "termo_I": {
+     "min": -120.0,
+     "max": 120.0,
+     "mean": -0.15,
+     "std": 38.03
+    },
+    "termo_D": {
+     "min": -297.3,
+     "max": 153.5,
+     "mean": -3.63,
+     "std": 49.81
+    },
+    "termo_V": {
+     "min": -1.64,
+     "max": 1.43,
+     "mean": -0.0,
+     "std": 0.44
+    },
+    "comando_motor": {
+     "min": -255.0,
+     "max": 255.0,
+     "mean": 0.15,
+     "std": 79.89
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": 0.113,
+   "amostras_comando_baixo": 63,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 39,
+     "t_ini_s": 0.06,
+     "t_fim_s": 4.08,
+     "duracao_s": 4.02,
+     "angulo": {
+      "min": -1.44,
+      "max": 10.98,
+      "mean": 0.81,
+      "std": 2.47
+     },
+     "termo_P": {
+      "min": -36.6,
+      "max": 276.6,
+      "mean": 19.07,
+      "std": 62.48
+     },
+     "termo_I": {
+      "min": -31.6,
+      "max": 120.0,
+      "mean": 1.55,
+      "std": 32.79
+     },
+     "termo_D": {
+      "min": -26.6,
+      "max": 104.7,
+      "mean": 8.27,
+      "std": 20.05
+     },
+     "termo_V": {
+      "min": -1.39,
+      "max": 0.27,
+      "mean": -0.06,
+      "std": 0.37
+     },
+     "comando_motor": {
+      "min": -53.0,
+      "max": 255.0,
+      "mean": 21.28,
+      "std": 77.32
+     }
+    },
+    {
+     "n_amostras": 34,
+     "t_ini_s": 5.78,
+     "t_fim_s": 9.29,
+     "duracao_s": 3.52,
+     "angulo": {
+      "min": -21.87,
+      "max": 3.42,
+      "mean": -1.22,
+      "std": 4.83
+     },
+     "termo_P": {
+      "min": -522.8,
+      "max": 807.3,
+      "mean": -9.25,
+      "std": 183.87
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": 1.93,
+      "std": 42.05
+     },
+     "termo_D": {
+      "min": -177.4,
+      "max": 153.5,
+      "mean": -10.45,
+      "std": 50.9
+     },
+     "termo_V": {
+      "min": -1.64,
+      "max": 1.29,
+      "mean": 0.02,
+      "std": 0.48
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 98.0,
+      "mean": -26.76,
+      "std": 83.71
+     }
+    },
+    {
+     "n_amostras": 7,
+     "t_ini_s": 10.99,
+     "t_fim_s": 11.63,
+     "duracao_s": 0.63,
+     "angulo": {
+      "min": -2.95,
+      "max": 1.54,
+      "mean": 0.06,
+      "std": 1.7
+     },
+     "termo_P": {
+      "min": -791.3,
+      "max": 35.7,
+      "mean": -102.84,
+      "std": 304.64
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 8.9,
+      "mean": -19.76,
+      "std": 44.96
+     },
+     "termo_D": {
+      "min": -297.3,
+      "max": 25.3,
+      "mean": -36.8,
+      "std": 115.79
+     },
+     "termo_V": {
+      "min": -0.14,
+      "max": 1.43,
+      "mean": 0.17,
+      "std": 0.57
+     },
+     "comando_motor": {
+      "min": -23.0,
+      "max": 41.0,
+      "mean": 13.14,
+      "std": 20.8
+     }
+    }
+   ],
+   "janelas_especiais": {}
+  },
+  {
+   "id": "03_teste3",
+   "titulo": "Teste 3 - kp=25 ki=65 kd=1.50 (8V, +20g)",
+   "inicio_wall": "2026-12-08 12:08:40",
+   "arquivo_mp4": "03_teste3.mp4",
+   "arquivo_json": "03_teste3.json",
+   "duracao_video_s": 23.375,
+   "duracao_total_s": 25.209,
+   "frames_reais": 700,
+   "fps_conv": 29.95,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.5,
+    "kp": 25.0,
+    "ki": 65.0
+   },
+   "parametros_ativos": {
+    "kp": 25.0,
+    "ki": 65.0,
+    "kd": 1.5,
+    "angulo_equilibrio": 0.08,
+    "pwm_minimo": 24.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 25.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.008,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 221,
+   "contagem_fases": {
+    "equilibrando": 199,
+    "caido": 22
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.06,
+     "fase": "equilibrando",
+     "angulo": 0.98
+    },
+    {
+     "t_rel": 13.14,
+     "fase": "caido",
+     "angulo": -40.59
+    },
+    {
+     "t_rel": 15.47,
+     "fase": "equilibrando",
+     "angulo": -3.81
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 199,
+    "t_ini_s": 0.06,
+    "t_fim_s": 23.29,
+    "duracao_s": 23.23,
+    "angulo": {
+     "min": -19.51,
+     "max": 17.11,
+     "mean": 0.01,
+     "std": 2.51
+    },
+    "termo_P": {
+     "min": -906.4,
+     "max": 466.0,
+     "mean": -5.08,
+     "std": 92.82
+    },
+    "termo_I": {
+     "min": -120.0,
+     "max": 120.0,
+     "mean": 2.85,
+     "std": 34.18
+    },
+    "termo_D": {
+     "min": -334.0,
+     "max": 110.0,
+     "mean": -5.08,
+     "std": 39.08
+    },
+    "termo_V": {
+     "min": -1.62,
+     "max": 1.31,
+     "mean": -0.03,
+     "std": 0.33
+    },
+    "comando_motor": {
+     "min": -255.0,
+     "max": 255.0,
+     "mean": 0.42,
+     "std": 60.36
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": 0.056,
+   "amostras_comando_baixo": 182,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 124,
+     "t_ini_s": 0.06,
+     "t_fim_s": 13.04,
+     "duracao_s": 12.98,
+     "angulo": {
+      "min": -19.51,
+      "max": 17.11,
+      "mean": 0.03,
+      "std": 3.11
+     },
+     "termo_P": {
+      "min": -517.3,
+      "max": 466.0,
+      "mean": 0.29,
+      "std": 83.61
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": 7.19,
+      "std": 37.21
+     },
+     "termo_D": {
+      "min": -247.3,
+      "max": 110.0,
+      "mean": -5.29,
+      "std": 39.03
+     },
+     "termo_V": {
+      "min": -1.62,
+      "max": 1.1,
+      "mean": -0.07,
+      "std": 0.37
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": 3.64,
+      "std": 73.08
+     }
+    },
+    {
+     "n_amostras": 75,
+     "t_ini_s": 15.47,
+     "t_fim_s": 23.29,
+     "duracao_s": 7.81,
+     "angulo": {
+      "min": -3.81,
+      "max": 2.38,
+      "mean": -0.02,
+      "std": 0.89
+     },
+     "termo_P": {
+      "min": -906.4,
+      "max": 59.8,
+      "mean": -13.97,
+      "std": 106.32
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 39.5,
+      "mean": -4.32,
+      "std": 27.2
+     },
+     "termo_D": {
+      "min": -334.0,
+      "max": 18.0,
+      "mean": -4.73,
+      "std": 39.44
+     },
+     "termo_V": {
+      "min": -0.3,
+      "max": 1.31,
+      "mean": 0.04,
+      "std": 0.23
+     },
+     "comando_motor": {
+      "min": -61.0,
+      "max": 61.0,
+      "mean": -4.89,
+      "std": 28.72
+     }
+    }
+   ],
+   "janelas_especiais": {}
+  },
+  {
+   "id": "04_teste4",
+   "titulo": "Teste 4 - kp=27 ki=70 kd=1.80 kv=0.005 pwm_min=26",
+   "inicio_wall": "2026-12-08 12:15:07",
+   "arquivo_mp4": "04_teste4.mp4",
+   "arquivo_json": "04_teste4.json",
+   "duracao_video_s": 23.357,
+   "duracao_total_s": 25.211,
+   "frames_reais": 700,
+   "fps_conv": 29.97,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.8,
+    "kp": 27.0,
+    "ki": 70.0,
+    "kv": 0.005,
+    "pwm_minimo": 26.0
+   },
+   "parametros_ativos": {
+    "kp": 27.0,
+    "ki": 70.0,
+    "kd": 1.8,
+    "angulo_equilibrio": 0.08,
+    "pwm_minimo": 26.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 25.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.005,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 221,
+   "contagem_fases": {
+    "equilibrando": 185,
+    "caido": 36
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.05,
+     "fase": "equilibrando",
+     "angulo": 0.24
+    },
+    {
+     "t_rel": 10.38,
+     "fase": "caido",
+     "angulo": -44.37
+    },
+    {
+     "t_rel": 11.54,
+     "fase": "equilibrando",
+     "angulo": -3.05
+    },
+    {
+     "t_rel": 19.05,
+     "fase": "caido",
+     "angulo": -65.31
+    },
+    {
+     "t_rel": 20.54,
+     "fase": "equilibrando",
+     "angulo": -10.89
+    },
+    {
+     "t_rel": 22.23,
+     "fase": "caido",
+     "angulo": -31.41
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 185,
+    "t_ini_s": 0.05,
+    "t_fim_s": 22.13,
+    "duracao_s": 22.07,
+    "angulo": {
+     "min": -27.75,
+     "max": 14.11,
+     "mean": -0.82,
+     "std": 4.78
+    },
+    "termo_P": {
+     "min": -970.7,
+     "max": 397.1,
+     "mean": -32.24,
+     "std": 164.25
+    },
+    "termo_I": {
+     "min": -120.0,
+     "max": 120.0,
+     "mean": 2.84,
+     "std": 55.39
+    },
+    "termo_D": {
+     "min": -452.1,
+     "max": 271.9,
+     "mean": -10.01,
+     "std": 81.21
+    },
+    "termo_V": {
+     "min": -1.0,
+     "max": 1.05,
+     "mean": -0.0,
+     "std": 0.34
+    },
+    "comando_motor": {
+     "min": -255.0,
+     "max": 255.0,
+     "mean": -1.52,
+     "std": 101.26
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": -0.088,
+   "amostras_comando_baixo": 136,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 98,
+     "t_ini_s": 0.05,
+     "t_fim_s": 10.28,
+     "duracao_s": 10.22,
+     "angulo": {
+      "min": -27.75,
+      "max": 14.11,
+      "mean": -1.21,
+      "std": 5.89
+     },
+     "termo_P": {
+      "min": -768.4,
+      "max": 397.1,
+      "mean": -36.06,
+      "std": 164.66
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": -3.52,
+      "std": 57.18
+     },
+     "termo_D": {
+      "min": -397.4,
+      "max": 271.9,
+      "mean": -2.46,
+      "std": 82.8
+     },
+     "termo_V": {
+      "min": -0.68,
+      "max": 1.05,
+      "mean": 0.04,
+      "std": 0.33
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": -9.11,
+      "std": 107.48
+     }
+    },
+    {
+     "n_amostras": 71,
+     "t_ini_s": 11.54,
+     "t_fim_s": 18.95,
+     "duracao_s": 7.41,
+     "angulo": {
+      "min": -13.0,
+      "max": 2.02,
+      "mean": -0.44,
+      "std": 1.91
+     },
+     "termo_P": {
+      "min": -970.7,
+      "max": 56.1,
+      "mean": -26.86,
+      "std": 126.21
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 62.0,
+      "mean": -1.34,
+      "std": 42.15
+     },
+     "termo_D": {
+      "min": -412.1,
+      "max": 44.4,
+      "mean": -12.18,
+      "std": 55.83
+     },
+     "termo_V": {
+      "min": -0.3,
+      "max": 0.96,
+      "mean": 0.02,
+      "std": 0.25
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 67.0,
+      "mean": -11.52,
+      "std": 66.48
+     }
+    },
+    {
+     "n_amostras": 16,
+     "t_ini_s": 20.54,
+     "t_fim_s": 22.13,
+     "duracao_s": 1.59,
+     "angulo": {
+      "min": -16.22,
+      "max": 5.65,
+      "mean": -0.09,
+      "std": 6.07
+     },
+     "termo_P": {
+      "min": -937.9,
+      "max": 177.4,
+      "mean": -32.64,
+      "std": 284.66
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": 60.29,
+      "std": 65.81
+     },
+     "termo_D": {
+      "min": -452.1,
+      "max": 165.8,
+      "mean": -46.63,
+      "std": 142.14
+     },
+     "termo_V": {
+      "min": -1.0,
+      "max": 1.01,
+      "mean": -0.38,
+      "std": 0.5
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": 89.38,
+      "std": 144.17
+     }
+    }
+   ],
+   "janelas_especiais": {}
+  },
+  {
+   "id": "05_teste5",
+   "titulo": "Teste 5 - kp=25 ki=80 kd=1.50 kv=0.008 pwm_min=24",
+   "inicio_wall": "2026-12-08 12:21:06",
+   "arquivo_mp4": "05_teste5.mp4",
+   "arquivo_json": "05_teste5.json",
+   "duracao_video_s": 23.36,
+   "duracao_total_s": 25.214,
+   "frames_reais": 700,
+   "fps_conv": 29.97,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.5,
+    "kp": 25.0,
+    "ki": 80.0,
+    "kv": 0.008,
+    "pwm_minimo": 24.0
+   },
+   "parametros_ativos": {
+    "kp": 25.0,
+    "ki": 80.0,
+    "kd": 1.5,
+    "angulo_equilibrio": 0.08,
+    "pwm_minimo": 24.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 25.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.008,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 221,
+   "contagem_fases": {
+    "equilibrando": 197,
+    "caido": 24
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.06,
+     "fase": "equilibrando",
+     "angulo": 1.19
+    },
+    {
+     "t_rel": 9.55,
+     "fase": "caido",
+     "angulo": 61.46
+    },
+    {
+     "t_rel": 10.29,
+     "fase": "equilibrando",
+     "angulo": -0.64
+    },
+    {
+     "t_rel": 17.68,
+     "fase": "caido",
+     "angulo": -43.17
+    },
+    {
+     "t_rel": 19.48,
+     "fase": "equilibrando",
+     "angulo": -2.98
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 197,
+    "t_ini_s": 0.06,
+    "t_fim_s": 23.29,
+    "duracao_s": 23.23,
+    "angulo": {
+     "min": -24.51,
+     "max": 30.13,
+     "mean": -0.19,
+     "std": 3.87
+    },
+    "termo_P": {
+     "min": -906.9,
+     "max": 777.3,
+     "mean": -13.43,
+     "std": 121.74
+    },
+    "termo_I": {
+     "min": -120.0,
+     "max": 120.0,
+     "mean": -7.95,
+     "std": 51.79
+    },
+    "termo_D": {
+     "min": -290.0,
+     "max": 310.1,
+     "mean": -1.32,
+     "std": 45.72
+    },
+    "termo_V": {
+     "min": -1.27,
+     "max": 1.81,
+     "mean": 0.1,
+     "std": 0.52
+    },
+    "comando_motor": {
+     "min": -255.0,
+     "max": 255.0,
+     "mean": -12.11,
+     "std": 87.69
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": 0.058,
+   "amostras_comando_baixo": 153,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 90,
+     "t_ini_s": 0.06,
+     "t_fim_s": 9.44,
+     "duracao_s": 9.38,
+     "angulo": {
+      "min": -8.19,
+      "max": 30.13,
+      "mean": 0.22,
+      "std": 4.01
+     },
+     "termo_P": {
+      "min": -252.0,
+      "max": 777.3,
+      "mean": 0.41,
+      "std": 106.77
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": -6.84,
+      "std": 48.76
+     },
+     "termo_D": {
+      "min": -38.9,
+      "max": 310.1,
+      "mean": 7.27,
+      "std": 42.74
+     },
+     "termo_V": {
+      "min": -1.05,
+      "max": 1.81,
+      "mean": 0.1,
+      "std": 0.5
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": -9.44,
+      "std": 85.44
+     }
+    },
+    {
+     "n_amostras": 70,
+     "t_ini_s": 10.29,
+     "t_fim_s": 17.58,
+     "duracao_s": 7.29,
+     "angulo": {
+      "min": -24.51,
+      "max": 11.07,
+      "mean": -0.86,
+      "std": 4.54
+     },
+     "termo_P": {
+      "min": -657.3,
+      "max": 304.2,
+      "mean": -27.27,
+      "std": 122.53
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": -14.83,
+      "std": 62.9
+     },
+     "termo_D": {
+      "min": -232.7,
+      "max": 93.5,
+      "mean": -10.12,
+      "std": 45.97
+     },
+     "termo_V": {
+      "min": -1.27,
+      "max": 1.71,
+      "mean": 0.15,
+      "std": 0.6
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": -28.07,
+      "std": 107.07
+     }
+    },
+    {
+     "n_amostras": 37,
+     "t_ini_s": 19.48,
+     "t_fim_s": 23.29,
+     "duracao_s": 3.81,
+     "angulo": {
+      "min": -2.98,
+      "max": 2.31,
+      "mean": 0.08,
+      "std": 0.93
+     },
+     "termo_P": {
+      "min": -906.9,
+      "max": 57.9,
+      "mean": -20.89,
+      "std": 151.05
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 40.4,
+      "mean": 2.34,
+      "std": 30.66
+     },
+     "termo_D": {
+      "min": -290.0,
+      "max": 38.1,
+      "mean": -5.57,
+      "std": 49.6
+     },
+     "termo_V": {
+      "min": -0.29,
+      "max": 1.75,
+      "mean": -0.01,
+      "std": 0.34
+     },
+     "comando_motor": {
+      "min": -46.0,
+      "max": 84.0,
+      "mean": 11.59,
+      "std": 27.45
+     }
+    }
+   ],
+   "janelas_especiais": {}
+  },
+  {
+   "id": "06_teste6",
+   "titulo": "Teste 6 - kp=27 ki=65 kd=1.60 kv=0.008 pwm_min=24",
+   "inicio_wall": "2026-12-08 12:27:06",
+   "arquivo_mp4": "06_teste6.mp4",
+   "arquivo_json": "06_teste6.json",
+   "duracao_video_s": 23.374,
+   "duracao_total_s": 25.209,
+   "frames_reais": 700,
+   "fps_conv": 29.95,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.6,
+    "kp": 27.0,
+    "ki": 65.0,
+    "kv": 0.008,
+    "pwm_minimo": 24.0
+   },
+   "parametros_ativos": {
+    "kp": 27.0,
+    "ki": 65.0,
+    "kd": 1.6,
+    "angulo_equilibrio": 0.08,
+    "pwm_minimo": 24.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 25.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.008,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 221,
+   "contagem_fases": {
+    "equilibrando": 170,
+    "caido": 51
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.05,
+     "fase": "equilibrando",
+     "angulo": 3.59
+    },
+    {
+     "t_rel": 3.76,
+     "fase": "caido",
+     "angulo": -23.52
+    },
+    {
+     "t_rel": 4.92,
+     "fase": "equilibrando",
+     "angulo": -8.22
+    },
+    {
+     "t_rel": 7.77,
+     "fase": "caido",
+     "angulo": 32.93
+    },
+    {
+     "t_rel": 8.3,
+     "fase": "equilibrando",
+     "angulo": -0.01
+    },
+    {
+     "t_rel": 12.01,
+     "fase": "caido",
+     "angulo": -26.81
+    },
+    {
+     "t_rel": 13.28,
+     "fase": "equilibrando",
+     "angulo": -2.84
+    },
+    {
+     "t_rel": 15.82,
+     "fase": "caido",
+     "angulo": -34.75
+    },
+    {
+     "t_rel": 17.1,
+     "fase": "equilibrando",
+     "angulo": -2.8
+    },
+    {
+     "t_rel": 20.18,
+     "fase": "caido",
+     "angulo": -23.26
+    },
+    {
+     "t_rel": 21.35,
+     "fase": "equilibrando",
+     "angulo": -4.69
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 170,
+    "t_ini_s": 0.05,
+    "t_fim_s": 23.37,
+    "duracao_s": 23.31,
+    "angulo": {
+     "min": -25.26,
+     "max": 21.63,
+     "mean": -0.5,
+     "std": 4.58
+    },
+    "termo_P": {
+     "min": -977.0,
+     "max": 618.1,
+     "mean": -28.29,
+     "std": 181.76
+    },
+    "termo_I": {
+     "min": -120.0,
+     "max": 120.0,
+     "mean": 12.05,
+     "std": 53.28
+    },
+    "termo_D": {
+     "min": -372.7,
+     "max": 208.1,
+     "mean": -14.93,
+     "std": 72.24
+    },
+    "termo_V": {
+     "min": -1.44,
+     "max": 1.61,
+     "mean": -0.08,
+     "std": 0.54
+    },
+    "comando_motor": {
+     "min": -255.0,
+     "max": 255.0,
+     "mean": 1.54,
+     "std": 109.32
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": -0.182,
+   "amostras_comando_baixo": 105,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 35,
+     "t_ini_s": 0.05,
+     "t_fim_s": 3.65,
+     "duracao_s": 3.6,
+     "angulo": {
+      "min": -11.73,
+      "max": 21.63,
+      "mean": 0.58,
+      "std": 4.93
+     },
+     "termo_P": {
+      "min": -337.0,
+      "max": 618.1,
+      "mean": 14.79,
+      "std": 139.42
+     },
+     "termo_I": {
+      "min": -35.6,
+      "max": 120.0,
+      "mean": 26.23,
+      "std": 42.82
+     },
+     "termo_D": {
+      "min": -282.8,
+      "max": 208.1,
+      "mean": -8.26,
+      "std": 72.33
+     },
+     "termo_V": {
+      "min": -1.42,
+      "max": 0.67,
+      "mean": -0.24,
+      "std": 0.44
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": 16.94,
+      "std": 107.96
+     }
+    },
+    {
+     "n_amostras": 27,
+     "t_ini_s": 4.92,
+     "t_fim_s": 7.67,
+     "duracao_s": 2.75,
+     "angulo": {
+      "min": -8.22,
+      "max": 16.86,
+      "mean": 0.99,
+      "std": 4.29
+     },
+     "termo_P": {
+      "min": -977.0,
+      "max": 482.8,
+      "mean": -6.79,
+      "std": 224.56
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": -31.25,
+      "std": 43.01
+     },
+     "termo_D": {
+      "min": -372.7,
+      "max": 144.1,
+      "mean": 5.0,
+      "std": 86.67
+     },
+     "termo_V": {
+      "min": -1.1,
+      "max": 1.26,
+      "mean": 0.17,
+      "std": 0.45
+     },
+     "comando_motor": {
+      "min": -92.0,
+      "max": 255.0,
+      "mean": -0.89,
+      "std": 100.99
+     }
+    },
+    {
+     "n_amostras": 35,
+     "t_ini_s": 8.3,
+     "t_fim_s": 11.9,
+     "duracao_s": 3.6,
+     "angulo": {
+      "min": -12.4,
+      "max": 4.39,
+      "mean": -0.76,
+      "std": 2.86
+     },
+     "termo_P": {
+      "min": -374.4,
+      "max": 123.7,
+      "mean": -23.24,
+      "std": 86.27
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 78.7,
+      "mean": 5.72,
+      "std": 48.66
+     },
+     "termo_D": {
+      "min": -131.1,
+      "max": 50.8,
+      "mean": -9.58,
+      "std": 37.01
+     },
+     "termo_V": {
+      "min": -0.69,
+      "max": 1.39,
+      "mean": 0.02,
+      "std": 0.46
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 191.0,
+      "mean": -13.54,
+      "std": 98.97
+     }
+    },
+    {
+     "n_amostras": 24,
+     "t_ini_s": 13.28,
+     "t_fim_s": 15.72,
+     "duracao_s": 2.44,
+     "angulo": {
+      "min": -25.26,
+      "max": 6.44,
+      "mean": -1.95,
+      "std": 6.18
+     },
+     "termo_P": {
+      "min": -951.5,
+      "max": 210.7,
+      "mean": -84.85,
+      "std": 260.08
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": 29.35,
+      "std": 69.52
+     },
+     "termo_D": {
+      "min": -306.2,
+      "max": 121.6,
+      "mean": -37.69,
+      "std": 99.98
+     },
+     "termo_V": {
+      "min": -1.44,
+      "max": 1.61,
+      "mean": -0.16,
+      "std": 0.84
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": 1.29,
+      "std": 143.05
+     }
+    },
+    {
+     "n_amostras": 29,
+     "t_ini_s": 17.1,
+     "t_fim_s": 20.08,
+     "duracao_s": 2.98,
+     "angulo": {
+      "min": -10.77,
+      "max": 1.77,
+      "mean": -1.06,
+      "std": 2.83
+     },
+     "termo_P": {
+      "min": -327.6,
+      "max": 47.8,
+      "mean": -28.39,
+      "std": 86.66
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 62.8,
+      "mean": 16.08,
+      "std": 40.16
+     },
+     "termo_D": {
+      "min": -125.7,
+      "max": 37.4,
+      "mean": -10.36,
+      "std": 32.26
+     },
+     "termo_V": {
+      "min": -0.5,
+      "max": 1.28,
+      "mean": -0.09,
+      "std": 0.41
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 76.0,
+      "mean": -8.72,
+      "std": 95.04
+     }
+    },
+    {
+     "n_amostras": 20,
+     "t_ini_s": 21.35,
+     "t_fim_s": 23.37,
+     "duracao_s": 2.02,
+     "angulo": {
+      "min": -22.01,
+      "max": 5.89,
+      "mean": -1.37,
+      "std": 6.0
+     },
+     "termo_P": {
+      "min": -974.5,
+      "max": 176.3,
+      "mean": -73.56,
+      "std": 271.05
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": 30.16,
+      "std": 55.84
+     },
+     "termo_D": {
+      "min": -300.1,
+      "max": 38.4,
+      "mean": -42.17,
+      "std": 92.34
+     },
+     "termo_V": {
+      "min": -1.02,
+      "max": 1.56,
+      "mean": -0.21,
+      "std": 0.56
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 184.0,
+      "mean": 19.45,
+      "std": 120.47
+     }
+    }
+   ],
+   "janelas_especiais": {}
+  },
+  {
+   "id": "07_teste7",
+   "titulo": "Teste 7 - ang_eq=-0.15 kp=25 ki=65 kd=1.50",
+   "inicio_wall": "2026-12-08 12:34:22",
+   "arquivo_mp4": "07_teste7.mp4",
+   "arquivo_json": "07_teste7.json",
+   "duracao_video_s": 23.356,
+   "duracao_total_s": 25.212,
+   "frames_reais": 700,
+   "fps_conv": 29.97,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.5,
+    "kp": 25.0,
+    "ki": 65.0,
+    "kv": 0.008,
+    "pwm_minimo": 24.0,
+    "angulo_equilibrio": -0.15
+   },
+   "parametros_ativos": {
+    "kp": 25.0,
+    "ki": 65.0,
+    "kd": 1.5,
+    "angulo_equilibrio": -0.15,
+    "pwm_minimo": 24.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 25.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.008,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 221,
+   "contagem_fases": {
+    "equilibrando": 216,
+    "caido": 5
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.05,
+     "fase": "equilibrando",
+     "angulo": -1.76
+    },
+    {
+     "t_rel": 6.17,
+     "fase": "caido",
+     "angulo": -24.75
+    },
+    {
+     "t_rel": 6.71,
+     "fase": "equilibrando",
+     "angulo": -8.65
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 216,
+    "t_ini_s": 0.05,
+    "t_fim_s": 23.34,
+    "duracao_s": 23.29,
+    "angulo": {
+     "min": -11.65,
+     "max": 6.63,
+     "mean": -0.34,
+     "std": 1.66
+    },
+    "termo_P": {
+     "min": -915.2,
+     "max": 195.5,
+     "mean": -6.95,
+     "std": 75.65
+    },
+    "termo_I": {
+     "min": -120.0,
+     "max": 120.0,
+     "mean": 3.62,
+     "std": 35.23
+    },
+    "termo_D": {
+     "min": -360.1,
+     "max": 121.0,
+     "mean": -2.96,
+     "std": 30.79
+    },
+    "termo_V": {
+     "min": -1.48,
+     "max": 1.71,
+     "mean": -0.03,
+     "std": 0.34
+    },
+    "comando_motor": {
+     "min": -255.0,
+     "max": 255.0,
+     "mean": 1.46,
+     "std": 57.79
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": -0.336,
+   "amostras_comando_baixo": 199,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 58,
+     "t_ini_s": 0.05,
+     "t_fim_s": 6.07,
+     "duracao_s": 6.02,
+     "angulo": {
+      "min": -11.65,
+      "max": 1.46,
+      "mean": -0.81,
+      "std": 1.88
+     },
+     "termo_P": {
+      "min": -325.7,
+      "max": 42.9,
+      "mean": -16.68,
+      "std": 54.22
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 51.0,
+      "mean": -1.57,
+      "std": 41.35
+     },
+     "termo_D": {
+      "min": -134.6,
+      "max": 21.6,
+      "mean": -4.94,
+      "std": 21.52
+     },
+     "termo_V": {
+      "min": -0.4,
+      "max": 1.52,
+      "mean": 0.05,
+      "std": 0.4
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 69.0,
+      "mean": -16.81,
+      "std": 74.12
+     }
+    },
+    {
+     "n_amostras": 158,
+     "t_ini_s": 6.71,
+     "t_fim_s": 23.34,
+     "duracao_s": 16.63,
+     "angulo": {
+      "min": -8.65,
+      "max": 6.63,
+      "mean": -0.17,
+      "std": 1.55
+     },
+     "termo_P": {
+      "min": -915.2,
+      "max": 195.5,
+      "mean": -3.38,
+      "std": 81.99
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": 5.52,
+      "std": 32.63
+     },
+     "termo_D": {
+      "min": -360.1,
+      "max": 121.0,
+      "mean": -2.23,
+      "std": 33.59
+     },
+     "termo_V": {
+      "min": -1.48,
+      "max": 1.71,
+      "mean": -0.05,
+      "std": 0.32
+     },
+     "comando_motor": {
+      "min": -87.0,
+      "max": 255.0,
+      "mean": 8.17,
+      "std": 49.09
+     }
+    }
+   ],
+   "janelas_especiais": {
+    "regime_t>=8.0s": {
+     "n_amostras": 145,
+     "t_ini_s": 8.08,
+     "t_fim_s": 23.34,
+     "duracao_s": 15.26,
+     "angulo": {
+      "min": -2.95,
+      "max": 2.3,
+      "mean": -0.18,
+      "std": 0.86
+     },
+     "termo_P": {
+      "min": -69.5,
+      "max": 61.7,
+      "mean": -0.57,
+      "std": 22.17
+     },
+     "termo_I": {
+      "min": -38.0,
+      "max": 47.6,
+      "mean": 0.7,
+      "std": 22.81
+     },
+     "termo_D": {
+      "min": -27.4,
+      "max": 32.6,
+      "mean": 0.58,
+      "std": 10.19
+     },
+     "termo_V": {
+      "min": -0.35,
+      "max": 0.28,
+      "mean": -0.01,
+      "std": 0.17
+     },
+     "comando_motor": {
+      "min": -87.0,
+      "max": 85.0,
+      "mean": 0.68,
+      "std": 29.96
+     }
+    }
+   }
+  },
+  {
+   "id": "08_teste8",
+   "titulo": "Teste 8 - ang_eq=-0.18 kp=25 ki=68 kd=1.55",
+   "inicio_wall": "2026-12-08 12:43:49",
+   "arquivo_mp4": "08_teste8.mp4",
+   "arquivo_json": "08_teste8.json",
+   "duracao_video_s": 23.359,
+   "duracao_total_s": 25.213,
+   "frames_reais": 700,
+   "fps_conv": 29.97,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.55,
+    "kp": 25.0,
+    "ki": 68.0,
+    "kv": 0.008,
+    "pwm_minimo": 24.0,
+    "angulo_equilibrio": -0.18
+   },
+   "parametros_ativos": {
+    "kp": 25.0,
+    "ki": 68.0,
+    "kd": 1.55,
+    "angulo_equilibrio": -0.18,
+    "pwm_minimo": 24.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 25.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.008,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 221,
+   "contagem_fases": {
+    "equilibrando": 200,
+    "caido": 21
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.05,
+     "fase": "equilibrando",
+     "angulo": -1.61
+    },
+    {
+     "t_rel": 9.03,
+     "fase": "caido",
+     "angulo": 40.9
+    },
+    {
+     "t_rel": 10.08,
+     "fase": "equilibrando",
+     "angulo": 1.48
+    },
+    {
+     "t_rel": 21.32,
+     "fase": "caido",
+     "angulo": 36.33
+    },
+    {
+     "t_rel": 22.48,
+     "fase": "equilibrando",
+     "angulo": 8.96
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 200,
+    "t_ini_s": 0.05,
+    "t_fim_s": 23.32,
+    "duracao_s": 23.27,
+    "angulo": {
+     "min": -8.93,
+     "max": 19.89,
+     "mean": 0.29,
+     "std": 2.72
+    },
+    "termo_P": {
+     "min": -225.3,
+     "max": 873.0,
+     "mean": 16.49,
+     "std": 93.59
+    },
+    "termo_I": {
+     "min": -111.1,
+     "max": 120.0,
+     "mean": 3.39,
+     "std": 42.63
+    },
+    "termo_D": {
+     "min": -182.9,
+     "max": 405.8,
+     "mean": 6.97,
+     "std": 44.1
+    },
+    "termo_V": {
+     "min": -1.66,
+     "max": 0.72,
+     "mean": -0.05,
+     "std": 0.37
+    },
+    "comando_motor": {
+     "min": -254.0,
+     "max": 255.0,
+     "mean": 12.05,
+     "std": 66.97
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": -0.094,
+   "amostras_comando_baixo": 169,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 85,
+     "t_ini_s": 0.05,
+     "t_fim_s": 8.92,
+     "duracao_s": 8.87,
+     "angulo": {
+      "min": -2.09,
+      "max": 19.89,
+      "mean": 0.26,
+      "std": 2.55
+     },
+     "termo_P": {
+      "min": -48.3,
+      "max": 540.1,
+      "mean": 13.75,
+      "std": 68.92
+     },
+     "termo_I": {
+      "min": -42.2,
+      "max": 120.0,
+      "mean": 6.72,
+      "std": 36.97
+     },
+     "termo_D": {
+      "min": -24.8,
+      "max": 214.5,
+      "mean": 6.29,
+      "std": 28.21
+     },
+     "termo_V": {
+      "min": -1.54,
+      "max": 0.32,
+      "mean": -0.08,
+      "std": 0.35
+     },
+     "comando_motor": {
+      "min": -65.0,
+      "max": 255.0,
+      "mean": 17.29,
+      "std": 64.22
+     }
+    },
+    {
+     "n_amostras": 106,
+     "t_ini_s": 10.08,
+     "t_fim_s": 21.21,
+     "duracao_s": 11.13,
+     "angulo": {
+      "min": -8.93,
+      "max": 18.81,
+      "mean": 0.25,
+      "std": 2.84
+     },
+     "termo_P": {
+      "min": -225.3,
+      "max": 512.7,
+      "mean": 11.25,
+      "std": 75.77
+     },
+     "termo_I": {
+      "min": -111.1,
+      "max": 120.0,
+      "mean": -0.22,
+      "std": 46.83
+     },
+     "termo_D": {
+      "min": -182.9,
+      "max": 210.5,
+      "mean": 4.78,
+      "std": 38.14
+     },
+     "termo_V": {
+      "min": -1.52,
+      "max": 0.72,
+      "mean": -0.02,
+      "std": 0.37
+     },
+     "comando_motor": {
+      "min": -254.0,
+      "max": 255.0,
+      "mean": 8.66,
+      "std": 71.11
+     }
+    },
+    {
+     "n_amostras": 9,
+     "t_ini_s": 22.48,
+     "t_fim_s": 23.32,
+     "duracao_s": 0.84,
+     "angulo": {
+      "min": -0.77,
+      "max": 8.96,
+      "mean": 1.13,
+      "std": 3.04
+     },
+     "termo_P": {
+      "min": -17.4,
+      "max": 873.0,
+      "mean": 104.18,
+      "std": 289.12
+     },
+     "termo_I": {
+      "min": -8.9,
+      "max": 120.0,
+      "mean": 14.46,
+      "std": 40.46
+     },
+     "termo_D": {
+      "min": -74.9,
+      "max": 405.8,
+      "mean": 39.16,
+      "std": 140.32
+     },
+     "termo_V": {
+      "min": -1.66,
+      "max": 0.11,
+      "mean": -0.18,
+      "std": 0.57
+     },
+     "comando_motor": {
+      "min": -68.0,
+      "max": 57.0,
+      "mean": 2.44,
+      "std": 36.78
+     }
+    }
+   ],
+   "janelas_especiais": {}
+  },
+  {
+   "id": "09_teste9",
+   "titulo": "Teste 9 - responsivo (kp=32 ki=70 kd=1.80 kv=0.012 pm=34 fd=70Hz)",
+   "inicio_wall": "2026-12-08 12:57:49",
+   "arquivo_mp4": "09_teste9.mp4",
+   "arquivo_json": "09_teste9.json",
+   "duracao_video_s": 23.373,
+   "duracao_total_s": 25.207,
+   "frames_reais": 700,
+   "fps_conv": 29.95,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.8,
+    "kp": 32.0,
+    "ki": 70.0,
+    "kv": 0.012,
+    "pwm_minimo": 34.0,
+    "filtro_termo_d": 70.0,
+    "angulo_equilibrio": -0.18
+   },
+   "parametros_ativos": {
+    "kp": 32.0,
+    "ki": 70.0,
+    "kd": 1.8,
+    "angulo_equilibrio": -0.18,
+    "pwm_minimo": 34.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 70.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.012,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 221,
+   "contagem_fases": {
+    "equilibrando": 221
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.06,
+     "fase": "equilibrando",
+     "angulo": -0.29
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 221,
+    "t_ini_s": 0.06,
+    "t_fim_s": 23.34,
+    "duracao_s": 23.28,
+    "angulo": {
+     "min": -1.65,
+     "max": 1.71,
+     "mean": -0.16,
+     "std": 0.52
+    },
+    "termo_P": {
+     "min": -51.0,
+     "max": 62.5,
+     "mean": 0.8,
+     "std": 17.8
+    },
+    "termo_I": {
+     "min": -22.4,
+     "max": 37.1,
+     "mean": 0.45,
+     "std": 13.25
+    },
+    "termo_D": {
+     "min": -35.1,
+     "max": 46.0,
+     "mean": -0.59,
+     "std": 11.92
+    },
+    "termo_V": {
+     "min": -0.44,
+     "max": 0.32,
+     "mean": -0.01,
+     "std": 0.16
+    },
+    "comando_motor": {
+     "min": -72.0,
+     "max": 86.0,
+     "mean": 0.64,
+     "std": 23.37
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": -0.165,
+   "amostras_comando_baixo": 218,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 221,
+     "t_ini_s": 0.06,
+     "t_fim_s": 23.34,
+     "duracao_s": 23.28,
+     "angulo": {
+      "min": -1.65,
+      "max": 1.71,
+      "mean": -0.16,
+      "std": 0.52
+     },
+     "termo_P": {
+      "min": -51.0,
+      "max": 62.5,
+      "mean": 0.8,
+      "std": 17.8
+     },
+     "termo_I": {
+      "min": -22.4,
+      "max": 37.1,
+      "mean": 0.45,
+      "std": 13.25
+     },
+     "termo_D": {
+      "min": -35.1,
+      "max": 46.0,
+      "mean": -0.59,
+      "std": 11.92
+     },
+     "termo_V": {
+      "min": -0.44,
+      "max": 0.32,
+      "mean": -0.01,
+      "std": 0.16
+     },
+     "comando_motor": {
+      "min": -72.0,
+      "max": 86.0,
+      "mean": 0.64,
+      "std": 23.37
+     }
+    }
+   ],
+   "janelas_especiais": {}
+  },
+  {
+   "id": "10_teste10",
+   "titulo": "Teste 10 - kp=34 ki=75 kd=1.85 kv=0.012 pm=36 fd=70Hz ang=-0.16",
+   "inicio_wall": "2026-12-08 13:11:48",
+   "arquivo_mp4": "10_teste10.mp4",
+   "arquivo_json": "10_teste10.json",
+   "duracao_video_s": 23.36,
+   "duracao_total_s": 25.211,
+   "frames_reais": 700,
+   "fps_conv": 29.97,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.85,
+    "kp": 34.0,
+    "ki": 75.0,
+    "kv": 0.012,
+    "pwm_minimo": 36.0,
+    "filtro_termo_d": 70.0,
+    "angulo_equilibrio": -0.16
+   },
+   "parametros_ativos": {
+    "kp": 34.0,
+    "ki": 75.0,
+    "kd": 1.85,
+    "angulo_equilibrio": -0.16,
+    "pwm_minimo": 36.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 70.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.012,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 222,
+   "contagem_fases": {
+    "equilibrando": 222
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.06,
+     "fase": "equilibrando",
+     "angulo": 0.19
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 222,
+    "t_ini_s": 0.06,
+    "t_fim_s": 23.34,
+    "duracao_s": 23.28,
+    "angulo": {
+     "min": -30.62,
+     "max": 20.14,
+     "mean": -0.31,
+     "std": 4.81
+    },
+    "termo_P": {
+     "min": -1051.0,
+     "max": 771.5,
+     "mean": -8.88,
+     "std": 176.82
+    },
+    "termo_I": {
+     "min": -120.0,
+     "max": 120.0,
+     "mean": -6.66,
+     "std": 49.05
+    },
+    "termo_D": {
+     "min": -379.8,
+     "max": 483.2,
+     "mean": -3.65,
+     "std": 67.72
+    },
+    "termo_V": {
+     "min": -2.71,
+     "max": 2.89,
+     "mean": 0.11,
+     "std": 0.79
+    },
+    "comando_motor": {
+     "min": -255.0,
+     "max": 255.0,
+     "mean": -9.91,
+     "std": 97.06
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": -0.055,
+   "amostras_comando_baixo": 178,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 222,
+     "t_ini_s": 0.06,
+     "t_fim_s": 23.34,
+     "duracao_s": 23.28,
+     "angulo": {
+      "min": -30.62,
+      "max": 20.14,
+      "mean": -0.31,
+      "std": 4.81
+     },
+     "termo_P": {
+      "min": -1051.0,
+      "max": 771.5,
+      "mean": -8.88,
+      "std": 176.82
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": -6.66,
+      "std": 49.05
+     },
+     "termo_D": {
+      "min": -379.8,
+      "max": 483.2,
+      "mean": -3.65,
+      "std": 67.72
+     },
+     "termo_V": {
+      "min": -2.71,
+      "max": 2.89,
+      "mean": 0.11,
+      "std": 0.79
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": -9.91,
+      "std": 97.06
+     }
+    }
+   ],
+   "janelas_especiais": {
+    "inicio_calmo_0.2_a_10.0s": {
+     "n_amostras": 93,
+     "t_ini_s": 0.27,
+     "t_fim_s": 9.95,
+     "duracao_s": 9.68,
+     "angulo": {
+      "min": -1.5,
+      "max": 0.88,
+      "mean": -0.23,
+      "std": 0.51
+     },
+     "termo_P": {
+      "min": -46.7,
+      "max": 47.6,
+      "mean": 0.08,
+      "std": 18.85
+     },
+     "termo_I": {
+      "min": -27.0,
+      "max": 46.6,
+      "mean": 6.51,
+      "std": 17.94
+     },
+     "termo_D": {
+      "min": -37.4,
+      "max": 42.4,
+      "mean": -1.14,
+      "std": 12.72
+     },
+     "termo_V": {
+      "min": -0.59,
+      "max": 0.36,
+      "mean": -0.07,
+      "std": 0.21
+     },
+     "comando_motor": {
+      "min": -63.0,
+      "max": 82.0,
+      "mean": 5.44,
+      "std": 26.98
+     }
+    },
+    "agitado_10.0_a_23.4s": {
+     "n_amostras": 127,
+     "t_ini_s": 10.06,
+     "t_fim_s": 23.34,
+     "duracao_s": 13.28,
+     "angulo": {
+      "min": -30.62,
+      "max": 20.14,
+      "mean": -0.37,
+      "std": 6.35
+     },
+     "termo_P": {
+      "min": -1051.0,
+      "max": 771.5,
+      "mean": -15.59,
+      "std": 233.39
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": -16.41,
+      "std": 61.31
+     },
+     "termo_D": {
+      "min": -379.8,
+      "max": 483.2,
+      "mean": -5.54,
+      "std": 88.98
+     },
+     "termo_V": {
+      "min": -2.71,
+      "max": 2.89,
+      "mean": 0.25,
+      "std": 1.01
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": -21.31,
+      "std": 125.24
+     }
+    }
+   }
+  },
+  {
+   "id": "11_teste11",
+   "titulo": "Teste 11 - Longo 45s com valores do Teste 9",
+   "inicio_wall": "2026-12-08 13:21:20",
+   "arquivo_mp4": "11_teste11.mp4",
+   "arquivo_json": "11_teste11.json",
+   "duracao_video_s": 52.629,
+   "duracao_total_s": 54.482,
+   "frames_reais": 1575,
+   "fps_conv": 29.93,
+   "desvio_giroscopio_dps": -0.719,
+   "parametros_aplicados": {
+    "kd": 1.8,
+    "kp": 32.0,
+    "ki": 70.0,
+    "kv": 0.012,
+    "pwm_minimo": 34.0,
+    "filtro_termo_d": 70.0,
+    "angulo_equilibrio": -0.18
+   },
+   "parametros_ativos": {
+    "kp": 32.0,
+    "ki": 70.0,
+    "kd": 1.8,
+    "angulo_equilibrio": -0.18,
+    "pwm_minimo": 34.0,
+    "usar_filtro_d": 1.0,
+    "filtro_termo_d": 70.0,
+    "usar_laco_velocidade": 1.0,
+    "kv": 0.012,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0
+   },
+   "contagem_amostras": 459,
+   "contagem_fases": {
+    "equilibrando": 437,
+    "caido": 22
+   },
+   "transicoes": [
+    {
+     "t_rel": 0.06,
+     "fase": "equilibrando",
+     "angulo": -0.38
+    },
+    {
+     "t_rel": 41.96,
+     "fase": "caido",
+     "angulo": 32.4
+    },
+    {
+     "t_rel": 43.37,
+     "fase": "equilibrando",
+     "angulo": 7.2
+    },
+    {
+     "t_rel": 49.34,
+     "fase": "caido",
+     "angulo": -38.25
+    },
+    {
+     "t_rel": 50.53,
+     "fase": "equilibrando",
+     "angulo": -2.75
+    }
+   ],
+   "estatisticas_equilibrando_geral": {
+    "n_amostras": 437,
+    "t_ini_s": 0.06,
+    "t_fim_s": 52.62,
+    "duracao_s": 52.57,
+    "angulo": {
+     "min": -26.55,
+     "max": 31.75,
+     "mean": -0.03,
+     "std": 3.44
+    },
+    "termo_P": {
+     "min": -932.2,
+     "max": 1199.3,
+     "mean": 8.72,
+     "std": 131.88
+    },
+    "termo_I": {
+     "min": -120.0,
+     "max": 120.0,
+     "mean": 4.73,
+     "std": 34.83
+    },
+    "termo_D": {
+     "min": -293.4,
+     "max": 128.8,
+     "mean": -2.29,
+     "std": 28.76
+    },
+    "termo_V": {
+     "min": -2.56,
+     "max": 2.76,
+     "mean": -0.05,
+     "std": 0.56
+    },
+    "comando_motor": {
+     "min": -255.0,
+     "max": 255.0,
+     "mean": 3.68,
+     "std": 68.49
+    }
+   },
+   "media_angulo_comando_baixo_abs_menor_70": -0.247,
+   "amostras_comando_baixo": 397,
+   "trechos_equilibrando": [
+    {
+     "n_amostras": 366,
+     "t_ini_s": 0.06,
+     "t_fim_s": 41.85,
+     "duracao_s": 41.8,
+     "angulo": {
+      "min": -26.55,
+      "max": 31.75,
+      "mean": 0.05,
+      "std": 3.55
+     },
+     "termo_P": {
+      "min": -932.2,
+      "max": 1092.7,
+      "mean": 8.24,
+      "std": 122.77
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": 3.08,
+      "std": 31.76
+     },
+     "termo_D": {
+      "min": -293.4,
+      "max": 128.8,
+      "mean": -1.97,
+      "std": 25.67
+     },
+     "termo_V": {
+      "min": -2.51,
+      "max": 2.76,
+      "mean": -0.03,
+      "std": 0.52
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": 3.34,
+      "std": 65.13
+     }
+    },
+    {
+     "n_amostras": 52,
+     "t_ini_s": 43.37,
+     "t_fim_s": 49.22,
+     "duracao_s": 5.85,
+     "angulo": {
+      "min": -14.59,
+      "max": 7.98,
+      "mean": -0.43,
+      "std": 3.24
+     },
+     "termo_P": {
+      "min": -524.2,
+      "max": 1199.3,
+      "mean": 15.48,
+      "std": 201.45
+     },
+     "termo_I": {
+      "min": -120.0,
+      "max": 120.0,
+      "mean": 15.76,
+      "std": 54.72
+     },
+     "termo_D": {
+      "min": -221.0,
+      "max": 81.0,
+      "mean": -7.09,
+      "std": 47.1
+     },
+     "termo_V": {
+      "min": -2.56,
+      "max": 1.97,
+      "mean": -0.2,
+      "std": 0.84
+     },
+     "comando_motor": {
+      "min": -255.0,
+      "max": 255.0,
+      "mean": 3.6,
+      "std": 98.11
+     }
+    },
+    {
+     "n_amostras": 19,
+     "t_ini_s": 50.53,
+     "t_fim_s": 52.62,
+     "duracao_s": 2.09,
+     "angulo": {
+      "min": -2.75,
+      "max": 0.67,
+      "mean": -0.31,
+      "std": 0.65
+     },
+     "termo_P": {
+      "min": -82.4,
+      "max": 31.3,
+      "mean": -0.55,
+      "std": 21.49
+     },
+     "termo_I": {
+      "min": -9.2,
+      "max": 11.2,
+      "mean": 6.36,
+      "std": 5.78
+     },
+     "termo_D": {
+      "min": -11.5,
+      "max": 53.2,
+      "mean": 4.55,
+      "std": 16.45
+     },
+     "termo_V": {
+      "min": -0.14,
+      "max": 0.01,
+      "mean": -0.11,
+      "std": 0.04
+     },
+     "comando_motor": {
+      "min": -31.0,
+      "max": 52.0,
+      "mean": 10.42,
+      "std": 16.64
+     }
+    }
+   ],
+   "janelas_especiais": {
+    "inicio_0.3_a_9.0s": {
+     "n_amostras": 76,
+     "t_ini_s": 0.39,
+     "t_fim_s": 8.91,
+     "duracao_s": 8.51,
+     "angulo": {
+      "min": -1.27,
+      "max": 0.77,
+      "mean": -0.21,
+      "std": 0.46
+     },
+     "termo_P": {
+      "min": -37.2,
+      "max": 39.5,
+      "mean": -1.43,
+      "std": 15.58
+     },
+     "termo_I": {
+      "min": -23.5,
+      "max": 26.6,
+      "mean": -0.92,
+      "std": 14.57
+     },
+     "termo_D": {
+      "min": -24.6,
+      "max": 24.8,
+      "mean": -1.08,
+      "std": 8.64
+     },
+     "termo_V": {
+      "min": -0.31,
+      "max": 0.31,
+      "mean": 0.02,
+      "std": 0.18
+     },
+     "comando_motor": {
+      "min": -48.0,
+      "max": 45.0,
+      "mean": -3.46,
+      "std": 21.04
+     }
+    },
+    "calma_15.0_a_34.0s": {
+     "n_amostras": 165,
+     "t_ini_s": 15.08,
+     "t_fim_s": 33.91,
+     "duracao_s": 18.83,
+     "angulo": {
+      "min": -1.76,
+      "max": 1.7,
+      "mean": -0.2,
+      "std": 0.57
+     },
+     "termo_P": {
+      "min": -52.8,
+      "max": 63.4,
+      "mean": -0.1,
+      "std": 19.59
+     },
+     "termo_I": {
+      "min": -26.8,
+      "max": 30.3,
+      "mean": 0.87,
+      "std": 15.21
+     },
+     "termo_D": {
+      "min": -52.7,
+      "max": 41.4,
+      "mean": -0.26,
+      "std": 13.96
+     },
+     "termo_V": {
+      "min": -0.35,
+      "max": 0.31,
+      "mean": -0.01,
+      "std": 0.18
+     },
+     "comando_motor": {
+      "min": -112.0,
+      "max": 78.0,
+      "mean": 0.5,
+      "std": 26.9
+     }
+    },
+    "nucleo_exec1_sem_bordas_1.5s": {
+     "n_amostras": 338,
+     "t_ini_s": 1.62,
+     "t_fim_s": 40.24,
+     "duracao_s": 38.62,
+     "angulo": {
+      "min": -6.52,
+      "max": 11.95,
+      "mean": -0.16,
+      "std": 1.19
+     },
+     "termo_P": {
+      "min": -139.7,
+      "max": 461.5,
+      "mean": 2.8,
+      "std": 43.68
+     },
+     "termo_I": {
+      "min": -32.6,
+      "max": 120.0,
+      "mean": 4.51,
+      "std": 24.97
+     },
+     "termo_D": {
+      "min": -62.9,
+      "max": 128.8,
+      "mean": -0.27,
+      "std": 16.26
+     },
+     "termo_V": {
+      "min": -2.51,
+      "max": 0.58,
+      "mean": -0.07,
+      "std": 0.39
+     },
+     "comando_motor": {
+      "min": -112.0,
+      "max": 255.0,
+      "mean": 4.71,
+      "std": 46.8
+     }
+    }
+   }
+  }
+ ]
+}

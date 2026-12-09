@@ -1,0 +1,6684 @@
+{
+  "titulo": "Teste 6 - kp=27 ki=65 kd=1.60 kv=0.008 pwm_min=24",
+  "inicio_wall": "2026-12-08 12:27:06",
+  "duracao_total_s": 25.209,
+  "duracao_video_s": 23.374,
+  "frames_reais": 700,
+  "fps_conv": 29.95,
+  "parametros_aplicados": [
+    [
+      "kd",
+      1.6
+    ],
+    [
+      "kp",
+      27.0
+    ],
+    [
+      "ki",
+      65.0
+    ],
+    [
+      "kv",
+      0.008
+    ],
+    [
+      "pwm_minimo",
+      24.0
+    ]
+  ],
+  "parametros_finais": {
+    "kp": 27.0,
+    "ki": 65.0,
+    "kd": 1.6,
+    "angulo_equilibrio": 0.08,
+    "angulo_queda": 35.0,
+    "pwm_minimo": 24.0,
+    "filtro_termo_d": 25.0,
+    "kv": 0.008,
+    "curva_motor": 0.5,
+    "rampa_motor": 1500.0,
+    "usar_filtro_d": 1.0,
+    "usar_laco_velocidade": 1.0,
+    "usar_curva": 0.0,
+    "usar_rampa": 0.0,
+    "peso_giroscopio": 0.98,
+    "divisor_amostragem": 4.0,
+    "filtro_passa_baixas": 3.0,
+    "escala_acelerometro": 2.0
+  },
+  "desvio_giroscopio_dps": -0.719,
+  "v4l2_exit": 0,
+  "telemetria": [
+    {
+      "t_abs": 348238.564,
+      "t_rel": 0.052,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 3.59,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 0.0,
+        "termo_I": 0.0,
+        "termo_D": 0.0,
+        "termo_V": 0.0,
+        "comando_pid": 0.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 0.0,
+        "ki": 0.0,
+        "kd": 0.0,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348238.673,
+      "t_rel": 0.161,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 3.47,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 0.0,
+        "termo_I": 0.0,
+        "termo_D": -0.1,
+        "termo_V": 0.0,
+        "comando_pid": -0.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 0.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348238.779,
+      "t_rel": 0.267,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.38,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 37.3,
+        "termo_I": 0.0,
+        "termo_D": -34.7,
+        "termo_V": -0.08,
+        "comando_pid": 3.0,
+        "comando_motor": 3.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348238.884,
+      "t_rel": 0.372,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.8,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 21.6,
+        "termo_I": 6.3,
+        "termo_D": -20.2,
+        "termo_V": -0.08,
+        "comando_pid": 8.0,
+        "comando_motor": 8.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348238.991,
+      "t_rel": 0.479,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.08,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 1.8,
+        "termo_I": 9.3,
+        "termo_D": -14.0,
+        "termo_V": -0.07,
+        "comando_pid": -3.0,
+        "comando_motor": -3.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.098,
+      "t_rel": 0.586,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.23,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -7.1,
+        "termo_I": 9.2,
+        "termo_D": -9.3,
+        "termo_V": -0.05,
+        "comando_pid": -7.0,
+        "comando_motor": -7.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.205,
+      "t_rel": 0.693,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.19,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -34.9,
+        "termo_I": 4.3,
+        "termo_D": -16.2,
+        "termo_V": 0.02,
+        "comando_pid": -47.0,
+        "comando_motor": -47.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.313,
+      "t_rel": 0.801,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.68,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -24.1,
+        "termo_I": -6.2,
+        "termo_D": 21.2,
+        "termo_V": 0.14,
+        "comando_pid": -9.0,
+        "comando_motor": -9.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.419,
+      "t_rel": 0.907,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.41,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -16.8,
+        "termo_I": -11.3,
+        "termo_D": 10.3,
+        "termo_V": 0.14,
+        "comando_pid": -18.0,
+        "comando_motor": -18.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.524,
+      "t_rel": 1.012,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.26,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -12.9,
+        "termo_I": -14.2,
+        "termo_D": 6.0,
+        "termo_V": 0.13,
+        "comando_pid": -21.0,
+        "comando_motor": -21.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.629,
+      "t_rel": 1.117,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.02,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -5.1,
+        "termo_I": -16.1,
+        "termo_D": 8.6,
+        "termo_V": 0.13,
+        "comando_pid": -13.0,
+        "comando_motor": -13.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.734,
+      "t_rel": 1.222,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.19,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -0.3,
+        "termo_I": -16.6,
+        "termo_D": 8.8,
+        "termo_V": 0.12,
+        "comando_pid": -8.0,
+        "comando_motor": -8.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.839,
+      "t_rel": 1.328,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.15,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -0.9,
+        "termo_I": -16.6,
+        "termo_D": 8.4,
+        "termo_V": 0.1,
+        "comando_pid": -9.0,
+        "comando_motor": -9.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348239.945,
+      "t_rel": 1.433,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.17,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 0.0,
+        "termo_I": -15.7,
+        "termo_D": -2.4,
+        "termo_V": 0.09,
+        "comando_pid": -18.0,
+        "comando_motor": -18.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.051,
+      "t_rel": 1.539,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.7,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 14.9,
+        "termo_I": -14.5,
+        "termo_D": 13.6,
+        "termo_V": 0.07,
+        "comando_pid": 14.0,
+        "comando_motor": 14.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.156,
+      "t_rel": 1.644,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 2.19,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 58.3,
+        "termo_I": -6.0,
+        "termo_D": 33.3,
+        "termo_V": -0.05,
+        "comando_pid": 86.0,
+        "comando_motor": 86.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.262,
+      "t_rel": 1.75,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.19,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 33.2,
+        "termo_I": 2.5,
+        "termo_D": -2.5,
+        "termo_V": -0.12,
+        "comando_pid": 33.0,
+        "comando_motor": 33.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.367,
+      "t_rel": 1.855,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.05,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 30.8,
+        "termo_I": 9.5,
+        "termo_D": -1.4,
+        "termo_V": -0.17,
+        "comando_pid": 39.0,
+        "comando_motor": 39.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.474,
+      "t_rel": 1.962,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.24,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 11.0,
+        "termo_I": 22.4,
+        "termo_D": -4.0,
+        "termo_V": -0.25,
+        "comando_pid": 29.0,
+        "comando_motor": 29.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.579,
+      "t_rel": 2.068,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.77,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 26.3,
+        "termo_I": 28.1,
+        "termo_D": 0.5,
+        "termo_V": -0.28,
+        "comando_pid": 55.0,
+        "comando_motor": 55.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.685,
+      "t_rel": 2.173,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.43,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -5.2,
+        "termo_I": 32.2,
+        "termo_D": 1.1,
+        "termo_V": -0.31,
+        "comando_pid": 28.0,
+        "comando_motor": 28.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.79,
+      "t_rel": 2.278,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.19,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 39.6,
+        "termo_I": 36.6,
+        "termo_D": 5.7,
+        "termo_V": -0.36,
+        "comando_pid": 82.0,
+        "comando_motor": 82.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348240.895,
+      "t_rel": 2.383,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.73,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 28.9,
+        "termo_I": 44.9,
+        "termo_D": 0.5,
+        "termo_V": -0.42,
+        "comando_pid": 74.0,
+        "comando_motor": 74.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.001,
+      "t_rel": 2.489,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.61,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 26.5,
+        "termo_I": 49.6,
+        "termo_D": 0.5,
+        "termo_V": -0.46,
+        "comando_pid": 77.0,
+        "comando_motor": 77.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.106,
+      "t_rel": 2.594,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.39,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 22.3,
+        "termo_I": 56.2,
+        "termo_D": 0.5,
+        "termo_V": -0.51,
+        "comando_pid": 79.0,
+        "comando_motor": 79.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.214,
+      "t_rel": 2.702,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.54,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 26.5,
+        "termo_I": 56.2,
+        "termo_D": 24.2,
+        "termo_V": -0.52,
+        "comando_pid": 107.0,
+        "comando_motor": 107.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.322,
+      "t_rel": 2.81,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.72,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 33.8,
+        "termo_I": 61.2,
+        "termo_D": 24.4,
+        "termo_V": -0.61,
+        "comando_pid": 119.0,
+        "comando_motor": 119.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.427,
+      "t_rel": 2.915,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 2.16,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 77.5,
+        "termo_I": 74.9,
+        "termo_D": 38.8,
+        "termo_V": -0.79,
+        "comando_pid": 191.0,
+        "comando_motor": 191.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.532,
+      "t_rel": 3.02,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 5.33,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 170.6,
+        "termo_I": 102.6,
+        "termo_D": 46.1,
+        "termo_V": -1.07,
+        "comando_pid": 255.0,
+        "comando_motor": 255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.638,
+      "t_rel": 3.126,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 21.63,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 618.1,
+        "termo_I": 120.0,
+        "termo_D": 208.1,
+        "termo_V": -1.34,
+        "comando_pid": 255.0,
+        "comando_motor": 255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.743,
+      "t_rel": 3.231,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 5.3,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 179.3,
+        "termo_I": 120.0,
+        "termo_D": -282.8,
+        "termo_V": -1.42,
+        "comando_pid": 17.0,
+        "comando_motor": 17.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.849,
+      "t_rel": 3.337,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -4.66,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -105.3,
+        "termo_I": 111.7,
+        "termo_D": -192.8,
+        "termo_V": -0.84,
+        "comando_pid": -186.0,
+        "comando_motor": -186.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348241.954,
+      "t_rel": 3.442,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -6.37,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -164.4,
+        "termo_I": 80.3,
+        "termo_D": -48.2,
+        "termo_V": -0.36,
+        "comando_pid": -132.0,
+        "comando_motor": -132.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.059,
+      "t_rel": 3.547,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -8.17,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -226.8,
+        "termo_I": 32.9,
+        "termo_D": -38.3,
+        "termo_V": 0.15,
+        "comando_pid": -232.0,
+        "comando_motor": -232.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.164,
+      "t_rel": 3.653,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -11.73,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -337.0,
+        "termo_I": -35.6,
+        "termo_D": -82.8,
+        "termo_V": 0.67,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.27,
+      "t_rel": 3.758,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -23.52,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -665.7,
+        "termo_I": -120.0,
+        "termo_D": -207.2,
+        "termo_V": 1.06,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.375,
+      "t_rel": 3.863,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -78.27,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.48,
+      "t_rel": 3.968,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -49.14,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.586,
+      "t_rel": 4.074,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -28.19,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.693,
+      "t_rel": 4.181,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -47.06,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.798,
+      "t_rel": 4.286,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -62.69,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348242.904,
+      "t_rel": 4.392,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -62.34,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.009,
+      "t_rel": 4.497,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -47.3,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.114,
+      "t_rel": 4.602,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -41.86,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.219,
+      "t_rel": 4.707,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -29.94,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.325,
+      "t_rel": 4.813,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -19.13,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.431,
+      "t_rel": 4.919,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -8.22,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -977.0,
+        "termo_I": -120.0,
+        "termo_D": -372.7,
+        "termo_V": 1.26,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.536,
+      "t_rel": 5.025,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.67,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 19.3,
+        "termo_I": -2.1,
+        "termo_D": 144.1,
+        "termo_V": -0.13,
+        "comando_pid": 161.0,
+        "comando_motor": 161.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.642,
+      "t_rel": 5.13,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.04,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -21.6,
+        "termo_I": 3.8,
+        "termo_D": -39.8,
+        "termo_V": -0.32,
+        "comando_pid": -58.0,
+        "comando_motor": -58.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.747,
+      "t_rel": 5.235,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.41,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -8.6,
+        "termo_I": -1.3,
+        "termo_D": -0.6,
+        "termo_V": -0.17,
+        "comando_pid": -11.0,
+        "comando_motor": -11.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.852,
+      "t_rel": 5.34,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.41,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -39.1,
+        "termo_I": -5.5,
+        "termo_D": -29.4,
+        "termo_V": -0.04,
+        "comando_pid": -74.0,
+        "comando_motor": -74.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348243.957,
+      "t_rel": 5.446,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.92,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -29.2,
+        "termo_I": -13.4,
+        "termo_D": 11.5,
+        "termo_V": 0.08,
+        "comando_pid": -31.0,
+        "comando_motor": -31.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.064,
+      "t_rel": 5.552,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.59,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -21.6,
+        "termo_I": -19.2,
+        "termo_D": 1.0,
+        "termo_V": 0.13,
+        "comando_pid": -40.0,
+        "comando_motor": -40.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.169,
+      "t_rel": 5.658,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.39,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -17.7,
+        "termo_I": -24.6,
+        "termo_D": 6.0,
+        "termo_V": 0.19,
+        "comando_pid": -36.0,
+        "comando_motor": -36.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.275,
+      "t_rel": 5.763,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.21,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -14.0,
+        "termo_I": -28.2,
+        "termo_D": 1.8,
+        "termo_V": 0.22,
+        "comando_pid": -40.0,
+        "comando_motor": -40.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.38,
+      "t_rel": 5.868,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.93,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -36.3,
+        "termo_I": -39.1,
+        "termo_D": 9.0,
+        "termo_V": 0.33,
+        "comando_pid": -66.0,
+        "comando_motor": -66.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.486,
+      "t_rel": 5.974,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.13,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -15.4,
+        "termo_I": -44.1,
+        "termo_D": 9.5,
+        "termo_V": 0.36,
+        "comando_pid": -50.0,
+        "comando_motor": -50.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.591,
+      "t_rel": 6.079,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.29,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -20.2,
+        "termo_I": -46.9,
+        "termo_D": 9.5,
+        "termo_V": 0.37,
+        "comando_pid": -58.0,
+        "comando_motor": -58.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.697,
+      "t_rel": 6.185,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.31,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -4.1,
+        "termo_I": -47.8,
+        "termo_D": -1.2,
+        "termo_V": 0.38,
+        "comando_pid": -53.0,
+        "comando_motor": -53.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.803,
+      "t_rel": 6.291,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.11,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -15.6,
+        "termo_I": -48.0,
+        "termo_D": -0.3,
+        "termo_V": 0.39,
+        "comando_pid": -64.0,
+        "comando_motor": -64.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348244.909,
+      "t_rel": 6.397,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.43,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -1.5,
+        "termo_I": -49.3,
+        "termo_D": -5.9,
+        "termo_V": 0.41,
+        "comando_pid": -57.0,
+        "comando_motor": -57.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.016,
+      "t_rel": 6.504,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.37,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -4.1,
+        "termo_I": -53.3,
+        "termo_D": 4.4,
+        "termo_V": 0.44,
+        "comando_pid": -53.0,
+        "comando_motor": -53.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.123,
+      "t_rel": 6.611,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.43,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -26.6,
+        "termo_I": -57.4,
+        "termo_D": 1.9,
+        "termo_V": 0.47,
+        "comando_pid": -82.0,
+        "comando_motor": -82.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.229,
+      "t_rel": 6.717,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.95,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 10.4,
+        "termo_I": -59.8,
+        "termo_D": 13.6,
+        "termo_V": 0.48,
+        "comando_pid": -36.0,
+        "comando_motor": -36.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.334,
+      "t_rel": 6.822,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.22,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -9.1,
+        "termo_I": -61.4,
+        "termo_D": 8.3,
+        "termo_V": 0.48,
+        "comando_pid": -62.0,
+        "comando_motor": -62.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.439,
+      "t_rel": 6.927,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.39,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -4.2,
+        "termo_I": -61.7,
+        "termo_D": 11.7,
+        "termo_V": 0.46,
+        "comando_pid": -54.0,
+        "comando_motor": -54.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.545,
+      "t_rel": 7.033,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.96,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 12.1,
+        "termo_I": -61.0,
+        "termo_D": 20.2,
+        "termo_V": 0.44,
+        "comando_pid": -29.0,
+        "comando_motor": -29.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.65,
+      "t_rel": 7.138,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.34,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -21.8,
+        "termo_I": -58.7,
+        "termo_D": -11.5,
+        "termo_V": 0.39,
+        "comando_pid": -92.0,
+        "comando_motor": -92.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.756,
+      "t_rel": 7.244,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.34,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 28.0,
+        "termo_I": -59.4,
+        "termo_D": 95.5,
+        "termo_V": 0.23,
+        "comando_pid": 64.0,
+        "comando_motor": 64.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.861,
+      "t_rel": 7.349,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 4.34,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 116.1,
+        "termo_I": -38.6,
+        "termo_D": 32.3,
+        "termo_V": -0.04,
+        "comando_pid": 110.0,
+        "comando_motor": 110.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348245.967,
+      "t_rel": 7.455,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 5.53,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 156.5,
+        "termo_I": -5.1,
+        "termo_D": 26.0,
+        "termo_V": -0.35,
+        "comando_pid": 177.0,
+        "comando_motor": 177.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.072,
+      "t_rel": 7.56,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 9.68,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 279.1,
+        "termo_I": 38.3,
+        "termo_D": 53.0,
+        "termo_V": -0.74,
+        "comando_pid": 255.0,
+        "comando_motor": 255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.177,
+      "t_rel": 7.665,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 16.86,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 482.8,
+        "termo_I": 120.0,
+        "termo_D": 137.0,
+        "termo_V": -1.1,
+        "comando_pid": 255.0,
+        "comando_motor": 255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.283,
+      "t_rel": 7.771,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": 32.93,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 924.0,
+        "termo_I": 120.0,
+        "termo_D": 336.8,
+        "termo_V": -1.38,
+        "comando_pid": 255.0,
+        "comando_motor": 255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.389,
+      "t_rel": 7.877,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": 61.31,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 947.8,
+        "termo_I": 120.0,
+        "termo_D": 351.1,
+        "termo_V": -1.39,
+        "comando_pid": 255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.495,
+      "t_rel": 7.983,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": 40.79,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 947.8,
+        "termo_I": 120.0,
+        "termo_D": 351.1,
+        "termo_V": -1.39,
+        "comando_pid": 255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.602,
+      "t_rel": 8.09,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": 20.36,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 947.8,
+        "termo_I": 120.0,
+        "termo_D": 351.1,
+        "termo_V": -1.39,
+        "comando_pid": 255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.707,
+      "t_rel": 8.195,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": 6.46,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 947.8,
+        "termo_I": 120.0,
+        "termo_D": 351.1,
+        "termo_V": -1.39,
+        "comando_pid": 255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.812,
+      "t_rel": 8.3,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.01,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -6.7,
+        "termo_I": 2.8,
+        "termo_D": -96.8,
+        "termo_V": 0.15,
+        "comando_pid": -101.0,
+        "comando_motor": -101.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348246.919,
+      "t_rel": 8.407,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 2.89,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 72.3,
+        "termo_I": 7.1,
+        "termo_D": 16.3,
+        "termo_V": 0.13,
+        "comando_pid": 96.0,
+        "comando_motor": 96.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.024,
+      "t_rel": 8.512,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 4.39,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 123.7,
+        "termo_I": 33.6,
+        "termo_D": 33.3,
+        "termo_V": -0.27,
+        "comando_pid": 191.0,
+        "comando_motor": 191.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.13,
+      "t_rel": 8.618,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.09,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -28.1,
+        "termo_I": 32.6,
+        "termo_D": -28.4,
+        "termo_V": -0.13,
+        "comando_pid": -24.0,
+        "comando_motor": -24.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.236,
+      "t_rel": 8.724,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.73,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -47.8,
+        "termo_I": 22.7,
+        "termo_D": -12.8,
+        "termo_V": -0.04,
+        "comando_pid": -38.0,
+        "comando_motor": -38.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.342,
+      "t_rel": 8.83,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.46,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -70.9,
+        "termo_I": 8.9,
+        "termo_D": -6.2,
+        "termo_V": 0.09,
+        "comando_pid": -68.0,
+        "comando_motor": -68.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.449,
+      "t_rel": 8.937,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.07,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -63.0,
+        "termo_I": -7.5,
+        "termo_D": 50.8,
+        "termo_V": 0.18,
+        "comando_pid": -20.0,
+        "comando_motor": -20.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.554,
+      "t_rel": 9.043,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.26,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -40.6,
+        "termo_I": -20.1,
+        "termo_D": 44.1,
+        "termo_V": 0.17,
+        "comando_pid": -17.0,
+        "comando_motor": -17.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.66,
+      "t_rel": 9.148,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.11,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -9.1,
+        "termo_I": -24.0,
+        "termo_D": 12.0,
+        "termo_V": 0.14,
+        "comando_pid": -21.0,
+        "comando_motor": -21.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.768,
+      "t_rel": 9.256,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.05,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -4.5,
+        "termo_I": -24.8,
+        "termo_D": 12.6,
+        "termo_V": 0.14,
+        "comando_pid": -17.0,
+        "comando_motor": -17.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.874,
+      "t_rel": 9.362,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.4,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 5.2,
+        "termo_I": -25.3,
+        "termo_D": 16.8,
+        "termo_V": 0.13,
+        "comando_pid": -3.0,
+        "comando_motor": -3.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348247.979,
+      "t_rel": 9.467,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.74,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 14.5,
+        "termo_I": -23.1,
+        "termo_D": -2.5,
+        "termo_V": 0.12,
+        "comando_pid": -11.0,
+        "comando_motor": -11.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.085,
+      "t_rel": 9.573,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.2,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 0.1,
+        "termo_I": -21.4,
+        "termo_D": 5.1,
+        "termo_V": 0.12,
+        "comando_pid": -16.0,
+        "comando_motor": -16.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.192,
+      "t_rel": 9.68,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 2.24,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 59.7,
+        "termo_I": -9.0,
+        "termo_D": 35.2,
+        "termo_V": -0.06,
+        "comando_pid": 86.0,
+        "comando_motor": 86.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.297,
+      "t_rel": 9.785,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.38,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 39.1,
+        "termo_I": 1.4,
+        "termo_D": 3.1,
+        "termo_V": -0.15,
+        "comando_pid": 44.0,
+        "comando_motor": 44.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.404,
+      "t_rel": 9.892,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.39,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 41.4,
+        "termo_I": 11.2,
+        "termo_D": -2.7,
+        "termo_V": -0.22,
+        "comando_pid": 50.0,
+        "comando_motor": 50.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.51,
+      "t_rel": 9.998,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.12,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 35.6,
+        "termo_I": 20.5,
+        "termo_D": 4.3,
+        "termo_V": -0.28,
+        "comando_pid": 60.0,
+        "comando_motor": 60.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.616,
+      "t_rel": 10.104,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.57,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 50.2,
+        "termo_I": 29.8,
+        "termo_D": 13.8,
+        "termo_V": -0.37,
+        "comando_pid": 94.0,
+        "comando_motor": 94.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.723,
+      "t_rel": 10.211,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.64,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 55.6,
+        "termo_I": 45.0,
+        "termo_D": -6.3,
+        "termo_V": -0.49,
+        "comando_pid": 94.0,
+        "comando_motor": 94.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.829,
+      "t_rel": 10.317,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.96,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 67.8,
+        "termo_I": 61.5,
+        "termo_D": -1.8,
+        "termo_V": -0.63,
+        "comando_pid": 127.0,
+        "comando_motor": 127.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348248.935,
+      "t_rel": 10.423,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.24,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 50.0,
+        "termo_I": 74.5,
+        "termo_D": -62.5,
+        "termo_V": -0.69,
+        "comando_pid": 62.0,
+        "comando_motor": 62.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.04,
+      "t_rel": 10.529,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.08,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -16.3,
+        "termo_I": 78.7,
+        "termo_D": -44.2,
+        "termo_V": -0.56,
+        "comando_pid": 18.0,
+        "comando_motor": 18.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.146,
+      "t_rel": 10.634,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.55,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -31.3,
+        "termo_I": 69.9,
+        "termo_D": 27.1,
+        "termo_V": -0.47,
+        "comando_pid": 66.0,
+        "comando_motor": 66.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.251,
+      "t_rel": 10.739,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.34,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 1.2,
+        "termo_I": 66.7,
+        "termo_D": -8.6,
+        "termo_V": -0.46,
+        "comando_pid": 59.0,
+        "comando_motor": 59.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.356,
+      "t_rel": 10.844,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.21,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -24.8,
+        "termo_I": 63.3,
+        "termo_D": -47.1,
+        "termo_V": -0.37,
+        "comando_pid": -9.0,
+        "comando_motor": -9.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.463,
+      "t_rel": 10.951,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.48,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -35.3,
+        "termo_I": 55.6,
+        "termo_D": -21.1,
+        "termo_V": -0.25,
+        "comando_pid": -1.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.568,
+      "t_rel": 11.056,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.85,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -47.7,
+        "termo_I": 45.5,
+        "termo_D": -17.7,
+        "termo_V": -0.17,
+        "comando_pid": -20.0,
+        "comando_motor": -20.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.674,
+      "t_rel": 11.162,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -3.06,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -85.4,
+        "termo_I": 26.5,
+        "termo_D": -9.0,
+        "termo_V": 0.02,
+        "comando_pid": -68.0,
+        "comando_motor": -68.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.779,
+      "t_rel": 11.267,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.67,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -78.2,
+        "termo_I": 7.3,
+        "termo_D": 1.7,
+        "termo_V": 0.15,
+        "comando_pid": -69.0,
+        "comando_motor": -69.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.884,
+      "t_rel": 11.372,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.66,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -81.2,
+        "termo_I": -10.3,
+        "termo_D": 4.1,
+        "termo_V": 0.27,
+        "comando_pid": -87.0,
+        "comando_motor": -87.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348249.99,
+      "t_rel": 11.478,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.19,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -47.0,
+        "termo_I": -39.5,
+        "termo_D": -9.8,
+        "termo_V": 0.47,
+        "comando_pid": -96.0,
+        "comando_motor": -96.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.095,
+      "t_rel": 11.583,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.98,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -44.7,
+        "termo_I": -52.9,
+        "termo_D": -20.6,
+        "termo_V": 0.6,
+        "comando_pid": -118.0,
+        "comando_motor": -118.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.201,
+      "t_rel": 11.689,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.89,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -102.0,
+        "termo_I": -72.9,
+        "termo_D": -33.6,
+        "termo_V": 0.81,
+        "comando_pid": -208.0,
+        "comando_motor": -208.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.307,
+      "t_rel": 11.796,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -5.84,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -190.7,
+        "termo_I": -114.1,
+        "termo_D": -52.8,
+        "termo_V": 1.14,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.413,
+      "t_rel": 11.901,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -12.4,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -374.4,
+        "termo_I": -120.0,
+        "termo_D": -131.1,
+        "termo_V": 1.39,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.519,
+      "t_rel": 12.007,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -26.81,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -768.5,
+        "termo_I": -120.0,
+        "termo_D": -278.4,
+        "termo_V": 1.57,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.625,
+      "t_rel": 12.113,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -44.46,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.73,
+      "t_rel": 12.219,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -42.21,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.836,
+      "t_rel": 12.324,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -37.58,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348250.941,
+      "t_rel": 12.429,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -30.91,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.048,
+      "t_rel": 12.536,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -25.0,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.154,
+      "t_rel": 12.642,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -19.72,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.259,
+      "t_rel": 12.747,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -15.81,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.364,
+      "t_rel": 12.852,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -12.77,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.469,
+      "t_rel": 12.958,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -9.74,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.575,
+      "t_rel": 13.063,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -7.42,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.68,
+      "t_rel": 13.168,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -5.14,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": -120.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.787,
+      "t_rel": 13.275,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.84,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -951.5,
+        "termo_I": 0.0,
+        "termo_D": -306.2,
+        "termo_V": 1.61,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348251.895,
+      "t_rel": 13.383,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.42,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -14.5,
+        "termo_I": -11.0,
+        "termo_D": 39.0,
+        "termo_V": 0.03,
+        "comando_pid": 14.0,
+        "comando_motor": 14.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.002,
+      "t_rel": 13.49,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.8,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 23.5,
+        "termo_I": 1.0,
+        "termo_D": 5.8,
+        "termo_V": -0.15,
+        "comando_pid": 30.0,
+        "comando_motor": 30.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.108,
+      "t_rel": 13.597,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.85,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 26.1,
+        "termo_I": 7.8,
+        "termo_D": 4.6,
+        "termo_V": -0.2,
+        "comando_pid": 39.0,
+        "comando_motor": 39.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.215,
+      "t_rel": 13.704,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.49,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 17.5,
+        "termo_I": 14.5,
+        "termo_D": 5.4,
+        "termo_V": -0.24,
+        "comando_pid": 37.0,
+        "comando_motor": 37.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.322,
+      "t_rel": 13.81,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.08,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 34.8,
+        "termo_I": 21.4,
+        "termo_D": 3.1,
+        "termo_V": -0.29,
+        "comando_pid": 59.0,
+        "comando_motor": 59.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.428,
+      "t_rel": 13.916,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.95,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 33.3,
+        "termo_I": 30.0,
+        "termo_D": -0.4,
+        "termo_V": -0.36,
+        "comando_pid": 63.0,
+        "comando_motor": 63.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.533,
+      "t_rel": 14.021,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.36,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 45.8,
+        "termo_I": 37.6,
+        "termo_D": 9.6,
+        "termo_V": -0.41,
+        "comando_pid": 93.0,
+        "comando_motor": 93.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.638,
+      "t_rel": 14.126,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.1,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 41.9,
+        "termo_I": 50.7,
+        "termo_D": 6.2,
+        "termo_V": -0.53,
+        "comando_pid": 99.0,
+        "comando_motor": 99.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.743,
+      "t_rel": 14.231,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.17,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 9.9,
+        "termo_I": 60.3,
+        "termo_D": 19.4,
+        "termo_V": -0.61,
+        "comando_pid": 90.0,
+        "comando_motor": 90.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.849,
+      "t_rel": 14.337,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.73,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 36.1,
+        "termo_I": 64.8,
+        "termo_D": 43.6,
+        "termo_V": -0.68,
+        "comando_pid": 144.0,
+        "comando_motor": 144.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348252.956,
+      "t_rel": 14.444,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 2.46,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 90.4,
+        "termo_I": 84.4,
+        "termo_D": 66.5,
+        "termo_V": -0.97,
+        "comando_pid": 241.0,
+        "comando_motor": 241.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.061,
+      "t_rel": 14.549,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 5.57,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 182.6,
+        "termo_I": 120.0,
+        "termo_D": 121.6,
+        "termo_V": -1.27,
+        "comando_pid": 255.0,
+        "comando_motor": 255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.167,
+      "t_rel": 14.656,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 6.44,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 210.7,
+        "termo_I": 120.0,
+        "termo_D": -172.5,
+        "termo_V": -1.44,
+        "comando_pid": 158.0,
+        "comando_motor": 158.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.273,
+      "t_rel": 14.761,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.65,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 12.2,
+        "termo_I": 120.0,
+        "termo_D": -145.8,
+        "termo_V": -1.18,
+        "comando_pid": -14.0,
+        "comando_motor": -14.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.378,
+      "t_rel": 14.866,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.53,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -47.5,
+        "termo_I": 115.2,
+        "termo_D": -75.5,
+        "termo_V": -0.85,
+        "comando_pid": -8.0,
+        "comando_motor": -8.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.485,
+      "t_rel": 14.973,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -3.81,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -88.7,
+        "termo_I": 99.0,
+        "termo_D": -46.0,
+        "termo_V": -0.6,
+        "comando_pid": -36.0,
+        "comando_motor": -36.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.591,
+      "t_rel": 15.08,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -4.23,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -105.9,
+        "termo_I": 78.3,
+        "termo_D": -26.3,
+        "termo_V": -0.39,
+        "comando_pid": -54.0,
+        "comando_motor": -54.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.697,
+      "t_rel": 15.185,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -4.34,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -116.0,
+        "termo_I": 51.2,
+        "termo_D": -9.4,
+        "termo_V": -0.12,
+        "comando_pid": -74.0,
+        "comando_motor": -74.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.804,
+      "t_rel": 15.292,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -4.45,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -131.3,
+        "termo_I": -5.8,
+        "termo_D": -9.8,
+        "termo_V": 0.33,
+        "comando_pid": -147.0,
+        "comando_motor": -147.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348253.909,
+      "t_rel": 15.397,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -4.53,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -141.4,
+        "termo_I": -39.2,
+        "termo_D": -12.8,
+        "termo_V": 0.63,
+        "comando_pid": -193.0,
+        "comando_motor": -193.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.015,
+      "t_rel": 15.503,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -4.52,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -150.7,
+        "termo_I": -75.8,
+        "termo_D": -37.0,
+        "termo_V": 0.98,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.122,
+      "t_rel": 15.61,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -10.84,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -329.3,
+        "termo_I": -120.0,
+        "termo_D": -120.9,
+        "termo_V": 1.28,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.228,
+      "t_rel": 15.716,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -25.26,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -724.3,
+        "termo_I": -120.0,
+        "termo_D": -266.7,
+        "termo_V": 1.49,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.333,
+      "t_rel": 15.822,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -34.75,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.439,
+      "t_rel": 15.927,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -34.6,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.545,
+      "t_rel": 16.033,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -35.59,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.65,
+      "t_rel": 16.138,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -35.59,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.757,
+      "t_rel": 16.245,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -35.55,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.864,
+      "t_rel": 16.352,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -32.19,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348254.971,
+      "t_rel": 16.459,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -25.98,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.078,
+      "t_rel": 16.566,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -18.89,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.185,
+      "t_rel": 16.673,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -13.82,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.293,
+      "t_rel": 16.781,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -9.85,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.4,
+      "t_rel": 16.888,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -9.04,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.507,
+      "t_rel": 16.995,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -4.42,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -986.4,
+        "termo_I": -120.0,
+        "termo_D": 8.8,
+        "termo_V": 1.6,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.614,
+      "t_rel": 17.102,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.8,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -77.9,
+        "termo_I": -1.9,
+        "termo_D": 20.4,
+        "termo_V": 0.01,
+        "comando_pid": -59.0,
+        "comando_motor": -59.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.72,
+      "t_rel": 17.208,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.56,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -18.7,
+        "termo_I": -13.3,
+        "termo_D": 37.4,
+        "termo_V": 0.06,
+        "comando_pid": 5.0,
+        "comando_motor": 5.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.825,
+      "t_rel": 17.314,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.66,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 15.0,
+        "termo_I": -13.7,
+        "termo_D": 19.4,
+        "termo_V": 0.02,
+        "comando_pid": 21.0,
+        "comando_motor": 21.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348255.931,
+      "t_rel": 17.419,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.77,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 47.8,
+        "termo_I": -5.7,
+        "termo_D": 23.8,
+        "termo_V": -0.08,
+        "comando_pid": 66.0,
+        "comando_motor": 66.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.036,
+      "t_rel": 17.524,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.9,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 25.9,
+        "termo_I": 2.3,
+        "termo_D": -6.0,
+        "termo_V": -0.14,
+        "comando_pid": 22.0,
+        "comando_motor": 22.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.143,
+      "t_rel": 17.631,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.8,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 23.8,
+        "termo_I": 8.6,
+        "termo_D": -5.1,
+        "termo_V": -0.16,
+        "comando_pid": 27.0,
+        "comando_motor": 27.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.249,
+      "t_rel": 17.737,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.43,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 14.2,
+        "termo_I": 13.8,
+        "termo_D": -5.5,
+        "termo_V": -0.18,
+        "comando_pid": 22.0,
+        "comando_motor": 22.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.356,
+      "t_rel": 17.844,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.42,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 14.3,
+        "termo_I": 16.9,
+        "termo_D": 0.2,
+        "termo_V": -0.19,
+        "comando_pid": 31.0,
+        "comando_motor": 31.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.464,
+      "t_rel": 17.952,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.51,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 17.5,
+        "termo_I": 20.6,
+        "termo_D": 1.4,
+        "termo_V": -0.21,
+        "comando_pid": 39.0,
+        "comando_motor": 39.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.57,
+      "t_rel": 18.058,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.01,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 31.6,
+        "termo_I": 25.5,
+        "termo_D": -2.5,
+        "termo_V": -0.24,
+        "comando_pid": 55.0,
+        "comando_motor": 55.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.677,
+      "t_rel": 18.165,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.03,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 5.4,
+        "termo_I": 27.9,
+        "termo_D": -1.9,
+        "termo_V": -0.25,
+        "comando_pid": 31.0,
+        "comando_motor": 31.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.783,
+      "t_rel": 18.271,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.23,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -1.4,
+        "termo_I": 30.0,
+        "termo_D": -2.0,
+        "termo_V": -0.26,
+        "comando_pid": 27.0,
+        "comando_motor": 27.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.889,
+      "t_rel": 18.377,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.04,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 6.1,
+        "termo_I": 30.5,
+        "termo_D": 1.8,
+        "termo_V": -0.26,
+        "comando_pid": 38.0,
+        "comando_motor": 38.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348256.994,
+      "t_rel": 18.482,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.01,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 5.4,
+        "termo_I": 34.2,
+        "termo_D": -3.3,
+        "termo_V": -0.29,
+        "comando_pid": 36.0,
+        "comando_motor": 36.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.1,
+      "t_rel": 18.589,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.03,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 6.4,
+        "termo_I": 34.2,
+        "termo_D": 5.6,
+        "termo_V": -0.29,
+        "comando_pid": 46.0,
+        "comando_motor": 46.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.206,
+      "t_rel": 18.694,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.47,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 19.8,
+        "termo_I": 39.2,
+        "termo_D": -0.9,
+        "termo_V": -0.34,
+        "comando_pid": 58.0,
+        "comando_motor": 58.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.311,
+      "t_rel": 18.799,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.68,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -11.0,
+        "termo_I": 40.5,
+        "termo_D": 5.0,
+        "termo_V": -0.35,
+        "comando_pid": 35.0,
+        "comando_motor": 35.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.417,
+      "t_rel": 18.905,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.03,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 8.6,
+        "termo_I": 40.3,
+        "termo_D": 18.5,
+        "termo_V": -0.37,
+        "comando_pid": 67.0,
+        "comando_motor": 67.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.524,
+      "t_rel": 19.012,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.54,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 24.0,
+        "termo_I": 46.2,
+        "termo_D": 5.9,
+        "termo_V": -0.43,
+        "comando_pid": 76.0,
+        "comando_motor": 76.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.631,
+      "t_rel": 19.119,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.04,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 12.0,
+        "termo_I": 52.7,
+        "termo_D": 3.9,
+        "termo_V": -0.49,
+        "comando_pid": 69.0,
+        "comando_motor": 69.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.738,
+      "t_rel": 19.226,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.27,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 45.8,
+        "termo_I": 58.7,
+        "termo_D": -36.2,
+        "termo_V": -0.5,
+        "comando_pid": 68.0,
+        "comando_motor": 68.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.845,
+      "t_rel": 19.333,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.24,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 3.5,
+        "termo_I": 62.8,
+        "termo_D": -47.5,
+        "termo_V": -0.45,
+        "comando_pid": 19.0,
+        "comando_motor": 19.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348257.952,
+      "t_rel": 19.44,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.1,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -23.0,
+        "termo_I": 59.6,
+        "termo_D": -61.5,
+        "termo_V": -0.33,
+        "comando_pid": -25.0,
+        "comando_motor": -25.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.063,
+      "t_rel": 19.551,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -2.35,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -61.3,
+        "termo_I": 52.6,
+        "termo_D": -58.9,
+        "termo_V": -0.16,
+        "comando_pid": -68.0,
+        "comando_motor": -68.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.168,
+      "t_rel": 19.656,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -3.87,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -108.6,
+        "termo_I": 30.7,
+        "termo_D": -17.7,
+        "termo_V": 0.07,
+        "comando_pid": -96.0,
+        "comando_motor": -96.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.274,
+      "t_rel": 19.762,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -4.73,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -138.5,
+        "termo_I": 1.7,
+        "termo_D": -11.7,
+        "termo_V": 0.31,
+        "comando_pid": -148.0,
+        "comando_motor": -148.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.379,
+      "t_rel": 19.867,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -5.09,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -155.5,
+        "termo_I": -31.6,
+        "termo_D": -18.3,
+        "termo_V": 0.6,
+        "comando_pid": -205.0,
+        "comando_motor": -205.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.486,
+      "t_rel": 19.974,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -7.34,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -226.8,
+        "termo_I": -76.9,
+        "termo_D": -39.1,
+        "termo_V": 0.98,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.592,
+      "t_rel": 20.08,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -10.77,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -327.6,
+        "termo_I": -120.0,
+        "termo_D": -125.7,
+        "termo_V": 1.28,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.697,
+      "t_rel": 20.185,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -23.26,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -670.6,
+        "termo_I": -120.0,
+        "termo_D": -279.6,
+        "termo_V": 1.49,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.805,
+      "t_rel": 20.293,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -41.18,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348258.91,
+      "t_rel": 20.398,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -41.0,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.015,
+      "t_rel": 20.503,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -42.06,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.121,
+      "t_rel": 20.609,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -40.17,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.226,
+      "t_rel": 20.714,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -35.54,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.332,
+      "t_rel": 20.82,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -27.68,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.439,
+      "t_rel": 20.927,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -21.45,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.544,
+      "t_rel": 21.032,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -16.59,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.649,
+      "t_rel": 21.138,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -11.65,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.757,
+      "t_rel": 21.245,
+      "fase": "caido",
+      "telemetria": {
+        "angulo": -7.85,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.862,
+      "t_rel": 21.35,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -4.69,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -974.5,
+        "termo_I": -120.0,
+        "termo_D": -300.1,
+        "termo_V": 1.56,
+        "comando_pid": -255.0,
+        "comando_motor": 0.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348259.968,
+      "t_rel": 21.456,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -1.62,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -46.6,
+        "termo_I": -6.5,
+        "termo_D": 38.4,
+        "termo_V": 0.02,
+        "comando_pid": -15.0,
+        "comando_motor": -15.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.074,
+      "t_rel": 21.562,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.43,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 9.5,
+        "termo_I": -10.4,
+        "termo_D": 33.7,
+        "termo_V": 0.0,
+        "comando_pid": 33.0,
+        "comando_motor": 33.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.18,
+      "t_rel": 21.668,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.29,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 36.5,
+        "termo_I": -2.2,
+        "termo_D": 26.0,
+        "termo_V": -0.14,
+        "comando_pid": 60.0,
+        "comando_motor": 60.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.285,
+      "t_rel": 21.773,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.75,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 22.6,
+        "termo_I": 4.2,
+        "termo_D": 4.9,
+        "termo_V": -0.17,
+        "comando_pid": 32.0,
+        "comando_motor": 32.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.391,
+      "t_rel": 21.879,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.8,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 24.9,
+        "termo_I": 10.1,
+        "termo_D": 3.6,
+        "termo_V": -0.2,
+        "comando_pid": 39.0,
+        "comando_motor": 39.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.496,
+      "t_rel": 21.984,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.01,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 31.7,
+        "termo_I": 15.6,
+        "termo_D": 7.0,
+        "termo_V": -0.24,
+        "comando_pid": 54.0,
+        "comando_motor": 54.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.603,
+      "t_rel": 22.091,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.79,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 27.3,
+        "termo_I": 25.1,
+        "termo_D": -6.9,
+        "termo_V": -0.31,
+        "comando_pid": 46.0,
+        "comando_motor": 46.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.709,
+      "t_rel": 22.197,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.11,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 37.2,
+        "termo_I": 32.4,
+        "termo_D": 0.7,
+        "termo_V": -0.35,
+        "comando_pid": 70.0,
+        "comando_motor": 70.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.815,
+      "t_rel": 22.303,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 1.87,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 60.8,
+        "termo_I": 49.0,
+        "termo_D": -5.6,
+        "termo_V": -0.47,
+        "comando_pid": 104.0,
+        "comando_motor": 104.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348260.922,
+      "t_rel": 22.41,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.31,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 20.3,
+        "termo_I": 59.2,
+        "termo_D": -9.6,
+        "termo_V": -0.52,
+        "comando_pid": 70.0,
+        "comando_motor": 70.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.029,
+      "t_rel": 22.517,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.15,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 8.1,
+        "termo_I": 62.5,
+        "termo_D": -2.8,
+        "termo_V": -0.53,
+        "comando_pid": 68.0,
+        "comando_motor": 68.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.136,
+      "t_rel": 22.624,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.85,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 36.3,
+        "termo_I": 67.5,
+        "termo_D": -0.8,
+        "termo_V": -0.58,
+        "comando_pid": 103.0,
+        "comando_motor": 103.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.242,
+      "t_rel": 22.73,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -0.86,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -10.0,
+        "termo_I": 67.1,
+        "termo_D": 13.2,
+        "termo_V": -0.57,
+        "comando_pid": 70.0,
+        "comando_motor": 70.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.347,
+      "t_rel": 22.835,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 0.4,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 24.8,
+        "termo_I": 67.4,
+        "termo_D": 24.7,
+        "termo_V": -0.6,
+        "comando_pid": 117.0,
+        "comando_motor": 117.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.454,
+      "t_rel": 22.943,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 5.89,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 176.3,
+        "termo_I": 83.4,
+        "termo_D": -75.8,
+        "termo_V": -0.72,
+        "comando_pid": 184.0,
+        "comando_motor": 184.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.561,
+      "t_rel": 23.049,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": 3.66,
+        "angulo_equilibrio": 0.08,
+        "termo_P": 124.3,
+        "termo_I": 120.0,
+        "termo_D": -164.9,
+        "termo_V": -1.02,
+        "comando_pid": 79.0,
+        "comando_motor": 79.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.667,
+      "t_rel": 23.155,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -6.85,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -177.6,
+        "termo_I": 98.8,
+        "termo_D": -136.5,
+        "termo_V": -0.35,
+        "comando_pid": -215.0,
+        "comando_motor": -215.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.773,
+      "t_rel": 23.261,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -10.29,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -286.5,
+        "termo_I": 45.2,
+        "termo_D": -80.0,
+        "termo_V": 0.24,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    },
+    {
+      "t_abs": 348261.878,
+      "t_rel": 23.366,
+      "fase": "equilibrando",
+      "telemetria": {
+        "angulo": -22.01,
+        "angulo_equilibrio": 0.08,
+        "termo_P": -616.6,
+        "termo_I": -65.3,
+        "termo_D": -212.6,
+        "termo_V": 0.75,
+        "comando_pid": -255.0,
+        "comando_motor": -255.0
+      },
+      "parametros": {
+        "kp": 27.0,
+        "ki": 65.0,
+        "kd": 1.6,
+        "angulo_equilibrio": 0.08,
+        "pwm_minimo": 24.0,
+        "usar_filtro_d": 1.0,
+        "filtro_termo_d": 25.0,
+        "usar_laco_velocidade": 1.0,
+        "kv": 0.008,
+        "usar_curva": 0.0,
+        "curva_motor": 0.5,
+        "usar_rampa": 0.0,
+        "rampa_motor": 1500.0
+      }
+    }
+  ]
+}
