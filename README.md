@@ -121,7 +121,6 @@ partida para um robô parecido.
 
 - Projeto feito em dupla por Davi Monteiro Alves ([@TyrionV8](https://github.com/TyrionV8)) e
   Letícia Lima dos Santos ([@Leticia-lIima](https://github.com/Leticia-lIima)).
-- Código e circuito: Davi Monteiro Alves.
 - Estrutura para impressão 3D: [Self-balancing robot framework](https://www.thingiverse.com/thing:7091364),
   de Mczapla (CC BY-SA 4.0), disponibilizada pelo professor Roberto.
 
