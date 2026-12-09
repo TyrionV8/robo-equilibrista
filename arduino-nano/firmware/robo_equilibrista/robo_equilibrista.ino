@@ -1129,7 +1129,7 @@ void mostrarAjuda() {
   Serial.println(F("#   ajuda                   mostra esta lista"));
 }
 
-// O programa ferramentas/pid-robot lê esta linha, a "# ok" e a da telemetria:
+// O programa terminal-pid/pid-robot lê esta linha, a "# ok" e a da telemetria:
 // se mudar o formato de alguma delas, ajuste o programa também.
 void mostrarAjustes() {
   Serial.print(F("# "));

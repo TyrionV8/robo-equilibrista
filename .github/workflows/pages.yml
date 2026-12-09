@@ -1,8 +1,11 @@
-name: Publicar versão Web (GitHub Pages)
+name: Publicar o monitor web (GitHub Pages)
 
 on:
   push:
     branches: ["main"]
+    paths:
+      - "monitor-web/web/**"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -25,10 +28,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Empacotar pasta web/
+      - name: Empacotar a pasta monitor-web/web
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "web"
+          path: "monitor-web/web"
       - name: Publicar no GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
