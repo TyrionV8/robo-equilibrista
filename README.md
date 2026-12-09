@@ -29,6 +29,14 @@ de sintonia e as duas ferramentas de ajuste do robô.
 |:---:|:---:|:---:|
 | desvio padrão da inclinação no teste 9 | em pé nos 23 s analisados dos testes 9 e 11 | seguidos em pé no teste 11, até sair da mesa |
 
+O teste 11 inteiro, do primeiro segundo até a queda: o robô foi empurrado, puxado pelo cabo
+USB e só caiu quando uma roda saiu da mesa.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/teste11-escuro.svg">
+  <img alt="Inclinação no teste 11: 41,8 s seguidos em pé, dentro de ±1° quase todo o tempo; empurrão com o dedo aos 11,6 s (−1,81°, de volta em 0,46 s); desvio padrão de 0,57° entre 15 e 34 s; puxão do cabo USB aos 35,7 s (+11,95°, abaixo de 1° de novo em 1,7 s); queda aos 41,96 s quando a roda saiu da mesa" src="docs/teste11-claro.svg" width="100%">
+</picture>
+
 Onze testes em uma manhã, cada um com vídeo e telemetria, levaram da oscilação inicial à
 configuração final: **Kp 32, Ki 70, Kd 1,80**, com filtro de 70 Hz no termo derivativo e
 PWM (modulação por largura de pulso) mínimo de 34.

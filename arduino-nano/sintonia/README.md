@@ -43,13 +43,13 @@ O arquivo [`metricas.json`](metricas.json) traz estatísticas por trecho de cada
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../docs/teste11-escuro.svg">
-  <img alt="Inclinação no teste 11: dentro de ±1° por 35 s, empurrão aos 11,6 s, pico de 12° quando o cabo USB puxou aos 35,7 s, recuperação e queda aos 41 s ao sair da mesa" src="../../docs/teste11-claro.svg" width="100%">
+  <img alt="Inclinação no teste 11: 41,8 s seguidos em pé, dentro de ±1° quase todo o tempo; empurrão com o dedo aos 11,6 s (−1,81°, de volta em 0,46 s); desvio padrão de 0,57° entre 15 e 34 s; puxão do cabo USB aos 35,7 s (+11,95°, abaixo de 1° de novo em 1,7 s); queda aos 41,96 s quando a roda saiu da mesa" src="../../docs/teste11-claro.svg" width="100%">
 </picture>
 
 - **Empurrão com o dedo (11,6 s):** inclinou até −1,81° e voltou a −0,15° em 0,46 s.
 - **Entre 15 e 34 s:** média de −0,20° para um alvo de −0,18°, desvio de 0,57°.
 - **Cabo USB (35,7 s):** sem encoder, o robô derivou até o canto e o cabo puxou: +11,95°. Ele
-  se recuperou para menos de 1° em 2 s.
+  voltou a menos de 1° em 1,7 s.
 - **Queda (41,96 s):** recuou para a borda de trás da mesa e a roda saiu dela.
 
 ## O que a sintonia ensinou

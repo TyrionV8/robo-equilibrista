@@ -55,8 +55,8 @@ JANELA_COMPARACAO_S = 23.4   # duração das gravações dos testes 3 a 10
 
 
 def virgula(valor: float, casas: int = 2) -> str:
-    """Formata número com vírgula decimal."""
-    return f"{valor:.{casas}f}".replace(".", ",")
+    """Formata número com vírgula decimal e o sinal de menos tipográfico."""
+    return f"{valor:.{casas}f}".replace(".", ",").replace("-", "−")
 
 
 def carregar(nome: str) -> dict:
@@ -345,12 +345,13 @@ def grafico_evolucao(c: dict, m: list[dict]) -> str:
 
 
 def grafico_teste11(c: dict) -> str:
-    L, A = 1000, 400
-    esq, dir_, topo, base = 72, 30, 40, 330
-    t_max, y_min, y_max = 42.0, -10.0, 14.0
+    """Os 41,8 s do teste 11, com os três momentos em que o robô foi tirado do lugar."""
+    L, A = 1000, 450
+    esq, dir_, topo, base = 64, 24, 88, 372
+    t_max, y_min, y_max = 42.0, -12.0, 14.0
     dados = amostras(carregar("11_teste11"))
     exec1 = [a for a in dados if a["t_rel"] <= 41.96 and a["fase"] == "equilibrando"]
-    # termina quando a roda sai da mesa (primeiro |θ| > 10° depois de 40 s)
+    # a curva termina quando a roda sai da mesa (primeiro |θ| > 10° depois de 40 s)
     em_pe = []
     for a in exec1:
         em_pe.append(a)
@@ -363,28 +364,51 @@ def grafico_teste11(c: dict) -> str:
     def py(v):
         return base - ((v - y_min) / (y_max - y_min)) * (base - topo)
 
+    def ponto(t):
+        a = min(em_pe, key=lambda x: abs(x["t_rel"] - t))
+        return a["t_rel"], a["telemetria"]["angulo"]
+
+    calmo = [a["telemetria"]["angulo"] for a in em_pe if 15.0 <= a["t_rel"] <= 34.0]
+    desvio_calmo = statistics.pstdev(calmo)
+    inicio, fim_em_pe = exec1[0]["t_rel"], exec1[-1]["t_rel"]
+
     corpo = f'<rect x="0" y="0" width="{L}" height="{A}" fill="{c["fundo"]}"/>\n'
+    corpo += texto(esq, 22, "Teste 11 com a configuração final (Kp 32, Ki 70, Kd 1,80): inclinação θ medida pelo robô", c["tinta2"], 13)
+    # Chave com o tempo em pé
+    yc = 60
+    corpo += caminho([(px(inicio), yc + 7), (px(inicio), yc), (px(fim_em_pe), yc), (px(fim_em_pe), yc + 7)], c["tinta2"], 1.2)
+    corpo += texto((px(inicio) + px(fim_em_pe)) / 2, yc - 10, f"{virgula(fim_em_pe - inicio, 1)} s seguidos em pé", c["tinta"], 15, 600, "middle")
+    # Grade, eixos e faixa de ±1°
     for v in (-10, -5, 0, 5, 10):
         corpo += f'<line x1="{esq}" y1="{py(v):.1f}" x2="{L - dir_}" y2="{py(v):.1f}" stroke="{c["eixo"] if v == 0 else c["grade"]}" stroke-width="1"/>\n'
-        corpo += texto(esq - 10, py(v) + 4, f"{v}°", c["tinta2"], 12, 400, "end")
+        corpo += texto(esq - 10, py(v) + 4, f"{v}°".replace("-", "−"), c["tinta2"], 12, 400, "end")
     for t in range(0, 45, 5):
         corpo += texto(px(t), base + 22, f"{t}", c["tinta2"], 12, 400, "middle")
     corpo += texto(esq + (L - dir_ - esq) / 2, base + 46, "Tempo (s)", c["tinta2"], 13, 400, "middle")
-    # Faixa de ±1°
     corpo += f'<rect x="{esq}" y="{py(1):.1f}" width="{L - dir_ - esq}" height="{py(-1) - py(1):.1f}" fill="{c["destaque"]}" fill-opacity="0.10"/>\n'
-    # Eventos
-    eventos = [(11.62, "empurrão com o dedo", "start", 0), (35.74, "cabo USB puxou", "end", 0), (41.0, "roda saiu da mesa", "end", None)]
-    for t, rotulo, ancora, desce in eventos:
-        corpo += f'<line x1="{px(t):.1f}" y1="{topo}" x2="{px(t):.1f}" y2="{base}" stroke="{c["eixo"]}" stroke-width="1"/>\n'
-        dx = -6 if ancora == "end" else 6
-        y_rotulo = topo + 14 if desce is not None else base - 10   # o último fica junto do ponto final
-        corpo += texto(px(t) + dx, y_rotulo, rotulo, c["tinta2"], 12, 400, ancora)
+    corpo += texto(esq + 6, py(-1) + 14, "±1°", c["tinta2"], 11)
+    # Trecho calmo
+    yq = py(2.9)
+    corpo += caminho([(px(15), yq + 6), (px(15), yq), (px(34), yq), (px(34), yq + 6)], c["tinta2"], 1.2)
+    corpo += texto((px(15) + px(34)) / 2, yq - 8, f"Entre 15 e 34 s: desvio padrão de {virgula(desvio_calmo)}°", c["tinta2"], 12, 400, "middle")
+    # Curva
     pontos = [(px(a["t_rel"]), py(max(y_min, min(y_max, a["telemetria"]["angulo"])))) for a in em_pe]
     corpo += caminho(pontos, c["destaque"], 2)
-    xf, yf = pontos[-1]
-    corpo += f'<circle cx="{xf:.1f}" cy="{yf:.1f}" r="4.5" fill="{c["destaque"]}" stroke="{c["fundo"]}" stroke-width="2"/>\n'
-    corpo += texto(esq, 24, "Inclinação θ (°) no teste 11 com a configuração final; faixa azul: ±1°", c["tinta2"], 13)
-    return svg(L, A, corpo, "Inclinação do robô durante 41,8 segundos no teste 11")
+    # Eventos: ponto na curva e rótulo de duas linhas
+    t1, v1 = ponto(11.62)
+    t2, v2 = ponto(35.74)
+    retorno = next(a["t_rel"] for a in em_pe if a["t_rel"] > t2 and abs(a["telemetria"]["angulo"]) < 1.0 and a["t_rel"] > t2 + 1.0)
+    t3, v3 = em_pe[-1]["t_rel"], em_pe[-1]["telemetria"]["angulo"]
+    eventos = [
+        (t1, v1, "start", px(t1) + 12, py(-4.6), "Empurrão com o dedo", f"{virgula(v1)}°, de volta ao lugar em 0,46 s"),
+        (t2, v2, "end", px(t2) - 12, py(11.0), "Cabo USB puxou", f"+{virgula(v2)}°, abaixo de 1° de novo em {virgula(retorno - t2, 1)} s"),
+        (t3, v3, "end", px(t3) - 12, py(-8.6), "Roda saiu da mesa", f"queda aos {virgula(41.96)} s"),
+    ]
+    for t, v, ancora, xr, yr, titulo, detalhe in eventos:
+        corpo += f'<circle cx="{px(t):.1f}" cy="{py(v):.1f}" r="5" fill="{c["destaque"]}" stroke="{c["fundo"]}" stroke-width="2"/>\n'
+        corpo += texto(xr, yr, titulo, c["tinta"], 13, 600, ancora)
+        corpo += texto(xr, yr + 17, detalhe, c["tinta2"], 12, 400, ancora)
+    return svg(L, A, corpo, f"Inclinação do robô no teste 11: {virgula(fim_em_pe - inicio, 1)} segundos em pé, com empurrão, puxão do cabo e queda ao sair da mesa")
 
 
 # -----------------------------------------------------------------------------
