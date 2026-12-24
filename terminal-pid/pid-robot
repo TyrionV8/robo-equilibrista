@@ -342,38 +342,38 @@ def descrever_rampa_do_motor(rampa: float, valores: dict[str, float]) -> list[st
     ]
 
 
-def chave_liga_desliga(nome: str) -> Parametro:
+def chave_liga_desliga(nome: str, ligada_no_sketch: bool = False) -> Parametro:
     # 1 = técnica ligada, 0 = desligada. Não tem linha própria na tela.
-    return Parametro(nome, nome, 0, 1.0, 0.0, 1.0, 0.0, 1.0, False, 0.0, lambda v, _: [],
+    return Parametro(nome, nome, 0, 1.0, 0.0, 1.0, 0.0, 1.0, False, float(ligada_no_sketch), lambda v, _: [],
                      secao=SECAO_SUAVIZACAO, oculto=True)
 
 
 PARAMETROS = [
-    Parametro("kp", "kp · ganho proporcional", 2, 0.5, 0.0, 1000.0, 0.0, 100.0, False, 20.0, descrever_kp,
+    Parametro("kp", "kp · ganho proporcional", 2, 0.5, 0.0, 1000.0, 0.0, 100.0, False, 32.0, descrever_kp,
               secao=SECAO_CONTROLE),
-    Parametro("ki", "ki · ganho integral", 2, 1.0, 0.0, 10000.0, 0.0, 300.0, False, 0.0, descrever_ki,
+    Parametro("ki", "ki · ganho integral", 2, 1.0, 0.0, 10000.0, 0.0, 300.0, False, 70.0, descrever_ki,
               secao=SECAO_CONTROLE),
-    Parametro("kd", "kd · ganho derivativo", 3, 0.05, 0.0, 100.0, 0.0, 5.0, False, 0.8, descrever_kd,
+    Parametro("kd", "kd · ganho derivativo", 3, 0.05, 0.0, 100.0, 0.0, 5.0, False, 1.8, descrever_kd,
               secao=SECAO_CONTROLE),
     Parametro("angulo_equilibrio", "angulo_equilibrio · ângulo de equilíbrio", 2, 0.1,
               -LIMITE_DO_ANGULO_DE_EQUILIBRIO, LIMITE_DO_ANGULO_DE_EQUILIBRIO,
-              -10.0, 10.0, True, 0.0, descrever_angulo_de_equilibrio, secao=SECAO_CONTROLE),
+              -10.0, 10.0, True, -0.18, descrever_angulo_de_equilibrio, secao=SECAO_CONTROLE),
     # Daqui para baixo, os limites são os mesmos do sketch.
     Parametro("angulo_queda", "angulo_queda · ângulo de queda", 1, 1.0, 5.0, 80.0, 0.0, 80.0, False, 35.0,
               descrever_angulo_de_queda, secao=SECAO_CONTROLE),
-    Parametro("pwm_minimo", "pwm_minimo · PWM mínimo do motor", 0, 1.0, 0.0, 254.0, 0.0, 255.0, False, 40.0,
+    Parametro("pwm_minimo", "pwm_minimo · PWM mínimo do motor", 0, 1.0, 0.0, 254.0, 0.0, 255.0, False, 34.0,
               descrever_pwm_minimo, secao=SECAO_CONTROLE),
 
     Parametro("filtro_termo_d", "filtro_termo_d · filtro só no termo D, em Hz", 1, 1.0, 1.0, 150.0, 0.0, 100.0,
-              False, 25.0, descrever_filtro_do_termo_d, secao=SECAO_SUAVIZACAO, chave="usar_filtro_d"),
-    Parametro("kv", "kv · laço de velocidade", 3, 0.005, 0.0, 0.5, 0.0, 0.1, False, 0.02,
+              False, 70.0, descrever_filtro_do_termo_d, secao=SECAO_SUAVIZACAO, chave="usar_filtro_d"),
+    Parametro("kv", "kv · laço de velocidade", 3, 0.005, 0.0, 0.5, 0.0, 0.1, False, 0.012,
               descrever_laco_de_velocidade, secao=SECAO_SUAVIZACAO, chave="usar_laco_velocidade"),
     Parametro("curva_motor", "curva_motor · curva de resposta do motor", 2, 0.05, 0.0, 1.0, 0.0, 1.0, False, 0.5,
               descrever_curva_do_motor, secao=SECAO_SUAVIZACAO, chave="usar_curva"),
     Parametro("rampa_motor", "rampa_motor · rampa do motor, em PWM por segundo", 0, 100.0, 50.0, 20000.0,
               0.0, 5000.0, False, 1500.0, descrever_rampa_do_motor, secao=SECAO_SUAVIZACAO, chave="usar_rampa"),
-    chave_liga_desliga("usar_filtro_d"),
-    chave_liga_desliga("usar_laco_velocidade"),
+    chave_liga_desliga("usar_filtro_d", ligada_no_sketch=True),
+    chave_liga_desliga("usar_laco_velocidade", ligada_no_sketch=True),
     chave_liga_desliga("usar_curva"),
     chave_liga_desliga("usar_rampa"),
 

@@ -66,11 +66,15 @@ PWM    = map(|u|, 1..255 → pwm_minimo..255)       sinal escolhe IN1/IN2
 - Telemetria a 10 Hz. Sentidos ajustáveis por `INVERTER_SENTIDO_DO_ANGULO`,
   `INVERTER_SENTIDO_DO_MOTOR` e `INVERTER_SENTIDO_DO_MOTOR_B`.
 
-Os valores iniciais no `.ino` ainda são os de fábrica (Kp 20, Ki 0, Kd 0,8, `pwmMinimo` 40,
-técnicas desligadas). A configuração validada (Kp 32, Ki 70, Kd 1,80, Kv 0,012,
-`pwm_minimo` 34, `filtro_termo_d` 70 Hz, `angulo_equilibrio` −0,18°, filtro D e laço de
-velocidade ligados) foi aplicada pela serial e não está gravada no `.ino`. Só trocar os
-valores no código se o autor pedir.
+Os valores iniciais no `.ino` são os da configuração validada nos testes 9 e 11: Kp 32, Ki 70,
+Kd 1,80, Kv 0,012, `pwm_minimo` 34, `filtro_termo_d` 70 Hz, `angulo_equilibrio` −0,18°, filtro D
+e laço de velocidade ligados. O `terminal-pid/pid-robot` repete esses valores; os dois mudam
+juntos. Nos testes, a configuração foi aplicada pela serial; o firmware com ela já gravada ainda
+não foi testado no robô.
+
+O monitor web guarda outros valores iniciais (Kp 20, Ki 0, Kd 0,8), que só servem ao simulador.
+Com o robô conectado, ele lê os valores do firmware. Não copiar a configuração validada para lá:
+o modelo simplificado do simulador não corresponde ao robô real e cai com ela.
 
 ## Protocolo serial (115200 baud, fim de linha `\n`)
 

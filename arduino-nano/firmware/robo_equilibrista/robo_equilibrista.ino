@@ -119,16 +119,20 @@ const int PINO_INT_MPU   = 2;    // MPU6050 INT — interrupção externa INT0
 //       Kd = 0.8 significa: caindo a 100 graus/s vira 80 de comando.
 //       Funciona como um freio que amortece o tremor causado pelo Kp.
 //       Muito Kd: vibração rápida e zumbido no motor.
+//
+//  Os valores abaixo são os dos testes 9 e 11 (08/12/2026), com o robô de
+//  0,398 kg e baterias entre 7,4 e 8,0 V. Em um robô diferente, servem como
+//  ponto de partida: para sintonizar do zero, comece com Ki e Kd em zero.
 
-float Kp = 20.0;
-float Ki = 0.0;
-float Kd = 0.8;
+float Kp = 32.0;
+float Ki = 70.0;
+float Kd = 1.80;
 
 // Ângulo em que o robô fica em pé sozinho. Quase nunca é exatamente 0: depende
 // de onde está o centro de massa e de quão reto o sensor foi fixado.
 // O jeito mais fácil de achar: segure o robô equilibrado e mande
 // "marcar_equilibrio" pelo Monitor Serial.
-float anguloDeEquilibrio = 0.0;
+float anguloDeEquilibrio = -0.18;
 
 
 // =============================================================================
@@ -142,7 +146,7 @@ const bool INVERTER_SENTIDO_DO_MOTOR_B = false;   // Motor B (IN3/IN4, montado e
 
 // Motores pequenos não giram com PWM baixo — só zumbem. Qualquer comando
 // diferente de zero começa a partir deste valor ("zona morta").
-int pwmMinimo = 40;
+int pwmMinimo = 34;
 const int PWM_MAXIMO = 255;
 
 // Limite do termo integral (em unidades de comando). Sem limite, enquanto o
@@ -232,7 +236,7 @@ const unsigned long INTERVALO_DA_TELEMETRIA_MS = 100;
 
 
 // =============================================================================
-//  4. TÉCNICAS PARA SUAVIZAR O MOTOR  (todas começam desligadas)
+//  4. TÉCNICAS PARA SUAVIZAR O MOTOR  (começam ligados o filtro D e o laço de velocidade)
 // =============================================================================
 //
 //  Cada técnica tem uma chave ("usar_…", 1 liga e 0 desliga) e um valor, e as
@@ -274,13 +278,13 @@ const unsigned long INTERVALO_DA_TELEMETRIA_MS = 100;
 //    1500, ir de 0 a 255 leva 0,17 s. Tira trancos e picos de corrente, mas
 //    atrasa as correções grandes: rampa lenta demais e o robô cai.
 
-bool  usarFiltroNoTermoD = false;
-float frequenciaDoFiltroDoTermoD = 25.0;          // Hz
+bool  usarFiltroNoTermoD = true;
+float frequenciaDoFiltroDoTermoD = 70.0;          // Hz
 const float FREQUENCIA_DO_FILTRO_DO_TERMO_D_MINIMA = 1.0;
 const float FREQUENCIA_DO_FILTRO_DO_TERMO_D_MAXIMA = 150.0;
 
-bool  usarLacoDeVelocidade = false;
-float Kv = 0.02;                                  // graus de alvo por unidade de comando
+bool  usarLacoDeVelocidade = true;
+float Kv = 0.012;                                 // graus de alvo por unidade de comando
 const float KV_MAXIMO = 0.5;
 const float LIMITE_DA_INCLINACAO_DO_LACO = 10.0;  // o laço nunca inclina o alvo mais que isto
 // O motor e o robô não mudam de velocidade na hora: a velocidade estimada segue
