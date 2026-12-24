@@ -251,14 +251,14 @@
   <header>
     <div>
       <h1>Robô Equilibrista com Dois Motores</h1>
-      <p class="lead">Variante para o futuro: o canal B do MX1508 comanda um segundo motor, um para cada roda. D9, D10 e D2 são os mesmos do sketch <code>robo_equilibrista.ino</code>; D3 e D11 ficam reservados, porque o código ainda não usa IN3 e IN4.</p>
+      <p class="lead">Montagem atual, com um motor TT 1:90 em cada roda. O canal A do MX1508 comanda o motor A por D9 e D10; o canal B comanda o motor B por D3 e D11. Os pinos são os do sketch <code>robo_equilibrista.ino</code>.</p>
     </div>
     <dl class="meta">
       <dt>Folha</dt><dd>1 / 1</dd>
-      <dt>Revisão</dt><dd>B</dd>
+      <dt>Revisão</dt><dd>C</dd>
       <dt>Variante</dt><dd>2 motores</dd>
       <dt>Alimentação</dt><dd>2S · 7,4 V</dd>
-      <dt>Data</dt><dd>13/09/2026</dd>
+      <dt>Data</dt><dd>24/12/2026</dd>
     </dl>
   </header>
 
@@ -526,7 +526,7 @@
             <tr><td class="pin"><span class="swatch" style="background:var(--w-in2)"></span>D10</td><td class="pin">IN2</td><td class="why">PWM; <code>PINO_MOTOR_IN2</code> — gira para trás</td></tr>
             <tr><td class="pin"><span class="swatch" style="background:var(--w-motor)"></span>MOTOR-A</td><td class="pin">motor A</td><td class="why">os dois fios, em qualquer ordem; o sentido se acerta no código</td></tr>
 
-            <tr><th colspan="3" scope="colgroup">Driver MX1508 · motor B (futuro)</th></tr>
+            <tr><th colspan="3" scope="colgroup">Driver MX1508 · motor B</th></tr>
             <tr><td class="pin"><span class="swatch" style="background:var(--w-in1)"></span>D3</td><td class="pin">IN3</td><td class="why">PWM; motor B para a frente</td></tr>
             <tr><td class="pin"><span class="swatch" style="background:var(--w-in2)"></span>D11</td><td class="pin">IN4</td><td class="why">PWM; motor B para trás</td></tr>
             <tr><td class="pin"><span class="swatch" style="background:var(--w-motor)"></span>MOTOR-B</td><td class="pin">motor B</td><td class="why">montado espelhado, ele gira ao contrário do A com o mesmo comando; acerte invertendo os fios ou no código</td></tr>
@@ -548,7 +548,7 @@
           <li>Fios de A4, A5 e D2 <strong>curtos</strong> e longe dos fios do motor. Um cerâmico de 100 nF nos terminais do motor reduz o ruído.</li>
           <li>Só com o USB e a bateria desligada, o motor fica sem força. É normal.</li>
           <li>AD0, XCL e XDA ficam desconectados.</li>
-          <li>Enquanto o sketch não controlar IN3 e IN4, <strong>deixe o motor B solto</strong> do MOTOR-B: sem comando, D3 e D11 ficam flutuando e o motor pode dar trancos.</li>
+          <li>Sketches anteriores a 08/12/2026 não controlam IN3 e IN4. <strong>Grave o atual antes de ligar o motor B</strong>: sem comando, D3 e D11 ficam flutuando e o motor pode dar trancos.</li>
           <li>Sem o fio do INT o robô não liga: o LED pisca rápido e o Monitor Serial pede para conferir INT → D2.</li>
         </ul>
       </section>
@@ -564,10 +564,10 @@
       </section>
 
       <section>
-        <h2>Quando for programar</h2>
+        <h2>No código</h2>
         <ul class="rules">
-          <li>Novas constantes <code>PINO_MOTOR_IN3 = 3</code> e <code>PINO_MOTOR_IN4 = 11</code>, com <code>pinMode(…, OUTPUT)</code> no <code>setup()</code>.</li>
-          <li><code>acionarMotor()</code> e <code>pararMotor()</code> passam a escrever nos quatro pinos. Para só equilibrar, os dois motores recebem o mesmo comando; para fazer curva, soma-se uma diferença entre eles.</li>
+          <li>O motor B usa as constantes <code>PINO_MOTOR_IN3 = 3</code> e <code>PINO_MOTOR_IN4 = 11</code>.</li>
+          <li><code>acionarMotor()</code> e <code>pararMotor()</code> escrevem nos quatro pinos, e os dois motores recebem o mesmo comando. Para fazer curva, seria preciso somar uma diferença entre eles.</li>
           <li>Um sentido por motor (<code>INVERTER_SENTIDO_DO_MOTOR_B</code>), já que o B fica montado espelhado.</li>
         </ul>
       </section>
