@@ -114,8 +114,8 @@ precisam de bibliotecas além do Python 3.
 </table>
 
 **3. Equilibrar.** Siga o [primeiro uso](arduino-nano/README.md#primeiro-uso): conferir os
-sentidos, marcar o equilíbrio e subir os ganhos. A configuração final é um bom ponto de
-partida para um robô parecido.
+sentidos, marcar o equilíbrio e ajustar os ganhos. O firmware já liga com a configuração final,
+um bom ponto de partida para um robô parecido.
 
 ## Créditos
 

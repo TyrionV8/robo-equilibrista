@@ -105,14 +105,17 @@ ocupa 55% da memória de programa e 43% da RAM.
    - inclinado para a frente, as rodas devem girar para a frente; se não, inverta
      `INVERTER_SENTIDO_DO_MOTOR` (motor A) ou `INVERTER_SENTIDO_DO_MOTOR_B`.
 4. Segure o robô em equilíbrio e envie `marcar_equilibrio`.
-5. Encontre a zona morta: `kp 5`, `kd 0` e suba `pwm_minimo` até o motor girar sem engasgar.
+5. Encontre a zona morta: `kp 5`, `ki 0`, `kd 0` e suba `pwm_minimo` até o motor girar sem engasgar.
 6. Sintonize: suba `kp` até oscilar, suba `kd` até amortecer, e use `ki` para tirar o desvio.
    A [sintonia de 08/12](sintonia/) mostra esse processo com dados.
 
+Em um robô parecido com este, teste antes a configuração com que o firmware já liga: os passos
+5 e 6 podem não ser necessários.
+
 ### Configuração que funcionou
 
-Validada nos testes 9 e 11 (robô de 0,398 kg, baterias entre 7,4 e 8,0 V). O firmware ainda
-liga com os valores de fábrica; para usá-la sem o cabo USB, troque estes valores no sketch:
+Validada nos testes 9 e 11 (robô de 0,398 kg, baterias entre 7,4 e 8,0 V). O firmware liga com
+estes valores, sem precisar do cabo USB:
 
 ```cpp
 float Kp = 32.0;                          // PWM por grau
@@ -128,6 +131,10 @@ float Kv = 0.012;                         // graus de alvo por unidade de comand
 
 O ângulo de equilíbrio depende de onde as baterias estão: 1 mm de deslocamento para a frente
 muda o equilíbrio em cerca de 0,23°.
+
+O `pid-robot` reenvia ao conectar os últimos valores usados nele, guardados em
+`~/.config/pid-robot/ultimo-envio.json`. Para partir dos valores do firmware, apague esse arquivo
+antes de abrir o programa.
 
 ---
 
